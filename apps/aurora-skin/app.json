@@ -4,6 +4,25 @@
  "created": "2026-12-06T05:53:11Z",
  "versions": [
   {
+   "version": "1.0",
+   "published": "2026-12-14T16:18:01Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 58300,
+   "crc": "C40C83FB",
+   "sha256": "4a31751b7950adbb2b2404b89e9e9fa019b980f483d8260860024b43b85a3b15",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Update.",
+   "date": "2026-12-15"
+  },
+  {
    "version": "1.3",
    "published": "2026-12-08T02:04:35Z",
    "issue": 0,
@@ -59,26 +78,7 @@
    ],
    "notes": "Dock standard fonts (work31): apps_all CFNT via open_std; per-package font assets removed.",
    "date": "2026-12-08"
-  },
-  {
-   "version": "1.0",
-   "published": "2026-12-06T05:53:11Z",
-   "issue": 0,
-   "by": "phdlee",
-   "size": 39460,
-   "crc": "5C3203DC",
-   "sha256": "a1f9ec61f636845d4eeb6d0333fe1580e704a5cdd07095c1abea7424685250cc",
-   "shots": [
-    "shot1.png",
-    "shot2.png",
-    "shot3.png",
-    "shot4.png",
-    "shot5.png",
-    "shot6.png"
-   ],
-   "notes": "apps_all first store release",
-   "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-08T02:04:35Z"
+ "updated": "2026-12-14T16:18:01Z"
 }
