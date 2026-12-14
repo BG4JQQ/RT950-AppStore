@@ -1,0 +1,20 @@
+{
+ "slug": "voice-recorder",
+ "owner": "phdlee",
+ "created": "2026-12-14T16:22:37Z",
+ "versions": [
+  {
+   "version": "2.1",
+   "published": "2026-12-14T16:22:37Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 7284,
+   "crc": "D6B44B67",
+   "sha256": "dee9c66ed40e63bc5f05648c0da97859946a094d228ebe6725476a1d0f822266",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-15"
+  }
+ ],
+ "updated": "2026-12-14T16:22:37Z"
+}
