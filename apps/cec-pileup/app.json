@@ -1,0 +1,20 @@
+{
+ "slug": "cec-pileup",
+ "owner": "phdlee",
+ "created": "2026-12-14T16:26:16Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-14T16:26:16Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 13928,
+   "crc": "B767B567",
+   "sha256": "f0e4ab62c581bb5672b93b6b99f1c62c861e4eba37d9d1387feeea601c3f05bb",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-15"
+  }
+ ],
+ "updated": "2026-12-14T16:26:16Z"
+}
