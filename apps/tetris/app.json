@@ -1,0 +1,20 @@
+{
+ "slug": "tetris",
+ "owner": "phdlee",
+ "created": "2026-12-14T16:25:27Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-14T16:25:27Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 11164,
+   "crc": "77CB19C7",
+   "sha256": "c99e2c8b2ebc25bea7bcd32fb6622a84d5b23511431008e7c1d0b5686da2366d",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-15"
+  }
+ ],
+ "updated": "2026-12-14T16:25:27Z"
+}
