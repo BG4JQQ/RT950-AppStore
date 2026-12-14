@@ -1,0 +1,20 @@
+{
+ "slug": "cec-fm-vi",
+ "owner": "phdlee",
+ "created": "2026-12-14T05:39:25Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-14T05:39:25Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 36212,
+   "crc": "7274641B",
+   "sha256": "00e727b312b538d403bf829e9408f11ce68c879b1b64c6c419352261867c3ef4",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-12"
+  }
+ ],
+ "updated": "2026-12-14T05:39:25Z"
+}
