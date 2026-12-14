@@ -1,0 +1,20 @@
+{
+ "slug": "cec-fm-zh",
+ "owner": "phdlee",
+ "created": "2026-12-14T05:37:46Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-14T05:37:46Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 43612,
+   "crc": "4FD7027A",
+   "sha256": "e22355f75216614ce24afa98ded5a5603167acc6921e6ce4cd9b32ca22f7e4a8",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-12"
+  }
+ ],
+ "updated": "2026-12-14T05:37:46Z"
+}
