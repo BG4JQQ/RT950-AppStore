@@ -1,0 +1,20 @@
+{
+ "slug": "cec-fm-ko",
+ "owner": "phdlee",
+ "created": "2026-12-14T05:36:40Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-14T05:36:40Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 56200,
+   "crc": "2D57BB12",
+   "sha256": "6995c956fafdd95ffd5e42529c498023bbbe7f75291f9cb18179ed89b807be62",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-12"
+  }
+ ],
+ "updated": "2026-12-14T05:36:40Z"
+}
