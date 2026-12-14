@@ -1,0 +1,20 @@
+{
+ "slug": "pc-monitor",
+ "owner": "phdlee",
+ "created": "2026-12-14T16:21:48Z",
+ "versions": [
+  {
+   "version": "1.4",
+   "published": "2026-12-14T16:21:48Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 15944,
+   "crc": "35B14FC5",
+   "sha256": "993f208f4031bc6a8247fa93206d3322d73774d2d84e09592d1653606d9eb497",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-15"
+  }
+ ],
+ "updated": "2026-12-14T16:21:48Z"
+}
