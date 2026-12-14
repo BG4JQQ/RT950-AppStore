@@ -105,6 +105,12 @@ h2.sec small { color: var(--faint); font-weight: 400; font-size: 13px; }
 .vers li:first-child { border-top: 0; }
 .vers .n { color: var(--dim); white-space: pre-line; margin-top: 2px; }
 
+/* shared data */
+.dicon { width: 64px; height: 64px; flex: none; display: grid; place-items: center; font-size: 34px; border-radius: 14px; background: linear-gradient(160deg, var(--card2), var(--bg2)); border: 1px solid var(--line); }
+.dicon.big { width: 116px; height: 116px; font-size: 60px; border-radius: 22px; }
+.mono, .tag.mono { font-family: Consolas, monospace; }
+.tab.on { color: var(--text); border-color: var(--acc); }
+
 /* upload page */
 .steps { counter-reset: s; display: grid; gap: 14px; }
 .step { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 18px 16px 62px; }

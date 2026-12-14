@@ -1,0 +1,72 @@
+name: Share data
+description: Share a data file for the radio's disk0 (FM list, satellites / TLE, shortwave stations, a map ...) - checked and listed automatically
+title: "[Data] "
+labels: ["data-upload"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Files made by the **CEC RT-950 Manager** (FM stations, Satellites, Shortwave stations, Maps, Repeaters & places, Frequency DB, CW messages)
+        are recognised: the store checks them and the Manager writes them to the right disk0 file. Other files are listed under **Other**.
+        The Manager's **Shared data → Share a file** fills in this form for you.
+  - type: input
+    id: data_title
+    attributes:
+      label: Title
+      description: What it is, e.g. "Seoul FM stations", "Amateur satellites (FM)", "Asia shortwave A26". New versions use the same title.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - FM broadcast list
+        - Satellites / TLE
+        - Shortwave stations
+        - Map
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Region
+      description: The area the data is for, e.g. "Korea - Seoul", "Europe", "Worldwide".
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is in the file, where the data comes from, how up to date it is (20-1500 characters).
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: File
+      description: Drag **one file** here - a .zip holding the file (GitHub takes no .db files as they are), or a .txt / .csv / .tle.txt file. Up to 512 KB.
+      placeholder: Drop the .zip here
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: disk0 file name
+      description: Optional. Known formats get their own name (fmlist.db, swlist.db, sats.tle, maps/<name>.db ...); for other files the name on the radio (up to 27 characters).
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Optional. Empty = 1 for a new entry, the last version + 1 for an update.
+  - type: textarea
+    id: notes
+    attributes:
+      label: What's new
+      description: For an update - what changed.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: I made this file or may share it (open data, my own work), and anyone may download it.
+          required: true

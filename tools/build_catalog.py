@@ -5,6 +5,11 @@ apps and updates, for feed readers). Everything shown comes from the package its
 catalog.json: {"store": 1, "built": ..., "apps": [ {slug, name, version, author, desc, about, categories, kind, perms, size,
 data_kb, date, owner, created, updated, cpk, sha256, icon, shots, notes, versions: [...], entries, source, head} ]}
 "head" is the package header and its tables (base64): the Manager shows the app from it before it downloads the package.
+
+data.json: the shared data files (data/*/data.json, tools/publish_data.py): {"store": 1, "built": ..., "categories": {key: label},
+"data": [ {slug, title, category, region, desc, owner, by, created, updated, version, file, name, size, sha256, format, label,
+target, type, compress, records, summary, notes, issue, versions: [...]} ]}. "target" / "type" / "compress" say how the Manager
+writes the file into disk0. A separate file, so older Managers that read catalog.json are not affected.
 """
 import base64
 import json
@@ -15,6 +20,7 @@ from xml.sax.saxutils import escape
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cpk  # noqa: E402
+import datafile  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -50,24 +56,54 @@ def main(site_url=""):
     now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     cat = {"store": 1, "built": now, "categories": cpk.CATEGORIES, "apps": apps}
     json.dump(cat, open(os.path.join(ROOT, "catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    # Atom feed: the 30 latest uploads
+    data = build_data(now)
+    # Atom feed: the 30 latest uploads (apps and shared data)
     items = []
     for a in apps:
         for v in a["versions"]:
             items.append((v["published"], a, v))
+    for d in data:
+        for v in d["versions"]:
+            items.append((v["published"], {"slug": "", "name": d["title"], "owner": v.get("by", d["owner"]), "desc": d["summary"],
+                                           "link": f"#/data/{d['slug']}"}, v))
     items.sort(key=lambda x: x[0], reverse=True)
     x = ['<?xml version="1.0" encoding="utf-8"?>', '<feed xmlns="http://www.w3.org/2005/Atom">',
          "<title>RT-950 App Store</title>", f'<link href="{escape(site_url)}"/>', f"<updated>{now}</updated>",
          f"<id>{escape(site_url or 'rt950-appstore')}</id>"]
     for when, a, v in items[:30]:
-        link = f"{site_url}#/app/{a['slug']}"
+        link = site_url + a.get("link", f"#/app/{a['slug']}")
         x += ["<entry>", f"<title>{escape(a['name'])} {escape(v['version'])}</title>", f'<link href="{escape(link)}"/>',
               f"<id>{escape(link)}/{escape(v['version'])}</id>", f"<updated>{when}</updated>",
               f"<author><name>{escape(a['owner'])}</name></author>",
               f"<summary>{escape(a['desc'] + (' - ' + v['notes'] if v.get('notes') else ''))}</summary>", "</entry>"]
     x.append("</feed>")
     open(os.path.join(ROOT, "feed.xml"), "w", encoding="utf-8").write("\n".join(x))
-    print(f"catalog.json: {len(apps)} apps")
+    print(f"catalog.json: {len(apps)} apps, data.json: {len(data)} data files")
+
+
+def build_data(now):
+    out = []
+    ddir = os.path.join(ROOT, "data")
+    for slug in sorted(os.listdir(ddir)) if os.path.isdir(ddir) else []:
+        mp = os.path.join(ddir, slug, "data.json")
+        if not os.path.exists(mp): continue
+        meta = json.load(open(mp, encoding="utf-8"))
+        if meta.get("hidden") or not meta.get("versions"): continue      # taken down by the store's owner
+        cur = meta["versions"][0]
+        path = f"data/{slug}/{cur['version']}/{cur['file']}"
+        if not os.path.exists(os.path.join(ROOT, path)): continue
+        e = {k: meta.get(k, "") for k in ("slug", "title", "category", "region", "desc", "owner", "created", "updated")}
+        e.update({k: cur.get(k) for k in ("version", "by", "name", "size", "sha256", "format", "label", "target", "type", "compress",
+                                          "records", "summary", "notes", "issue")})
+        e["file"] = path
+        e["versions"] = [{"version": v["version"], "published": v["published"], "by": v.get("by", ""), "notes": v.get("notes", ""),
+                          "size": v["size"], "sha256": v["sha256"], "target": v["target"],
+                          "file": f"data/{slug}/{v['version']}/{v['file']}"} for v in meta["versions"]]
+        out.append(e)
+    out.sort(key=lambda d: d["updated"], reverse=True)
+    json.dump({"store": 1, "built": now, "categories": datafile.CATEGORY_LABEL, "data": out},
+              open(os.path.join(ROOT, "data.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    return out
 
 
 if __name__ == "__main__":

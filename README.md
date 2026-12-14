@@ -14,6 +14,22 @@ A GitHub Action checks the package (format, CRC, size, the radio's slot limits),
 icon PNG from the package, rebuilds `catalog.json` and the page, and answers in the issue. An app belongs to the account that
 uploaded it first; only that account (or the store owner) can publish new versions of it.
 
+## Share data
+
+Data files for the radio's disk0 - FM station lists, satellite TLE sets / channels, shortwave schedules by region, maps made with
+the Manager, repeaters, places, a frequency DB, CW messages, other files - are shared the same way:
+
+1. Easiest: CEC RT-950 Manager → **Shared data** → *Share a file*: it zips the file and opens the form below filled in.
+2. Or open **[Share data](../../issues/new?template=upload-data.yml)** by hand: title, category, region, description, and one file
+   (a `.zip` holding it - GitHub takes no `.db` files - or a `.txt` / `.csv` / `.tle.txt` as it is), up to 512 KB.
+
+`tools/publish_data.py` (Action `publish-data.yml`) checks the file with `tools/datafile.py` (known formats are parsed: `FML1`,
+`SWDB` + CRC, `SATI`, `AIRM`, `AIR1`, `RPTR`, `PLAC`, `FDB1`, TLE checksums, CW lines; programs / app packages are refused), files it
+under `data/<slug>/<version>/` and records the disk0 name, type and storage (LZ4 or not) the Manager writes it with. `data.json`
+lists them; the page shows them under **Data**, the Manager on its *Shared data* page. Same rules as apps: an entry belongs to the
+account that shared it first (same title = same entry); hide one with `"hidden": true` in `data/<slug>/data.json`.
+Test: `python tools/test_publish_data.py` (sample uploads in a scratch copy, no network).
+
 ## How it works
 
 | Path | What |
@@ -25,7 +41,10 @@ uploaded it first; only that account (or the store owner) can publish new versio
 | `tools/cpk.py` | reads a package (no code is run), draws its icon |
 | `tools/publish.py` | an upload issue → a published version |
 | `tools/seed.py` | publish packages from a PC as the owner |
-| `.github/workflows/` | `publish.yml` (issues), `site.yml` (GitHub Pages) |
+| `data/<slug>/data.json`, `data/<slug>/<version>/` | shared data: owner, versions, the file |
+| `data.json` | built by `tools/build_catalog.py` from `data/` |
+| `tools/datafile.py`, `tools/publish_data.py` | data file checks, a "Share data" issue → a published file |
+| `.github/workflows/` | `publish.yml` / `publish-data.yml` (issues), `site.yml` (GitHub Pages) |
 
 Taking an app down: set `"hidden": true` in its `app.json` (or delete its folder) and push.
 

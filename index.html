@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RT-950 App Store</title>
-<meta name="description" content="Community apps for the RT-950 Pro radio with the CEC Dock firmware: browse, download, install with the CEC RT-950 Manager, upload your own.">
+<meta name="description" content="Community apps and data files for the RT-950 Pro radio with the CEC Dock firmware: browse, download, install with the CEC RT-950 Manager, share your own.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/atom+xml" title="New apps" href="feed.xml">
 <link rel="stylesheet" href="assets/style.css">
@@ -17,10 +17,12 @@
       <span><b>RT-950</b> App Store</span>
     </a>
     <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 1 0 4.2 12.6l4.6 4.6 1.4-1.4-4.6-4.6A7 7 0 0 0 10 3zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg>
-      <input id="q" type="search" placeholder="Search apps, e.g. FT8, satellite, CW" autocomplete="off"></label>
+      <input id="q" type="search" placeholder="Search apps and data, e.g. FT8, satellite, Seoul" autocomplete="off"></label>
     <nav class="links">
-      <a href="feed.xml" class="ghost" title="New apps as a feed (RSS / Atom)">Feed</a>
-      <a href="#/upload" class="btn">Upload an app</a>
+      <a href="#/" class="ghost tab" data-tab="apps">Apps</a>
+      <a href="#/data" class="ghost tab" data-tab="data" title="Shared data files for disk0: FM lists, satellites, shortwave stations, maps">Data</a>
+      <a href="feed.xml" class="ghost" title="New apps and data as a feed (RSS / Atom)">Feed</a>
+      <a href="#/upload" class="btn">Upload</a>
     </nav>
   </div>
 </header>

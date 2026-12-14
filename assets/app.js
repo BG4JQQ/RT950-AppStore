@@ -13,6 +13,7 @@ const REPO = (() => {
 const GH = REPO ? `https://github.com/${REPO}` : "#";
 $("#repo").href = GH;
 const UPLOAD = REPO ? `${GH}/issues/new?template=upload-app.yml` : "#";
+const SHARE = REPO ? `${GH}/issues/new?template=upload-data.yml` : "#";
 
 const CAT_LABEL = { radio: "Radio", digital: "Digital modes", aprs: "APRS", satellite: "Satellite", gps: "GPS", tools: "Tools", utility: "Utility",
   game: "Games", emulator: "Emulators", skin: "Skins", input: "Input", audio: "Audio", logging: "Logging", emergency: "Emergency",
@@ -22,7 +23,10 @@ const PERM = { tx: ["Transmits", "can key the transmitter (only when you press a
   xram: ["Extra RAM", "uses the large RAM"], bcast: ["Broadcast RX", "uses the Si4732 broadcast receiver"], audio: ["Audio", "plays or records sound"] };
 const KIND = { app: "App", skin: "Skin (look of the radio)", resident: "Resident service", keyboard: "Keyboard", popup: "Popup" };
 
-let CAT = null, state = { cat: "all", sort: "new", q: "" };
+let CAT = null, DATA = null, state = { cat: "all", sort: "new", q: "" }, dstate = { cat: "all", region: "all" };
+const DCAT = { fm: "FM broadcast list", satellite: "Satellites / TLE", shortwave: "Shortwave stations", map: "Map", other: "Other" };
+const DICON = { fm: "📻", satellite: "🛰️", shortwave: "📡", map: "🗺️", other: "📄" };
+const bytes = n => n < 10240 ? `${n.toLocaleString("en")} B` : kb(n);
 
 const days = iso => (Date.now() - Date.parse(iso)) / 864e5;
 const ago = iso => { const d = days(iso); return d < 1 ? "today" : d < 2 ? "yesterday" : d < 30 ? `${Math.floor(d)} days ago` : new Date(iso).toISOString().slice(0, 10); };
@@ -40,6 +44,11 @@ async function load() {
     const r = await fetch("catalog.json", { cache: "no-cache" });
     CAT = await r.json();
   } catch (e) { CAT = { apps: [] }; }
+  try {
+    const r = await fetch("data.json", { cache: "no-cache" });
+    DATA = r.ok ? await r.json() : null;
+  } catch (e) { DATA = null; }
+  if (!DATA || !Array.isArray(DATA.data)) DATA = { data: [], categories: DCAT };
   route();
 }
 
@@ -85,6 +94,8 @@ function home() {
     <h2 class="sec">New &amp; updated <small>check back often</small></h2>
     <div class="strip">${latest.map(a => `<a class="mini" href="#/app/${esc(a.slug)}"><img src="${esc(a.icon)}" alt="">
       <div><b>${esc(a.name)} ${esc(a.version)}</b><span>${esc(ago(a.updated))}</span></div></a>`).join("")}</div>`}
+    ${!searching && DATA.data.length ? `<h2 class="sec">Shared data <small>FM lists, satellites, shortwave stations, maps for disk0 - <a href="#/data">all ${DATA.data.length}</a></small></h2>
+    <div class="grid">${DATA.data.slice(0, 4).map(dcard).join("")}</div>` : ""}
     <h2 class="sec">${searching ? `${list.length} app${list.length === 1 ? "" : "s"}` : "All apps"}</h2>
     <div class="bar">
       <button class="chip ${state.cat === "all" ? "on" : ""}" data-cat="all">All<i>${apps.length}</i></button>
@@ -138,6 +149,8 @@ function detail(slug) {
 function upload() {
   document.title = "Upload an app - RT-950 App Store";
   view.innerHTML = `<a class="back" href="#/">← All apps</a>
+    <div class="panel" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><b style="flex:1">Sharing a data file (FM list, satellites, shortwave stations, a map)?</b>
+      <a class="btn" href="#/share">Share data instead</a></div>
     <h1 style="margin:0 0 6px">Upload your app</h1>
     <p class="note" style="font-size:15px;margin:0 0 20px">Anyone with a free GitHub account can publish. The name, version, category, icon, permissions and
       description are read from your package - you only attach the file and some screenshots. It is online a minute later.</p>
@@ -167,11 +180,118 @@ Nothing here is sold. Apps are checked automatically for their format, but not r
 New apps as a feed: feed.xml (RSS / Atom readers).</p></div>`;
 }
 
+/* ---------------- shared data (data.json, tools/publish_data.py) ---------------- */
+function dmatch(d) {
+  if (dstate.cat !== "all" && d.category !== dstate.cat) return false;
+  if (dstate.region !== "all" && (d.region || "-") !== dstate.region) return false;
+  const q = state.q.trim().toLowerCase();
+  return !q || [d.title, d.desc, d.region, d.summary, d.label, d.target, d.owner, d.by, DCAT[d.category]].join(" ").toLowerCase().includes(q);
+}
+
+function dcard(d) {
+  return `<a class="card" href="#/data/${esc(d.slug)}">${days(d.created) < 21 ? '<span class="badge">NEW</span>' : days(d.updated) < 14 ? '<span class="badge upd">UPDATED</span>' : ""}
+    <div class="head"><div class="dicon">${DICON[d.category] || "📄"}</div>
+      <div><h3>${esc(d.title)}</h3><div class="sub">${esc(d.version)} · ${esc(d.by || d.owner)} · ${bytes(d.size)}</div></div></div>
+    <p>${esc(d.summary)}</p>
+    <div class="tags"><span class="tag">${esc(DCAT[d.category] || d.category)}</span>${d.region ? `<span class="tag">${esc(d.region)}</span>` : ""}
+      <span class="tag mono">disk0 ${esc(d.target)}</span><span class="tag">${esc(ago(d.updated))}</span></div></a>`;
+}
+
+function dataHome() {
+  document.title = "Shared data - RT-950 App Store";
+  const all = DATA.data, counts = {}, regions = {};
+  all.forEach(d => { counts[d.category] = (counts[d.category] || 0) + 1; const r = d.region || "-"; regions[r] = (regions[r] || 0) + 1; });
+  const list = all.filter(dmatch);
+  view.innerHTML = `<section class="hero"><div><h1>Shared <em>data</em> for disk0</h1>
+      <p>FM station lists, satellite TLE sets, shortwave schedules by region, maps made with the Manager - shared by RT-950 users.
+         Write one into your radio's disk0 with the CEC RT-950 Manager, as a new file or over the one you have.</p>
+      <div class="stats"><div><b>${all.length}</b>files</div><div><b>${new Set(all.map(d => d.owner)).size}</b>contributors</div>
+        <div><b>${all.length ? ago(all[0].updated) : "-"}</b>last update</div></div></div>
+    <div class="howto"><h3>Put a file on the radio</h3><ol>
+      <li>Open the <b>CEC RT-950 Manager</b>, connect the radio</li>
+      <li><b>Shared data</b> page: pick a file</li>
+      <li><b>Write to disk0</b> - the Manager backs up a file it replaces</li></ol>
+      <p class="note" style="margin:10px 0 0"><a href="#/share">Share your own file →</a></p></div></section>
+    <h2 class="sec">${list.length} file${list.length === 1 ? "" : "s"}</h2>
+    <div class="bar">
+      <button class="chip ${dstate.cat === "all" ? "on" : ""}" data-dcat="all">All<i>${all.length}</i></button>
+      ${Object.keys(DCAT).filter(c => counts[c]).map(c => `<button class="chip ${dstate.cat === c ? "on" : ""}" data-dcat="${c}">${DICON[c]} ${esc(DCAT[c])}<i>${counts[c]}</i></button>`).join("")}
+      <select id="region" aria-label="Region"><option value="all">All regions</option>
+        ${Object.keys(regions).sort().map(r => `<option value="${esc(r)}">${esc(r === "-" ? "(no region)" : r)} (${regions[r]})</option>`).join("")}</select>
+    </div>
+    ${list.length ? `<div class="grid">${list.map(dcard).join("")}</div>` : `<div class="empty">${all.length ? "No file matches." : "Nothing shared yet."} <a href="#/share">Share one?</a></div>`}`;
+  $("#region").value = dstate.region;
+  $("#region").onchange = e => { dstate.region = e.target.value; dataHome(); };
+  view.querySelectorAll("[data-dcat]").forEach(b => b.onclick = () => { dstate.cat = b.dataset.dcat; dataHome(); });
+}
+
+function dataDetail(slug) {
+  const d = DATA.data.find(x => x.slug === slug);
+  if (!d) { view.innerHTML = `<a class="back" href="#/data">← All data</a><div class="empty">This file is not in the store (any more).</div>`; return; }
+  document.title = `${d.title} - RT-950 App Store`;
+  view.innerHTML = `<a class="back" href="#/data">← All data</a>
+    <div class="detail"><div>
+      <div class="dhead"><div class="dicon big">${DICON[d.category] || "📄"}</div><div>
+        <h1>${esc(d.title)}</h1><div class="sub">${esc(d.version)} · shared by ${esc(d.by || d.owner)} · ${esc(d.label)}</div>
+        <div class="tags" style="margin-top:8px"><a class="tag" href="#/data" data-dgoto="${esc(d.category)}">${esc(DCAT[d.category] || d.category)}</a>${d.region ? `<span class="tag">${esc(d.region)}</span>` : ""}</div>
+        <p class="lead">${esc(d.summary)}</p></div></div>
+      <div class="panel"><h3>Description</h3><p class="about">${esc(d.desc)}</p></div>
+      ${d.notes ? `<div class="panel"><h3>What's new in ${esc(d.version)}</h3><p class="about">${esc(d.notes)}</p></div>` : ""}
+      <div class="panel"><h3>Versions</h3><ul class="vers">${d.versions.map(v => `<li><b>${esc(v.version)}</b> · ${esc(v.published.slice(0, 10))} · ${esc(v.by)} · ${bytes(v.size)} ·
+        <a href="${esc(v.file)}" download>download</a>${v.notes ? `<div class="n">${esc(v.notes)}</div>` : ""}</li>`).join("")}</ul></div>
+    </div><aside>
+      <div class="panel dl"><a class="btn big" href="${esc(d.file)}" download="${esc(d.name || d.target.split("/").pop())}">Download ${esc(d.name || d.target)}</a>
+        <p class="note">Easiest: in the <b>CEC RT-950 Manager</b>, <b>Shared data</b> → ${esc(d.title)} → <b>Write to disk0</b>. It goes to
+          <b>${esc(d.target)}</b>${d.compress ? " (stored LZ4 compressed, as the Manager's own page does)" : ""}; a file with that name is backed up first, then replaced.</p>
+        <div class="hash">SHA-256 ${esc(d.sha256)}</div></div>
+      <div class="panel"><h3>Details</h3><dl class="facts">
+        <dt>Category</dt><dd>${esc(DCAT[d.category] || d.category)}</dd>
+        <dt>Region</dt><dd>${esc(d.region || "-")}</dd>
+        <dt>Format</dt><dd>${esc(d.label)}</dd>
+        <dt>File</dt><dd>${esc(d.name)}</dd>
+        <dt>Size</dt><dd>${bytes(d.size)}</dd>
+        <dt>disk0</dt><dd class="mono">${esc(d.target)}${d.compress ? " · LZ4" : ""}</dd>
+        <dt>Version</dt><dd>${esc(d.version)}</dd>
+        <dt>Updated</dt><dd>${esc(d.updated.slice(0, 10))} (${esc(ago(d.updated))})</dd>
+        <dt>Uploader</dt><dd><a href="https://github.com/${esc(d.by || d.owner)}">@${esc(d.by || d.owner)}</a></dd>
+        ${d.by && d.by !== d.owner ? `<dt>Owner</dt><dd><a href="https://github.com/${esc(d.owner)}">@${esc(d.owner)}</a></dd>` : ""}</dl></div>
+      <div class="panel"><p class="note" style="margin:0">Wrong or outdated data? <a href="${GH}/issues/new?title=${encodeURIComponent(`[Report] data ${d.title} ${d.version}`)}">Tell us</a></p></div>
+    </aside></div>`;
+  view.querySelectorAll("[data-dgoto]").forEach(t => t.onclick = () => { dstate.cat = t.dataset.dgoto; dstate.region = "all"; });
+  window.scrollTo(0, 0);
+}
+
+function share() {
+  document.title = "Share data - RT-950 App Store";
+  view.innerHTML = `<a class="back" href="#/data">← All data</a>
+    <h1 style="margin:0 0 6px">Share a data file</h1>
+    <p class="note" style="font-size:15px;margin:0 0 20px">An FM list for your city, a satellite set, a shortwave schedule for your region, a map you made:
+      anyone with a free GitHub account can share it. It is checked and online a minute later.</p>
+    <div class="steps">
+      <div class="step"><h3>Easiest: from the Manager</h3><p>CEC RT-950 Manager → <b>Shared data</b> → <b>Share a file…</b>: pick a disk0 file of your radio
+        (or a file on the PC), give it a title, category, region and description. The Manager zips the file, shows it in a folder and opens this
+        form already filled in - you only drag the zip in and submit. No password or token is stored anywhere.</p></div>
+      <div class="step"><h3>Or by hand</h3><p>Files the Manager makes are recognised: <code>fmlist.db</code>, <code>sats.tle</code>, <code>satinfo.db</code>,
+        <code>swlist.db</code>, <code>maps/*.db</code>, <code>airmap.db</code>, <code>airports.db</code>, <code>repeaters.db</code>, <code>places.db</code>,
+        <code>freq.fdb</code>, <code>*.cw</code>. Get one with the Manager's Disk0 page → <b>Save file…</b>. Put it in a .zip (GitHub takes no .db files);
+        text files (.txt, .csv, a TLE as <code>.tle.txt</code>) may go as they are.</p>
+        <p style="margin-top:12px"><a class="btn big amb" href="${SHARE}">Open the share form on GitHub</a></p></div>
+    </div>
+    <div class="panel" style="margin-top:20px"><h3>Rules</h3><ul class="note" style="margin:0;padding-left:18px">
+      <li>One file per entry, up to 512 KB (disk0 holds 400-548 KB). Known formats are parsed and must be valid; programs and app packages are refused.</li>
+      <li>An entry belongs to the account that shared it first: only that account can publish new versions (same title).</li>
+      <li>Share only data you made or may share (open data, your own lists). Wrong or harmful files are removed.</li></ul></div>`;
+}
+
 function route() {
   if (!CAT) return;
   document.title = "RT-950 App Store";
   const h = location.hash.replace(/^#\/?/, "");
+  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("on", (t.dataset.tab === "data") === h.startsWith("data") && !["upload", "share", "about"].includes(h)));
   if (h.startsWith("app/")) detail(decodeURIComponent(h.slice(4)));
+  else if (h.startsWith("data/")) dataDetail(decodeURIComponent(h.slice(5)));
+  else if (h === "data") dataHome();
+  else if (h === "share") share();
   else if (h === "upload") upload();
   else if (h === "about") about();
   else home();
@@ -180,7 +300,8 @@ function route() {
 window.addEventListener("hashchange", route);
 $("#q").addEventListener("input", e => {
   state.q = e.target.value;
-  if (location.hash && location.hash !== "#/") location.hash = "#/"; else home();
+  if (location.hash.startsWith("#/data")) { if (location.hash !== "#/data") location.hash = "#/data"; else dataHome(); }
+  else if (location.hash && location.hash !== "#/") location.hash = "#/"; else home();
 });
 $("#lightbox").onclick = () => { $("#lightbox").hidden = true; };
 document.addEventListener("keydown", e => { if (e.key === "Escape") $("#lightbox").hidden = true; });
