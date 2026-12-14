@@ -1,0 +1,20 @@
+{
+ "slug": "ant-analyzer",
+ "owner": "phdlee",
+ "created": "2026-12-14T16:17:25Z",
+ "versions": [
+  {
+   "version": "2.0",
+   "published": "2026-12-14T16:17:25Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 19616,
+   "crc": "C8ADE02A",
+   "sha256": "554736a410fa2e8564e20afc025caf967cf7ad44fc81095f1c4c14e9516e9549",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-15"
+  }
+ ],
+ "updated": "2026-12-14T16:17:25Z"
+}
