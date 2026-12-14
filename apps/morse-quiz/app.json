@@ -1,0 +1,20 @@
+{
+ "slug": "morse-quiz",
+ "owner": "phdlee",
+ "created": "2026-12-14T16:27:24Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-14T16:27:24Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 15868,
+   "crc": "399D59BC",
+   "sha256": "81d6edb3ff58d358803109bcadad422a8f5d382302c00ba0e29b7b85a4178913",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-15"
+  }
+ ],
+ "updated": "2026-12-14T16:27:24Z"
+}
