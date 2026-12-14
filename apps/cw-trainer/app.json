@@ -5,12 +5,12 @@
  "versions": [
   {
    "version": "1.0",
-   "published": "2026-12-05T17:13:17Z",
+   "published": "2026-12-14T16:26:50Z",
    "issue": 0,
    "by": "phdlee",
-   "size": 50812,
-   "crc": "E375627C",
-   "sha256": "c81c1c0ff4517d2b718eb06b7d5df8f871155abe5c97598fa2391be4c266799d",
+   "size": 8456,
+   "crc": "342FAF2F",
+   "sha256": "35b0faaa50958f1b8dbe694ddd96d261d84ad9526b8f8ff56679f5ab5d8be6da",
    "shots": [
     "shot1.png",
     "shot2.png",
@@ -19,8 +19,8 @@
     "shot5.png",
     "shot6.png"
    ],
-   "notes": "Beta release for the Dock firmware (2026-12-06)",
-   "date": "2026-12-05"
+   "notes": "Update.",
+   "date": "2026-12-15"
   },
   {
    "version": "0.1",
@@ -42,5 +42,5 @@
    "date": "2026-12-05"
   }
  ],
- "updated": "2026-12-05T17:13:17Z"
+ "updated": "2026-12-14T16:26:50Z"
 }
