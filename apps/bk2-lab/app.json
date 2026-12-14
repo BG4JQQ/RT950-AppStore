@@ -1,0 +1,20 @@
+{
+ "slug": "bk2-lab",
+ "owner": "phdlee",
+ "created": "2026-12-14T16:19:11Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-14T16:19:11Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 9524,
+   "crc": "55D7B768",
+   "sha256": "12e40d823c822666e0a41c8a743f878a0cf036fca3803351b964066e5e37861d",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-15"
+  }
+ ],
+ "updated": "2026-12-14T16:19:11Z"
+}
