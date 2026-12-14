@@ -1,0 +1,20 @@
+{
+ "slug": "2048",
+ "owner": "phdlee",
+ "created": "2026-12-14T16:24:53Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-14T16:24:53Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 8600,
+   "crc": "776FED7E",
+   "sha256": "76dddc6f387931303ddfc9651d4a8b56a8a59f7bf2d18da146b189c1849b94f2",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-15"
+  }
+ ],
+ "updated": "2026-12-14T16:24:53Z"
+}
