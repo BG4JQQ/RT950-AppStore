@@ -2,16 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-14T07:19:06Z</updated>
+<updated>2026-12-14T07:26:07Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
-<entry>
-<title>Ankara FM stations guide sample (TR) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/ankara-fm-stations-guide-sample-tr"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/ankara-fm-stations-guide-sample-tr/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 148 lines - First shared sample on the RT-950 App Store.</summary>
-</entry>
 <entry>
 <title>Ankara FM stations (TR sample) 1</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/data/ankara-fm-stations-tr-sample"/>
@@ -19,14 +11,6 @@
 <updated>2026-12-14T07:19:06Z</updated>
 <author><name>phdlee</name></author>
 <summary>18 FM stations, 88.0-107.0 MHz - First shared sample on the RT-950 App Store.</summary>
-</entry>
-<entry>
-<title>Beijing area FM stations guide sample (ZH) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/beijing-area-fm-stations-guide-sample-zh"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/beijing-area-fm-stations-guide-sample-zh/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 233 lines - First shared sample on the RT-950 App Store.</summary>
 </entry>
 <entry>
 <title>Beijing area FM stations (ZH sample) 1</title>
@@ -45,36 +29,12 @@
 <summary>17 FM stations, 88.8-107.5 MHz - First shared sample on the RT-950 App Store.</summary>
 </entry>
 <entry>
-<title>Berlin FM stations guide sample (DE) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/berlin-fm-stations-guide-sample-de"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/berlin-fm-stations-guide-sample-de/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 140 lines - First shared sample on the RT-950 App Store.</summary>
-</entry>
-<entry>
-<title>Hanoi FM stations guide sample (VI) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/hanoi-fm-stations-guide-sample-vi"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/hanoi-fm-stations-guide-sample-vi/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 100 lines - First shared sample on the RT-950 App Store.</summary>
-</entry>
-<entry>
 <title>Hanoi FM stations (VI sample) 1</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/data/hanoi-fm-stations-vi-sample"/>
 <id>https://phdlee.github.io/RT950-AppStore/#/data/hanoi-fm-stations-vi-sample/1</id>
 <updated>2026-12-14T07:19:06Z</updated>
 <author><name>phdlee</name></author>
 <summary>12 FM stations, 90.0-107.7 MHz - First shared sample on the RT-950 App Store.</summary>
-</entry>
-<entry>
-<title>Jakarta FM stations guide sample (ID) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/jakarta-fm-stations-guide-sample-id"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/jakarta-fm-stations-guide-sample-id/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 156 lines - First shared sample on the RT-950 App Store.</summary>
 </entry>
 <entry>
 <title>Jakarta FM stations (ID sample) 1</title>
@@ -93,14 +53,6 @@
 <summary>binary data, 68586 bytes - First shared sample on the RT-950 App Store.</summary>
 </entry>
 <entry>
-<title>Kanto FM stations guide sample (JA) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/kanto-fm-stations-guide-sample-ja"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/kanto-fm-stations-guide-sample-ja/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 389 lines - First shared sample on the RT-950 App Store.</summary>
-</entry>
-<entry>
 <title>Kanto FM stations (JA sample) 1</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/data/kanto-fm-stations-ja-sample"/>
 <id>https://phdlee.github.io/RT950-AppStore/#/data/kanto-fm-stations-ja-sample/1</id>
@@ -109,28 +61,12 @@
 <summary>30 FM stations, 76.5-93.0 MHz - First shared sample on the RT-950 App Store.</summary>
 </entry>
 <entry>
-<title>Kyiv FM stations guide sample (UK) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/kyiv-fm-stations-guide-sample-uk"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/kyiv-fm-stations-guide-sample-uk/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 116 lines - First shared sample on the RT-950 App Store.</summary>
-</entry>
-<entry>
 <title>Kyiv FM stations (UK sample) 1</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/data/kyiv-fm-stations-uk-sample"/>
 <id>https://phdlee.github.io/RT950-AppStore/#/data/kyiv-fm-stations-uk-sample/1</id>
 <updated>2026-12-14T07:19:06Z</updated>
 <author><name>phdlee</name></author>
 <summary>14 FM stations, 88.4-107.4 MHz - First shared sample on the RT-950 App Store.</summary>
-</entry>
-<entry>
-<title>Lisbon FM stations guide sample (PT) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/lisbon-fm-stations-guide-sample-pt"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/lisbon-fm-stations-guide-sample-pt/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 124 lines - First shared sample on the RT-950 App Store.</summary>
 </entry>
 <entry>
 <title>Lisbon FM stations (PT sample) 1</title>
@@ -149,22 +85,6 @@
 <summary>17 FM stations, 88.2-107.0 MHz - First shared sample on the RT-950 App Store.</summary>
 </entry>
 <entry>
-<title>Madrid FM stations guide sample (ES) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/madrid-fm-stations-guide-sample-es"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/madrid-fm-stations-guide-sample-es/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 140 lines - First shared sample on the RT-950 App Store.</summary>
-</entry>
-<entry>
-<title>Moscow FM stations guide sample (RU) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/moscow-fm-stations-guide-sample-ru"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/moscow-fm-stations-guide-sample-ru/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 148 lines - First shared sample on the RT-950 App Store.</summary>
-</entry>
-<entry>
 <title>Moscow FM stations (RU sample) 1</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/data/moscow-fm-stations-ru-sample"/>
 <id>https://phdlee.github.io/RT950-AppStore/#/data/moscow-fm-stations-ru-sample/1</id>
@@ -179,22 +99,6 @@
 <updated>2026-12-14T07:19:06Z</updated>
 <author><name>phdlee</name></author>
 <summary>21 FM stations, 87.8-107.1 MHz - First shared sample on the RT-950 App Store.</summary>
-</entry>
-<entry>
-<title>Paris FM stations guide sample (FR) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/paris-fm-stations-guide-sample-fr"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/paris-fm-stations-guide-sample-fr/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 172 lines - First shared sample on the RT-950 App Store.</summary>
-</entry>
-<entry>
-<title>Rome FM stations guide sample (IT) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/rome-fm-stations-guide-sample-it"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/rome-fm-stations-guide-sample-it/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 132 lines - First shared sample on the RT-950 App Store.</summary>
 </entry>
 <entry>
 <title>Rome FM stations (IT sample) 1</title>
@@ -213,22 +117,6 @@
 <summary>10 FM stations, 88.1-107.7 MHz - First shared sample on the RT-950 App Store.</summary>
 </entry>
 <entry>
-<title>Seoul FM stations guide sample (EN) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/seoul-fm-stations-guide-sample-en"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/seoul-fm-stations-guide-sample-en/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 41 lines - First shared sample on the RT-950 App Store.</summary>
-</entry>
-<entry>
-<title>Seoul FM stations guide sample (KO) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/seoul-fm-stations-guide-sample-ko"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/seoul-fm-stations-guide-sample-ko/1</id>
-<updated>2026-12-14T07:19:06Z</updated>
-<author><name>phdlee</name></author>
-<summary>text, 451 lines - First shared sample on the RT-950 App Store.</summary>
-</entry>
-<entry>
 <title>Seoul FM stations (KO sample) 1</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/data/seoul-fm-stations-ko-sample"/>
 <id>https://phdlee.github.io/RT950-AppStore/#/data/seoul-fm-stations-ko-sample/1</id>
@@ -237,11 +125,123 @@
 <summary>26 FM stations, 89.1-107.7 MHz - First shared sample on the RT-950 App Store.</summary>
 </entry>
 <entry>
-<title>Warsaw FM stations guide sample (PL) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/warsaw-fm-stations-guide-sample-pl"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/warsaw-fm-stations-guide-sample-pl/1</id>
+<title>Warsaw FM stations (PL sample) 1</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/data/warsaw-fm-stations-pl-sample"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/data/warsaw-fm-stations-pl-sample/1</id>
 <updated>2026-12-14T07:19:06Z</updated>
 <author><name>phdlee</name></author>
-<summary>text, 132 lines - First shared sample on the RT-950 App Store.</summary>
+<summary>16 FM stations, 88.8-107.5 MHz - First shared sample on the RT-950 App Store.</summary>
+</entry>
+<entry>
+<title>JS8CALL+KBD 1.5</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/js8call-kbd"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/js8call-kbd/1.5</id>
+<updated>2026-12-14T05:44:58Z</updated>
+<author><name>phdlee</name></author>
+<summary>JS8CALL with keyboard: goes on receiving while you type - Update.</summary>
+</entry>
+<entry>
+<title>JS8CALL 1.5</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/js8call"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/js8call/1.5</id>
+<updated>2026-12-14T05:44:25Z</updated>
+<author><name>phdlee</name></author>
+<summary>JS8 weak signal text contacts, compatible with JS8Call - Update.</summary>
+</entry>
+<entry>
+<title>CEC FM ES 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-es"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-es/1.0</id>
+<updated>2026-12-14T05:43:52Z</updated>
+<author><name>phdlee</name></author>
+<summary>Spanish FM radio: RDS, on-air guide, presets, auto store - First version on the store.</summary>
+</entry>
+<entry>
+<title>CEC FM PT 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-pt"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-pt/1.0</id>
+<updated>2026-12-14T05:43:18Z</updated>
+<author><name>phdlee</name></author>
+<summary>Portuguese FM radio: RDS, on-air guide, presets, auto store - First version on the store.</summary>
+</entry>
+<entry>
+<title>CEC FM FR 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-fr"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-fr/1.0</id>
+<updated>2026-12-14T05:42:45Z</updated>
+<author><name>phdlee</name></author>
+<summary>French FM radio: RDS, on-air guide, presets, auto store - First version on the store.</summary>
+</entry>
+<entry>
+<title>CEC FM DE 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-de"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-de/1.0</id>
+<updated>2026-12-14T05:42:12Z</updated>
+<author><name>phdlee</name></author>
+<summary>German FM radio: RDS, on-air guide, presets, auto store - First version on the store.</summary>
+</entry>
+<entry>
+<title>CEC FM IT 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-it"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-it/1.0</id>
+<updated>2026-12-14T05:41:39Z</updated>
+<author><name>phdlee</name></author>
+<summary>Italian FM radio: RDS, on-air guide, presets, auto store - First version on the store.</summary>
+</entry>
+<entry>
+<title>CEC FM PL 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-pl"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-pl/1.0</id>
+<updated>2026-12-14T05:41:05Z</updated>
+<author><name>phdlee</name></author>
+<summary>Polish FM radio: RDS, on-air guide, presets, auto store - First version on the store.</summary>
+</entry>
+<entry>
+<title>CEC FM TR 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-tr"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-tr/1.0</id>
+<updated>2026-12-14T05:40:32Z</updated>
+<author><name>phdlee</name></author>
+<summary>Turkish FM radio: RDS, on-air guide, presets, auto store - First version on the store.</summary>
+</entry>
+<entry>
+<title>CEC FM ID 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-id"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-id/1.0</id>
+<updated>2026-12-14T05:39:59Z</updated>
+<author><name>phdlee</name></author>
+<summary>Indonesian FM radio: RDS, on-air guide, presets, auto store - First version on the store.</summary>
+</entry>
+<entry>
+<title>CEC FM VI 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-vi"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-vi/1.0</id>
+<updated>2026-12-14T05:39:25Z</updated>
+<author><name>phdlee</name></author>
+<summary>Vietnamese FM radio: RDS, on-air guide, presets, auto store - First version on the store.</summary>
+</entry>
+<entry>
+<title>CEC FM RU 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-ru"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-ru/1.0</id>
+<updated>2026-12-14T05:38:52Z</updated>
+<author><name>phdlee</name></author>
+<summary>Russian FM radio: RDS, on-air guide, presets, auto store - First version on the store.</summary>
+</entry>
+<entry>
+<title>CEC FM UK 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-uk"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-uk/1.0</id>
+<updated>2026-12-14T05:38:19Z</updated>
+<author><name>phdlee</name></author>
+<summary>Ukrainian FM radio: RDS, on-air guide, presets, auto store - First version on the store.</summary>
+</entry>
+<entry>
+<title>CEC FM ZH 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-zh"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-zh/1.0</id>
+<updated>2026-12-14T05:37:46Z</updated>
+<author><name>phdlee</name></author>
+<summary>Chinese FM radio: RDS, on-air guide, presets, auto store - First version on the store.</summary>
 </entry>
 </feed>
