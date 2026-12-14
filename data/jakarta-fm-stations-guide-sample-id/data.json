@@ -1,0 +1,30 @@
+{
+ "slug": "jakarta-fm-stations-guide-sample-id",
+ "owner": "phdlee",
+ "created": "2026-12-14T07:19:06Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-14T07:19:06Z",
+   "issue": 9016,
+   "by": "phdlee",
+   "file": "id-sampleguide.txt",
+   "name": "sampleguide.txt",
+   "size": 5758,
+   "sha256": "d8f0730dcc93338d12937f86412efb3f6a16b29b43189c01a50974c13fc444e1",
+   "format": "text",
+   "label": "Text file",
+   "target": "cec-fm/id-sampleguide.txt",
+   "type": 2,
+   "compress": false,
+   "records": 156,
+   "summary": "text, 156 lines",
+   "notes": "First shared sample on the RT-950 App Store."
+  }
+ ],
+ "title": "Jakarta FM stations guide sample (ID)",
+ "category": "other",
+ "region": "Indonesia - Jakarta",
+ "desc": "Sample FM station + programme guide in Manager import format (FM_IMPORT_FORMAT.md). Use it as a starting point or as a prompt example for Generate stations + programme guide with AI (Gemini) in the CEC RT-950 Manager. Import on FM stations > Import, then Upload to write fmlist.db and fmprog.db to disk0. Capital-area schedules; expand coverage the same way. Open data / sample for CEC FM language packs.",
+ "updated": "2026-12-14T07:19:06Z"
+}

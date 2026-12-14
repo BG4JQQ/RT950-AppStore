@@ -1,0 +1,148 @@
+#lang,tr
+[stations]
+88.0,TRT FM,Ank
+90.6,TRT Radyo1,Ank
+91.8,Best FM,Ank
+93.0,Power Turk,Ank
+94.0,Radyo 7,Ank
+94.9,TRT 3,Ank
+96.0,Metro FM,Ank
+97.4,Number1,Ank
+98.0,Joy Turk,Ank
+99.5,Radyo D,Ank
+100.8,Alem FM,Ank
+101.6,Show Radyo,Ank
+102.4,Kral FM,Ank
+103.5,Virgin Rad,Ank
+104.2,Slow Turk,Ank
+105.0,Fenomen,Ank
+106.1,Pal FM,Ank
+107.0,Radyo Viva,Ank
+[programs]
+#tz,+03:00
+88.0,Daily,00:00,06:00,Gece müzik,,Easy
+88.0,Daily,06:00,09:00,Sabah bilgi,,Info
+88.0,Daily,09:00,12:00,Sabah hit,,Pop
+88.0,Daily,12:00,15:00,Öğlen,,Varied
+88.0,Daily,15:00,18:00,Öğleden sn.,,Pop
+88.0,Daily,18:00,21:00,Akşam bilgi,,Info
+88.0,Daily,21:00,24:00,Gece soft,,Easy
+90.6,Daily,00:00,06:00,Gece müzik,,Easy
+90.6,Daily,06:00,09:00,Sabah bilgi,,Info
+90.6,Daily,09:00,12:00,Sabah hit,,Pop
+90.6,Daily,12:00,15:00,Öğlen,,Varied
+90.6,Daily,15:00,18:00,Öğleden sn.,,Pop
+90.6,Daily,18:00,21:00,Akşam bilgi,,Info
+90.6,Daily,21:00,24:00,Gece soft,,Easy
+91.8,Daily,00:00,06:00,Gece müzik,,Easy
+91.8,Daily,06:00,09:00,Sabah bilgi,,Info
+91.8,Daily,09:00,12:00,Sabah hit,,Pop
+91.8,Daily,12:00,15:00,Öğlen,,Varied
+91.8,Daily,15:00,18:00,Öğleden sn.,,Pop
+91.8,Daily,18:00,21:00,Akşam bilgi,,Info
+91.8,Daily,21:00,24:00,Gece soft,,Easy
+93.0,Daily,00:00,06:00,Gece müzik,,Easy
+93.0,Daily,06:00,09:00,Sabah bilgi,,Info
+93.0,Daily,09:00,12:00,Sabah hit,,Pop
+93.0,Daily,12:00,15:00,Öğlen,,Varied
+93.0,Daily,15:00,18:00,Öğleden sn.,,Pop
+93.0,Daily,18:00,21:00,Akşam bilgi,,Info
+93.0,Daily,21:00,24:00,Gece soft,,Easy
+94.0,Daily,00:00,06:00,Gece müzik,,Easy
+94.0,Daily,06:00,09:00,Sabah bilgi,,Info
+94.0,Daily,09:00,12:00,Sabah hit,,Pop
+94.0,Daily,12:00,15:00,Öğlen,,Varied
+94.0,Daily,15:00,18:00,Öğleden sn.,,Pop
+94.0,Daily,18:00,21:00,Akşam bilgi,,Info
+94.0,Daily,21:00,24:00,Gece soft,,Easy
+94.9,Daily,00:00,06:00,Gece müzik,,Easy
+94.9,Daily,06:00,09:00,Sabah bilgi,,Info
+94.9,Daily,09:00,12:00,Sabah hit,,Pop
+94.9,Daily,12:00,15:00,Öğlen,,Varied
+94.9,Daily,15:00,18:00,Öğleden sn.,,Pop
+94.9,Daily,18:00,21:00,Akşam bilgi,,Info
+94.9,Daily,21:00,24:00,Gece soft,,Easy
+96.0,Daily,00:00,06:00,Gece müzik,,Easy
+96.0,Daily,06:00,09:00,Sabah bilgi,,Info
+96.0,Daily,09:00,12:00,Sabah hit,,Pop
+96.0,Daily,12:00,15:00,Öğlen,,Varied
+96.0,Daily,15:00,18:00,Öğleden sn.,,Pop
+96.0,Daily,18:00,21:00,Akşam bilgi,,Info
+96.0,Daily,21:00,24:00,Gece soft,,Easy
+97.4,Daily,00:00,06:00,Gece müzik,,Easy
+97.4,Daily,06:00,09:00,Sabah bilgi,,Info
+97.4,Daily,09:00,12:00,Sabah hit,,Pop
+97.4,Daily,12:00,15:00,Öğlen,,Varied
+97.4,Daily,15:00,18:00,Öğleden sn.,,Pop
+97.4,Daily,18:00,21:00,Akşam bilgi,,Info
+97.4,Daily,21:00,24:00,Gece soft,,Easy
+98.0,Daily,00:00,06:00,Gece müzik,,Easy
+98.0,Daily,06:00,09:00,Sabah bilgi,,Info
+98.0,Daily,09:00,12:00,Sabah hit,,Pop
+98.0,Daily,12:00,15:00,Öğlen,,Varied
+98.0,Daily,15:00,18:00,Öğleden sn.,,Pop
+98.0,Daily,18:00,21:00,Akşam bilgi,,Info
+98.0,Daily,21:00,24:00,Gece soft,,Easy
+99.5,Daily,00:00,06:00,Gece müzik,,Easy
+99.5,Daily,06:00,09:00,Sabah bilgi,,Info
+99.5,Daily,09:00,12:00,Sabah hit,,Pop
+99.5,Daily,12:00,15:00,Öğlen,,Varied
+99.5,Daily,15:00,18:00,Öğleden sn.,,Pop
+99.5,Daily,18:00,21:00,Akşam bilgi,,Info
+99.5,Daily,21:00,24:00,Gece soft,,Easy
+100.8,Daily,00:00,06:00,Gece müzik,,Easy
+100.8,Daily,06:00,09:00,Sabah bilgi,,Info
+100.8,Daily,09:00,12:00,Sabah hit,,Pop
+100.8,Daily,12:00,15:00,Öğlen,,Varied
+100.8,Daily,15:00,18:00,Öğleden sn.,,Pop
+100.8,Daily,18:00,21:00,Akşam bilgi,,Info
+100.8,Daily,21:00,24:00,Gece soft,,Easy
+101.6,Daily,00:00,06:00,Gece müzik,,Easy
+101.6,Daily,06:00,09:00,Sabah bilgi,,Info
+101.6,Daily,09:00,12:00,Sabah hit,,Pop
+101.6,Daily,12:00,15:00,Öğlen,,Varied
+101.6,Daily,15:00,18:00,Öğleden sn.,,Pop
+101.6,Daily,18:00,21:00,Akşam bilgi,,Info
+101.6,Daily,21:00,24:00,Gece soft,,Easy
+102.4,Daily,00:00,06:00,Gece müzik,,Easy
+102.4,Daily,06:00,09:00,Sabah bilgi,,Info
+102.4,Daily,09:00,12:00,Sabah hit,,Pop
+102.4,Daily,12:00,15:00,Öğlen,,Varied
+102.4,Daily,15:00,18:00,Öğleden sn.,,Pop
+102.4,Daily,18:00,21:00,Akşam bilgi,,Info
+102.4,Daily,21:00,24:00,Gece soft,,Easy
+103.5,Daily,00:00,06:00,Gece müzik,,Easy
+103.5,Daily,06:00,09:00,Sabah bilgi,,Info
+103.5,Daily,09:00,12:00,Sabah hit,,Pop
+103.5,Daily,12:00,15:00,Öğlen,,Varied
+103.5,Daily,15:00,18:00,Öğleden sn.,,Pop
+103.5,Daily,18:00,21:00,Akşam bilgi,,Info
+103.5,Daily,21:00,24:00,Gece soft,,Easy
+104.2,Daily,00:00,06:00,Gece müzik,,Easy
+104.2,Daily,06:00,09:00,Sabah bilgi,,Info
+104.2,Daily,09:00,12:00,Sabah hit,,Pop
+104.2,Daily,12:00,15:00,Öğlen,,Varied
+104.2,Daily,15:00,18:00,Öğleden sn.,,Pop
+104.2,Daily,18:00,21:00,Akşam bilgi,,Info
+104.2,Daily,21:00,24:00,Gece soft,,Easy
+105.0,Daily,00:00,06:00,Gece müzik,,Easy
+105.0,Daily,06:00,09:00,Sabah bilgi,,Info
+105.0,Daily,09:00,12:00,Sabah hit,,Pop
+105.0,Daily,12:00,15:00,Öğlen,,Varied
+105.0,Daily,15:00,18:00,Öğleden sn.,,Pop
+105.0,Daily,18:00,21:00,Akşam bilgi,,Info
+105.0,Daily,21:00,24:00,Gece soft,,Easy
+106.1,Daily,00:00,06:00,Gece müzik,,Easy
+106.1,Daily,06:00,09:00,Sabah bilgi,,Info
+106.1,Daily,09:00,12:00,Sabah hit,,Pop
+106.1,Daily,12:00,15:00,Öğlen,,Varied
+106.1,Daily,15:00,18:00,Öğleden sn.,,Pop
+106.1,Daily,18:00,21:00,Akşam bilgi,,Info
+106.1,Daily,21:00,24:00,Gece soft,,Easy
+107.0,Daily,00:00,06:00,Gece müzik,,Easy
+107.0,Daily,06:00,09:00,Sabah bilgi,,Info
+107.0,Daily,09:00,12:00,Sabah hit,,Pop
+107.0,Daily,12:00,15:00,Öğlen,,Varied
+107.0,Daily,15:00,18:00,Öğleden sn.,,Pop
+107.0,Daily,18:00,21:00,Akşam bilgi,,Info
+107.0,Daily,21:00,24:00,Gece soft,,Easy

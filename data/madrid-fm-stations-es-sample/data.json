@@ -1,0 +1,30 @@
+{
+ "slug": "madrid-fm-stations-es-sample",
+ "owner": "phdlee",
+ "created": "2026-12-14T07:19:06Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-14T07:19:06Z",
+   "issue": 9029,
+   "by": "phdlee",
+   "file": "fmlist.db",
+   "name": "fmlist.db",
+   "size": 552,
+   "sha256": "95d0351f71111f82b07a32698ff04878b01768b352fb10dd0bdcb58d8415d2f6",
+   "format": "fmlist",
+   "label": "FM broadcast list",
+   "target": "fmlist.db",
+   "type": 13,
+   "compress": false,
+   "records": 17,
+   "summary": "17 FM stations, 88.2-107.0 MHz",
+   "notes": "First shared sample on the RT-950 App Store."
+  }
+ ],
+ "title": "Madrid FM stations (ES sample)",
+ "category": "fm",
+ "region": "Spain - Madrid",
+ "desc": "Sample FM broadcast station list for the CEC FM Dock app. Coverage is centered on the national capital. On the radio this file is written to disk0 as fmlist.db (Manager > FM stations > Import, then Upload to the radio). You can extend to other cities or refresh the list with the CEC RT-950 Manager: FM stations > Generate stations + programme guide with AI (uses FM_IMPORT_FORMAT.md with Gemini). Pair with the guide sample from the same language on this store.",
+ "updated": "2026-12-14T07:19:06Z"
+}

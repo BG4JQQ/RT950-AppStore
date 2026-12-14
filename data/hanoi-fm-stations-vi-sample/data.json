@@ -1,0 +1,30 @@
+{
+ "slug": "hanoi-fm-stations-vi-sample",
+ "owner": "phdlee",
+ "created": "2026-12-14T07:19:06Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-14T07:19:06Z",
+   "issue": 9013,
+   "by": "phdlee",
+   "file": "fmlist.db",
+   "name": "fmlist.db",
+   "size": 392,
+   "sha256": "e9b07a9076991f1fab4f1cf28a41623b2f523b5cc733ccd02a724e1f38b0dfda",
+   "format": "fmlist",
+   "label": "FM broadcast list",
+   "target": "fmlist.db",
+   "type": 13,
+   "compress": false,
+   "records": 12,
+   "summary": "12 FM stations, 90.0-107.7 MHz",
+   "notes": "First shared sample on the RT-950 App Store."
+  }
+ ],
+ "title": "Hanoi FM stations (VI sample)",
+ "category": "fm",
+ "region": "Vietnam - Hanoi",
+ "desc": "Sample FM broadcast station list for the CEC FM Dock app. Coverage is centered on the national capital. On the radio this file is written to disk0 as fmlist.db (Manager > FM stations > Import, then Upload to the radio). You can extend to other cities or refresh the list with the CEC RT-950 Manager: FM stations > Generate stations + programme guide with AI (uses FM_IMPORT_FORMAT.md with Gemini). Pair with the guide sample from the same language on this store.",
+ "updated": "2026-12-14T07:19:06Z"
+}

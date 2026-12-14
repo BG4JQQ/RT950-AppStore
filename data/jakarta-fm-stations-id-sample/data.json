@@ -1,0 +1,30 @@
+{
+ "slug": "jakarta-fm-stations-id-sample",
+ "owner": "phdlee",
+ "created": "2026-12-14T07:19:06Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-14T07:19:06Z",
+   "issue": 9015,
+   "by": "phdlee",
+   "file": "fmlist.db",
+   "name": "fmlist.db",
+   "size": 616,
+   "sha256": "70b32942054c0c16ea629951b14b31cbb8b6b98904f6b7a4cac77d25cd16a319",
+   "format": "fmlist",
+   "label": "FM broadcast list",
+   "target": "fmlist.db",
+   "type": 13,
+   "compress": false,
+   "records": 19,
+   "summary": "19 FM stations, 87.6-106.6 MHz",
+   "notes": "First shared sample on the RT-950 App Store."
+  }
+ ],
+ "title": "Jakarta FM stations (ID sample)",
+ "category": "fm",
+ "region": "Indonesia - Jakarta",
+ "desc": "Sample FM broadcast station list for the CEC FM Dock app. Coverage is centered on the national capital. On the radio this file is written to disk0 as fmlist.db (Manager > FM stations > Import, then Upload to the radio). You can extend to other cities or refresh the list with the CEC RT-950 Manager: FM stations > Generate stations + programme guide with AI (uses FM_IMPORT_FORMAT.md with Gemini). Pair with the guide sample from the same language on this store.",
+ "updated": "2026-12-14T07:19:06Z"
+}

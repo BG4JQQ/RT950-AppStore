@@ -1,0 +1,30 @@
+{
+ "slug": "kanto-fm-stations-guide-sample-ja",
+ "owner": "phdlee",
+ "created": "2026-12-14T07:19:06Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-14T07:19:06Z",
+   "issue": 9006,
+   "by": "phdlee",
+   "file": "ja-sampleguide.txt",
+   "name": "sampleguide.txt",
+   "size": 16745,
+   "sha256": "327c96f03cf43ed8efbfb2f049d90d7732e94554c7fe86099972a0cc1432b737",
+   "format": "text",
+   "label": "Text file",
+   "target": "cec-fm/ja-sampleguide.txt",
+   "type": 2,
+   "compress": false,
+   "records": 389,
+   "summary": "text, 389 lines",
+   "notes": "First shared sample on the RT-950 App Store."
+  }
+ ],
+ "title": "Kanto FM stations guide sample (JA)",
+ "category": "other",
+ "region": "Japan - Kanto",
+ "desc": "Sample FM station + programme guide in Manager import format (FM_IMPORT_FORMAT.md). Use it as a starting point or as a prompt example for Generate stations + programme guide with AI (Gemini) in the CEC RT-950 Manager. Import on FM stations > Import, then Upload to write fmlist.db and fmprog.db to disk0. Capital-area schedules; expand coverage the same way. Open data / sample for CEC FM language packs.",
+ "updated": "2026-12-14T07:19:06Z"
+}

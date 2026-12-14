@@ -1,0 +1,100 @@
+#lang,vi
+[stations]
+90.0,VOV1,HN
+91.0,VOV2,HN
+96.0,Ha Noi 1,HN
+98.9,VOV3,HN
+99.9,VOV GT,HN
+102.7,Ha Noi 2,HN
+103.7,VOV5,HN
+104.0,Quoc Phong,HN
+105.5,VOV4,HN
+106.0,Ha Noi FM,HN
+107.0,Music FM,HN
+107.7,Youth FM,HN
+[programs]
+#tz,+07:00
+90.0,Daily,00:00,06:00,Đêm nhạc,,Easy
+90.0,Daily,06:00,09:00,Sáng tin,,Info
+90.0,Daily,09:00,12:00,Hits sáng,,Pop
+90.0,Daily,12:00,15:00,Trưa,,Varied
+90.0,Daily,15:00,18:00,Chiều hits,,Pop
+90.0,Daily,18:00,21:00,Tối tin,,Info
+90.0,Daily,21:00,24:00,Đêm êm,,Easy
+91.0,Daily,00:00,06:00,Đêm nhạc,,Easy
+91.0,Daily,06:00,09:00,Sáng tin,,Info
+91.0,Daily,09:00,12:00,Hits sáng,,Pop
+91.0,Daily,12:00,15:00,Trưa,,Varied
+91.0,Daily,15:00,18:00,Chiều hits,,Pop
+91.0,Daily,18:00,21:00,Tối tin,,Info
+91.0,Daily,21:00,24:00,Đêm êm,,Easy
+96.0,Daily,00:00,06:00,Đêm nhạc,,Easy
+96.0,Daily,06:00,09:00,Sáng tin,,Info
+96.0,Daily,09:00,12:00,Hits sáng,,Pop
+96.0,Daily,12:00,15:00,Trưa,,Varied
+96.0,Daily,15:00,18:00,Chiều hits,,Pop
+96.0,Daily,18:00,21:00,Tối tin,,Info
+96.0,Daily,21:00,24:00,Đêm êm,,Easy
+98.9,Daily,00:00,06:00,Đêm nhạc,,Easy
+98.9,Daily,06:00,09:00,Sáng tin,,Info
+98.9,Daily,09:00,12:00,Hits sáng,,Pop
+98.9,Daily,12:00,15:00,Trưa,,Varied
+98.9,Daily,15:00,18:00,Chiều hits,,Pop
+98.9,Daily,18:00,21:00,Tối tin,,Info
+98.9,Daily,21:00,24:00,Đêm êm,,Easy
+99.9,Daily,00:00,06:00,Đêm nhạc,,Easy
+99.9,Daily,06:00,09:00,Sáng tin,,Info
+99.9,Daily,09:00,12:00,Hits sáng,,Pop
+99.9,Daily,12:00,15:00,Trưa,,Varied
+99.9,Daily,15:00,18:00,Chiều hits,,Pop
+99.9,Daily,18:00,21:00,Tối tin,,Info
+99.9,Daily,21:00,24:00,Đêm êm,,Easy
+102.7,Daily,00:00,06:00,Đêm nhạc,,Easy
+102.7,Daily,06:00,09:00,Sáng tin,,Info
+102.7,Daily,09:00,12:00,Hits sáng,,Pop
+102.7,Daily,12:00,15:00,Trưa,,Varied
+102.7,Daily,15:00,18:00,Chiều hits,,Pop
+102.7,Daily,18:00,21:00,Tối tin,,Info
+102.7,Daily,21:00,24:00,Đêm êm,,Easy
+103.7,Daily,00:00,06:00,Đêm nhạc,,Easy
+103.7,Daily,06:00,09:00,Sáng tin,,Info
+103.7,Daily,09:00,12:00,Hits sáng,,Pop
+103.7,Daily,12:00,15:00,Trưa,,Varied
+103.7,Daily,15:00,18:00,Chiều hits,,Pop
+103.7,Daily,18:00,21:00,Tối tin,,Info
+103.7,Daily,21:00,24:00,Đêm êm,,Easy
+104.0,Daily,00:00,06:00,Đêm nhạc,,Easy
+104.0,Daily,06:00,09:00,Sáng tin,,Info
+104.0,Daily,09:00,12:00,Hits sáng,,Pop
+104.0,Daily,12:00,15:00,Trưa,,Varied
+104.0,Daily,15:00,18:00,Chiều hits,,Pop
+104.0,Daily,18:00,21:00,Tối tin,,Info
+104.0,Daily,21:00,24:00,Đêm êm,,Easy
+105.5,Daily,00:00,06:00,Đêm nhạc,,Easy
+105.5,Daily,06:00,09:00,Sáng tin,,Info
+105.5,Daily,09:00,12:00,Hits sáng,,Pop
+105.5,Daily,12:00,15:00,Trưa,,Varied
+105.5,Daily,15:00,18:00,Chiều hits,,Pop
+105.5,Daily,18:00,21:00,Tối tin,,Info
+105.5,Daily,21:00,24:00,Đêm êm,,Easy
+106.0,Daily,00:00,06:00,Đêm nhạc,,Easy
+106.0,Daily,06:00,09:00,Sáng tin,,Info
+106.0,Daily,09:00,12:00,Hits sáng,,Pop
+106.0,Daily,12:00,15:00,Trưa,,Varied
+106.0,Daily,15:00,18:00,Chiều hits,,Pop
+106.0,Daily,18:00,21:00,Tối tin,,Info
+106.0,Daily,21:00,24:00,Đêm êm,,Easy
+107.0,Daily,00:00,06:00,Đêm nhạc,,Easy
+107.0,Daily,06:00,09:00,Sáng tin,,Info
+107.0,Daily,09:00,12:00,Hits sáng,,Pop
+107.0,Daily,12:00,15:00,Trưa,,Varied
+107.0,Daily,15:00,18:00,Chiều hits,,Pop
+107.0,Daily,18:00,21:00,Tối tin,,Info
+107.0,Daily,21:00,24:00,Đêm êm,,Easy
+107.7,Daily,00:00,06:00,Đêm nhạc,,Easy
+107.7,Daily,06:00,09:00,Sáng tin,,Info
+107.7,Daily,09:00,12:00,Hits sáng,,Pop
+107.7,Daily,12:00,15:00,Trưa,,Varied
+107.7,Daily,15:00,18:00,Chiều hits,,Pop
+107.7,Daily,18:00,21:00,Tối tin,,Info
+107.7,Daily,21:00,24:00,Đêm êm,,Easy

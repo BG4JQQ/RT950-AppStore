@@ -1,0 +1,30 @@
+{
+ "slug": "warsaw-fm-stations-guide-sample-pl",
+ "owner": "phdlee",
+ "created": "2026-12-14T07:19:06Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-14T07:19:06Z",
+   "issue": 9020,
+   "by": "phdlee",
+   "file": "pl-sampleguide.txt",
+   "name": "sampleguide.txt",
+   "size": 5029,
+   "sha256": "737e34d590aaa92c0a88567f853f4489b3f9200f9f6a19541e84c1161284a1fe",
+   "format": "text",
+   "label": "Text file",
+   "target": "cec-fm/pl-sampleguide.txt",
+   "type": 2,
+   "compress": false,
+   "records": 132,
+   "summary": "text, 132 lines",
+   "notes": "First shared sample on the RT-950 App Store."
+  }
+ ],
+ "title": "Warsaw FM stations guide sample (PL)",
+ "category": "other",
+ "region": "Poland - Warsaw",
+ "desc": "Sample FM station + programme guide in Manager import format (FM_IMPORT_FORMAT.md). Use it as a starting point or as a prompt example for Generate stations + programme guide with AI (Gemini) in the CEC RT-950 Manager. Import on FM stations > Import, then Upload to write fmlist.db and fmprog.db to disk0. Capital-area schedules; expand coverage the same way. Open data / sample for CEC FM language packs.",
+ "updated": "2026-12-14T07:19:06Z"
+}

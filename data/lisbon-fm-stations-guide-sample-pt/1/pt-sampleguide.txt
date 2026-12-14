@@ -1,0 +1,124 @@
+#lang,pt
+[stations]
+88.8,RFM,Lis
+89.7,Mega Hits,Lis
+91.0,Radio Orbit,Lis
+92.4,Radio Comerc,Lis
+94.4,Antena 1,Lis
+95.7,Antena 2,Lis
+97.4,TSF,Lis
+98.4,Radio Nova,Lis
+100.3,Radio Renasc,Lis
+101.5,Cidade FM,Lis
+102.8,M80,Lis
+104.3,Smooth FM,Lis
+105.4,Radio Sim,Lis
+106.2,Radar,Lis
+107.1,Antena 3,Lis
+[programs]
+#tz,+00:00
+88.8,Daily,00:00,06:00,Noite música,,Easy
+88.8,Daily,06:00,09:00,Manhã info,,Info
+88.8,Daily,09:00,12:00,Hits manhã,,Pop
+88.8,Daily,12:00,15:00,Meio-dia,,Varied
+88.8,Daily,15:00,18:00,Tarde hits,,Pop
+88.8,Daily,18:00,21:00,Tarde info,,Info
+88.8,Daily,21:00,24:00,Noite suave,,Easy
+89.7,Daily,00:00,06:00,Noite música,,Easy
+89.7,Daily,06:00,09:00,Manhã info,,Info
+89.7,Daily,09:00,12:00,Hits manhã,,Pop
+89.7,Daily,12:00,15:00,Meio-dia,,Varied
+89.7,Daily,15:00,18:00,Tarde hits,,Pop
+89.7,Daily,18:00,21:00,Tarde info,,Info
+89.7,Daily,21:00,24:00,Noite suave,,Easy
+91.0,Daily,00:00,06:00,Noite música,,Easy
+91.0,Daily,06:00,09:00,Manhã info,,Info
+91.0,Daily,09:00,12:00,Hits manhã,,Pop
+91.0,Daily,12:00,15:00,Meio-dia,,Varied
+91.0,Daily,15:00,18:00,Tarde hits,,Pop
+91.0,Daily,18:00,21:00,Tarde info,,Info
+91.0,Daily,21:00,24:00,Noite suave,,Easy
+92.4,Daily,00:00,06:00,Noite música,,Easy
+92.4,Daily,06:00,09:00,Manhã info,,Info
+92.4,Daily,09:00,12:00,Hits manhã,,Pop
+92.4,Daily,12:00,15:00,Meio-dia,,Varied
+92.4,Daily,15:00,18:00,Tarde hits,,Pop
+92.4,Daily,18:00,21:00,Tarde info,,Info
+92.4,Daily,21:00,24:00,Noite suave,,Easy
+94.4,Daily,00:00,06:00,Noite música,,Easy
+94.4,Daily,06:00,09:00,Manhã info,,Info
+94.4,Daily,09:00,12:00,Hits manhã,,Pop
+94.4,Daily,12:00,15:00,Meio-dia,,Varied
+94.4,Daily,15:00,18:00,Tarde hits,,Pop
+94.4,Daily,18:00,21:00,Tarde info,,Info
+94.4,Daily,21:00,24:00,Noite suave,,Easy
+95.7,Daily,00:00,06:00,Noite música,,Easy
+95.7,Daily,06:00,09:00,Manhã info,,Info
+95.7,Daily,09:00,12:00,Hits manhã,,Pop
+95.7,Daily,12:00,15:00,Meio-dia,,Varied
+95.7,Daily,15:00,18:00,Tarde hits,,Pop
+95.7,Daily,18:00,21:00,Tarde info,,Info
+95.7,Daily,21:00,24:00,Noite suave,,Easy
+97.4,Daily,00:00,06:00,Noite música,,Easy
+97.4,Daily,06:00,09:00,Manhã info,,Info
+97.4,Daily,09:00,12:00,Hits manhã,,Pop
+97.4,Daily,12:00,15:00,Meio-dia,,Varied
+97.4,Daily,15:00,18:00,Tarde hits,,Pop
+97.4,Daily,18:00,21:00,Tarde info,,Info
+97.4,Daily,21:00,24:00,Noite suave,,Easy
+98.4,Daily,00:00,06:00,Noite música,,Easy
+98.4,Daily,06:00,09:00,Manhã info,,Info
+98.4,Daily,09:00,12:00,Hits manhã,,Pop
+98.4,Daily,12:00,15:00,Meio-dia,,Varied
+98.4,Daily,15:00,18:00,Tarde hits,,Pop
+98.4,Daily,18:00,21:00,Tarde info,,Info
+98.4,Daily,21:00,24:00,Noite suave,,Easy
+100.3,Daily,00:00,06:00,Noite música,,Easy
+100.3,Daily,06:00,09:00,Manhã info,,Info
+100.3,Daily,09:00,12:00,Hits manhã,,Pop
+100.3,Daily,12:00,15:00,Meio-dia,,Varied
+100.3,Daily,15:00,18:00,Tarde hits,,Pop
+100.3,Daily,18:00,21:00,Tarde info,,Info
+100.3,Daily,21:00,24:00,Noite suave,,Easy
+101.5,Daily,00:00,06:00,Noite música,,Easy
+101.5,Daily,06:00,09:00,Manhã info,,Info
+101.5,Daily,09:00,12:00,Hits manhã,,Pop
+101.5,Daily,12:00,15:00,Meio-dia,,Varied
+101.5,Daily,15:00,18:00,Tarde hits,,Pop
+101.5,Daily,18:00,21:00,Tarde info,,Info
+101.5,Daily,21:00,24:00,Noite suave,,Easy
+102.8,Daily,00:00,06:00,Noite música,,Easy
+102.8,Daily,06:00,09:00,Manhã info,,Info
+102.8,Daily,09:00,12:00,Hits manhã,,Pop
+102.8,Daily,12:00,15:00,Meio-dia,,Varied
+102.8,Daily,15:00,18:00,Tarde hits,,Pop
+102.8,Daily,18:00,21:00,Tarde info,,Info
+102.8,Daily,21:00,24:00,Noite suave,,Easy
+104.3,Daily,00:00,06:00,Noite música,,Easy
+104.3,Daily,06:00,09:00,Manhã info,,Info
+104.3,Daily,09:00,12:00,Hits manhã,,Pop
+104.3,Daily,12:00,15:00,Meio-dia,,Varied
+104.3,Daily,15:00,18:00,Tarde hits,,Pop
+104.3,Daily,18:00,21:00,Tarde info,,Info
+104.3,Daily,21:00,24:00,Noite suave,,Easy
+105.4,Daily,00:00,06:00,Noite música,,Easy
+105.4,Daily,06:00,09:00,Manhã info,,Info
+105.4,Daily,09:00,12:00,Hits manhã,,Pop
+105.4,Daily,12:00,15:00,Meio-dia,,Varied
+105.4,Daily,15:00,18:00,Tarde hits,,Pop
+105.4,Daily,18:00,21:00,Tarde info,,Info
+105.4,Daily,21:00,24:00,Noite suave,,Easy
+106.2,Daily,00:00,06:00,Noite música,,Easy
+106.2,Daily,06:00,09:00,Manhã info,,Info
+106.2,Daily,09:00,12:00,Hits manhã,,Pop
+106.2,Daily,12:00,15:00,Meio-dia,,Varied
+106.2,Daily,15:00,18:00,Tarde hits,,Pop
+106.2,Daily,18:00,21:00,Tarde info,,Info
+106.2,Daily,21:00,24:00,Noite suave,,Easy
+107.1,Daily,00:00,06:00,Noite música,,Easy
+107.1,Daily,06:00,09:00,Manhã info,,Info
+107.1,Daily,09:00,12:00,Hits manhã,,Pop
+107.1,Daily,12:00,15:00,Meio-dia,,Varied
+107.1,Daily,15:00,18:00,Tarde hits,,Pop
+107.1,Daily,18:00,21:00,Tarde info,,Info
+107.1,Daily,21:00,24:00,Noite suave,,Easy

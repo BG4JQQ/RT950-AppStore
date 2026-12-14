@@ -1,0 +1,30 @@
+{
+ "slug": "berlin-fm-stations-de-sample",
+ "owner": "phdlee",
+ "created": "2026-12-14T07:19:06Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-14T07:19:06Z",
+   "issue": 9023,
+   "by": "phdlee",
+   "file": "fmlist.db",
+   "name": "fmlist.db",
+   "size": 552,
+   "sha256": "35697b0565a9fb6671f1f633ab28e894f37931fca9f7c99820cc99488b2ac073",
+   "format": "fmlist",
+   "label": "FM broadcast list",
+   "target": "fmlist.db",
+   "type": 13,
+   "compress": false,
+   "records": 17,
+   "summary": "17 FM stations, 88.8-107.5 MHz",
+   "notes": "First shared sample on the RT-950 App Store."
+  }
+ ],
+ "title": "Berlin FM stations (DE sample)",
+ "category": "fm",
+ "region": "Germany - Berlin",
+ "desc": "Sample FM broadcast station list for the CEC FM Dock app. Coverage is centered on the national capital. On the radio this file is written to disk0 as fmlist.db (Manager > FM stations > Import, then Upload to the radio). You can extend to other cities or refresh the list with the CEC RT-950 Manager: FM stations > Generate stations + programme guide with AI (uses FM_IMPORT_FORMAT.md with Gemini). Pair with the guide sample from the same language on this store.",
+ "updated": "2026-12-14T07:19:06Z"
+}

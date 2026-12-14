@@ -1,0 +1,30 @@
+{
+ "slug": "warsaw-fm-stations-pl-sample",
+ "owner": "phdlee",
+ "created": "2026-12-14T07:19:06Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-14T07:19:06Z",
+   "issue": 9019,
+   "by": "phdlee",
+   "file": "fmlist.db",
+   "name": "fmlist.db",
+   "size": 520,
+   "sha256": "0c96d45b7ba96e12deb2aabfa68ed888137908722dd4ab4236b0eac8f259f3b9",
+   "format": "fmlist",
+   "label": "FM broadcast list",
+   "target": "fmlist.db",
+   "type": 13,
+   "compress": false,
+   "records": 16,
+   "summary": "16 FM stations, 88.8-107.5 MHz",
+   "notes": "First shared sample on the RT-950 App Store."
+  }
+ ],
+ "title": "Warsaw FM stations (PL sample)",
+ "category": "fm",
+ "region": "Poland - Warsaw",
+ "desc": "Sample FM broadcast station list for the CEC FM Dock app. Coverage is centered on the national capital. On the radio this file is written to disk0 as fmlist.db (Manager > FM stations > Import, then Upload to the radio). You can extend to other cities or refresh the list with the CEC RT-950 Manager: FM stations > Generate stations + programme guide with AI (uses FM_IMPORT_FORMAT.md with Gemini). Pair with the guide sample from the same language on this store.",
+ "updated": "2026-12-14T07:19:06Z"
+}

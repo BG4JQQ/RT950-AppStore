@@ -1,0 +1,30 @@
+{
+ "slug": "js8call-word-list-js8call-jsc",
+ "owner": "phdlee",
+ "created": "2026-12-14T07:19:06Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-14T07:19:06Z",
+   "issue": 9031,
+   "by": "phdlee",
+   "file": "js8call.jsc",
+   "name": "js8call.jsc",
+   "size": 68586,
+   "sha256": "23f52b31580d5a636956d882ae37b4ff8046cffaec2340331f0d07cc20e17665",
+   "format": "binary",
+   "label": "Data file",
+   "target": "js8call.jsc",
+   "type": 2,
+   "compress": false,
+   "records": 0,
+   "summary": "binary data, 68586 bytes",
+   "notes": "First shared sample on the RT-950 App Store."
+  }
+ ],
+ "title": "JS8Call word list (js8call.jsc)",
+ "category": "other",
+ "region": "Worldwide",
+ "desc": "JS8 word list required on disk0 at the root as js8call.jsc for the JS8CALL and JS8CALL+KBD apps (store v1.5+). Copy to the radio with CEC RT-950 Manager > Disk0 (root folder). Without this file decoded JS8 text shows mostly ~. 68 KB binary dictionary (GPL-3.0; see RT950-AppStore source/js8call/data). Not LZ4-compressed on disk0.",
+ "updated": "2026-12-14T07:19:06Z"
+}

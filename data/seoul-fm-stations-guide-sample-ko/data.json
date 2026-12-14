@@ -1,0 +1,30 @@
+{
+ "slug": "seoul-fm-stations-guide-sample-ko",
+ "owner": "phdlee",
+ "created": "2026-12-14T07:19:06Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-14T07:19:06Z",
+   "issue": 9004,
+   "by": "phdlee",
+   "file": "ko-fm_seoul.csv",
+   "name": "fm_seoul.csv",
+   "size": 22719,
+   "sha256": "6446f10e5e531f5e3e1114bd43c782217d15692216f50689e6b4fdf32b772d69",
+   "format": "text",
+   "label": "Text file",
+   "target": "cec-fm/ko-fm_seoul.csv",
+   "type": 2,
+   "compress": false,
+   "records": 451,
+   "summary": "text, 451 lines",
+   "notes": "First shared sample on the RT-950 App Store."
+  }
+ ],
+ "title": "Seoul FM stations guide sample (KO)",
+ "category": "other",
+ "region": "Korea - Seoul",
+ "desc": "Sample FM station + programme guide in Manager import format (FM_IMPORT_FORMAT.md). Use it as a starting point or as a prompt example for Generate stations + programme guide with AI (Gemini) in the CEC RT-950 Manager. Import on FM stations > Import, then Upload to write fmlist.db and fmprog.db to disk0. Capital-area schedules; expand coverage the same way. Open data / sample for CEC FM language packs.",
+ "updated": "2026-12-14T07:19:06Z"
+}
