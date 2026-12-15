@@ -1,0 +1,20 @@
+{
+ "slug": "cec-sw-uk",
+ "owner": "phdlee",
+ "created": "2026-12-15T14:42:10Z",
+ "versions": [
+  {
+   "version": "1.2",
+   "published": "2026-12-15T14:42:10Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 23108,
+   "crc": "006D7C41",
+   "sha256": "7fc22bfbf8342f9d4bf7fdcfbe128253c10e0ef93c5f196135f04639cb2d23eb",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-15"
+  }
+ ],
+ "updated": "2026-12-15T14:42:10Z"
+}
