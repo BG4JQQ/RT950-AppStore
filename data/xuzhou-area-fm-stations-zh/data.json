@@ -1,0 +1,30 @@
+{
+ "slug": "xuzhou-area-fm-stations-zh",
+ "owner": "BG4QL",
+ "created": "2026-12-15T14:48:03Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-15T14:48:03Z",
+   "issue": 14,
+   "by": "BG4QL",
+   "file": "fmlist.db",
+   "name": "fmlist.db",
+   "size": 808,
+   "sha256": "b98bf474c6baac80d7f13d941161a32587ed46a13d30f948bd2dbd528c8c21fb",
+   "format": "fmlist",
+   "label": "FM broadcast list",
+   "target": "fmlist.db",
+   "type": 13,
+   "compress": false,
+   "records": 25,
+   "summary": "25 FM stations, 87.4-107.5 MHz",
+   "notes": ""
+  }
+ ],
+ "title": "Xuzhou area FM stations (ZH)",
+ "category": "fm",
+ "region": "China - Jiangsu, Xuzhou area",
+ "desc": "25 FM stations for Xuzhou and its counties (Jiawang, Tongshan, Fengxian, Peixian, Suining, Xinyi, Pizhou), 87.4-107.5 MHz. Frequencies from the Jiangsu Provincial Radio and Television Bureau in-service FM list; one entry per frequency, duplicates across counties merged. Station names in Chinese, five characters or less.",
+ "updated": "2026-12-15T14:48:03Z"
+}
