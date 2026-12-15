@@ -4,6 +4,18 @@
  "created": "2026-12-14T05:36:07Z",
  "versions": [
   {
+   "version": "1.1",
+   "published": "2026-12-15T14:25:04Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 22304,
+   "crc": "61D2F1F2",
+   "sha256": "ea1350f7a488037fbe8c9335a482ae1a2efcc719e15f289c4ce8e38c08d04482",
+   "shots": [],
+   "notes": "Update.",
+   "date": "2026-12-12"
+  },
+  {
    "version": "1.0",
    "published": "2026-12-14T05:36:07Z",
    "issue": 0,
@@ -16,5 +28,5 @@
    "date": "2026-12-12"
   }
  ],
- "updated": "2026-12-14T05:36:07Z"
+ "updated": "2026-12-15T14:25:04Z"
 }
