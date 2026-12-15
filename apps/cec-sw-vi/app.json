@@ -4,6 +4,25 @@
  "created": "2026-12-15T14:42:44Z",
  "versions": [
   {
+   "version": "1.3",
+   "published": "2026-12-15T16:44:16Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 23036,
+   "crc": "C7297DB7",
+   "sha256": "ccec39bb76733d0b59798fbce22dee7db7a55bdedb0d19e2c34c9249fa16b9a6",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Store screenshots (2026-12-16). Version bump for shot-only update.",
+   "date": "2026-12-15"
+  },
+  {
    "version": "1.2",
    "published": "2026-12-15T14:42:44Z",
    "issue": 0,
@@ -16,5 +35,5 @@
    "date": "2026-12-15"
   }
  ],
- "updated": "2026-12-15T14:42:44Z"
+ "updated": "2026-12-15T16:44:16Z"
 }
