@@ -5,20 +5,22 @@
  "versions": [
   {
    "version": "1.2",
-   "published": "2026-12-05T22:14:03Z",
+   "published": "2026-12-15T14:23:20Z",
    "issue": 0,
    "by": "phdlee",
    "size": 23056,
-   "crc": "814D8016",
-   "sha256": "719f37f25435aed8d57346dfff621622879c976b837292071b2f617a4a862235",
+   "crc": "D66B67C4",
+   "sha256": "a0f8a058c4ebcfbd50de52a837926cdb086347131cac85ceb4a57cea48e07fbe",
    "shots": [
     "shot1.png",
     "shot2.png",
     "shot3.png",
-    "shot4.png"
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
    ],
-   "notes": "US example callsigns and regions in tests and manual; version 1.2",
-   "date": "2026-12-06"
+   "notes": "Update.",
+   "date": "2026-12-15"
   },
   {
    "version": "1.1",
@@ -40,5 +42,5 @@
    "date": "2026-12-03"
   }
  ],
- "updated": "2026-12-05T22:14:03Z"
+ "updated": "2026-12-15T14:23:20Z"
 }
