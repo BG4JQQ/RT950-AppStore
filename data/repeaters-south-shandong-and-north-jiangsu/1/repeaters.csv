@@ -1,0 +1,32 @@
+name,rx_mhz,tx_mhz,mode,tx_tone,rx_tone,lat,lon,range_km,power,note
+ZZ 439.550,439.55,434.55,FM,88.5,,34.81,117.32,40,,Zaozhuang city; list 2015
+ZZ 439.900,439.9,434.9,FM,88.5,,34.81,117.32,40,,Zaozhuang city; list 2014
+ZZ 439.350,439.35,434.35,FM,88.5,,34.81,117.32,40,,Zaozhuang city; list 2015
+ZZ 147.938,147.9375,144.0375,FM,,,34.81,117.32,30,,2m Zaozhuang; 2012 list only; tone unknown
+ST 438.950,438.95,433.95,FM,88.5,,34.9,117.46,30,,Shanting; list 2012
+TZ 438.500,438.5,433.5,FM,88.5,,35.08,117.15,30,,Tengzhou; list 2014
+TZ 438.900,438.9,433.9,FM,88.5,,35.08,117.15,30,,Tengzhou; listed offset was -5.05; set to -5
+TZ 439.500,439.5,434.5,FM,88.5,,35.08,117.15,30,,Tengzhou; list 2014
+WS 439.075,439.075,434.075,FM,88.5,,34.81,117.13,35,,Weishan lake; list 2015
+LY 439.750,439.75,434.75,FM,88.5,,35.05,118.35,60,,Linyi BY4LY; list 2015
+MS 145.750,145.75,145.15,FM,88.5,,35.53,117.95,80,,Mengshan 1109 m; list 2015
+LY 439.200,439.2,431.2,FM,88.5,,35.05,118.35,30,,Linyi outdoor club; offset -8
+LZ 439.675,439.675,434.675,FM,88.5,,35.0,118.28,25,,Luozhuang; list 2012
+TC 439.600,439.6,434.6,FM,88.5,,34.65,118.35,25,,Tancheng; list 2012
+CS 439.575,439.575,434.575,FM,88.5,,34.85,118.05,25,,Lanling Cangshan; list 2012
+PY 439.400,439.4,434.4,FM,88.5,,35.51,117.64,25,,Pingyi; list 2015
+JN 439.900,439.9,434.9,FM,88.5,,35.42,116.59,50,,Jining; list 2015
+JN 438.700,438.7,433.7,FM,88.5,,35.42,116.59,40,,Jining; list 2014
+JN 439.925,439.925,434.925,FM,88.5,,35.42,116.59,40,,Jining; list 2015
+QF 438.200,438.2,433.2,FM,88.5,,35.6,116.99,25,,Qufu; list 2014
+ZC 439.900,439.9,434.9,FM,88.5,,35.4,116.97,25,,Zoucheng; same frequency as Jining
+XZ 439.750,439.75,434.75,FM,,,34.26,117.18,40,,Xuzhou 70cm; Jiangsu list; no tone listed
+XZ 438.875,438.875,433.65,FM,,,34.26,117.18,30,,Xuzhou repeater; Jiangsu list; uplink 433.650
+XZ 145.470,145.47,144.84,FM,,,34.26,117.18,40,,Xuzhou 2m; Jiangsu list
+PX 439.860,439.86,434.86,FM,,,34.72,116.94,25,,Peixian; Jiangsu list
+PX 439.950,439.95,434.95,FM,88.5,,34.72,116.94,25,,Peixian repeater 2; Jiangsu list
+LYG 439.500,439.5,434.5,FM,,,34.6,119.22,40,,Lianyungang; Jiangsu list
+SQ 439.650,439.65,431.65,FM,,,33.96,118.28,30,,Suqian; Jiangsu list; offset -8
+DH 436.700,436.7,431.7,FM,,,34.53,118.75,25,,Donghai; Jiangsu list
+EMG 145.300,145.3,144.7,FM,88.5,,34.81,117.32,120,,Shandong emergency repeater plan 2025; downlink 145.300 uplink 144.700
+EMG 439.000,439.0,434.0,FM,88.5,,34.81,117.32,120,,Shandong emergency repeater plan 2025; downlink 439.000 uplink 434.000

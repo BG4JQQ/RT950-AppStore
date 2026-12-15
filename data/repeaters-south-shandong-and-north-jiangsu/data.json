@@ -1,0 +1,30 @@
+{
+ "slug": "repeaters-south-shandong-and-north-jiangsu",
+ "owner": "15579408BG4JQQ",
+ "created": "2026-12-15T16:03:05Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-15T16:03:05Z",
+   "issue": 16,
+   "by": "15579408BG4JQQ",
+   "file": "repeaters.csv",
+   "name": "repeaters.csv",
+   "size": 2511,
+   "sha256": "7fe1a19ec6b0daf7ef6e0c53592d066eca75edaeaad4b73aeb07b599d165fa5e",
+   "format": "text",
+   "label": "Text file",
+   "target": "repeaters.csv",
+   "type": 2,
+   "compress": false,
+   "records": 32,
+   "summary": "text, 32 lines",
+   "notes": "First version: 31 records, 4 in Zaozhuang city, 3 Tengzhou, 1 Shanting, 1 Weishan, 7 Linyi area, 6 Jining area, 7 Xuzhou / north Jiangsu, 2 Shandong emergency."
+  }
+ ],
+ "title": "Repeaters - South Shandong and North Jiangsu",
+ "category": "other",
+ "region": "China - Shandong (Zaozhuang, Linyi, Jini",
+ "desc": "31 repeater records for the Manager's **Repeaters & places** page, in the column order the Manager's own CSV import expects: `name,rx_mhz,tx_mhz,mode,tx_tone,rx_tone,lat,lon,range_km,power,note`. Covers Zaozhuang city, Shanting, Tengzhou, Weishan lake, Linyi, Mengshan, Pingyi, Jining, Qufu, Zoucheng, Xuzhou, Peixian, Lianyungang, Suqian and Donghai, plus the two Shandong emergency repeaters (145.300 / 439.000 from the 2025 provincial plan). **Frequencies are not field-verified**: they come from public community lists published 2012-2015 and the 2025 Shandong repeater plan (draft). Coordinates are city-centre approximations and range_km is an estimate used only for the nearest-first sort. Import with Import repeaters (CSV) in the Manager, then Save in the radio.",
+ "updated": "2026-12-15T16:03:05Z"
+}
