@@ -1,0 +1,20 @@
+{
+ "slug": "wireless-mic",
+ "owner": "phdlee",
+ "created": "2026-12-15T14:51:16Z",
+ "versions": [
+  {
+   "version": "1.1",
+   "published": "2026-12-15T14:51:16Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 14864,
+   "crc": "BA4D155C",
+   "sha256": "73f536c40fc6b9e09af35c5678d23d7d4614a9cf51ae03e84dd7de4f6196b260",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-15"
+  }
+ ],
+ "updated": "2026-12-15T14:51:16Z"
+}
