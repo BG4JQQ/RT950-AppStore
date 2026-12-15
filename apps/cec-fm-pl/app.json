@@ -4,6 +4,25 @@
  "created": "2026-12-14T05:41:05Z",
  "versions": [
   {
+   "version": "1.2",
+   "published": "2026-12-15T17:33:55Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 36164,
+   "crc": "5FC7598F",
+   "sha256": "c4ccda57230da4de4ade173e6e25c26d819ec2752c6f0936cc9b6d1a5c7e178a",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Store screenshots (2026-12-16). Version bump for shot-only update. ( shots from cecfm template)",
+   "date": "2026-12-12"
+  },
+  {
    "version": "1.1",
    "published": "2026-12-15T14:29:55Z",
    "issue": 0,
@@ -28,5 +47,5 @@
    "date": "2026-12-12"
   }
  ],
- "updated": "2026-12-15T14:29:55Z"
+ "updated": "2026-12-15T17:33:55Z"
 }
