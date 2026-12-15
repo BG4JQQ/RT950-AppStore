@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <!-- RT-950 Pro: schematic drawing (not to scale) - the keys this manual uses -->
+  <rect width="640" height="520" rx="18" fill="#f7f8fa"/>
+  <text x="24" y="40" font-size="20" font-weight="700" fill="#1d2433">Keys used in this manual</text>
+  <text x="24" y="62" font-size="13" fill="#5b6475">Schematic only. PF1 and PF2 are the two lowest buttons on the left side of the radio.</text>
+
+  <!-- side view -->
+  <g transform="translate(110,92)">
+    <text x="-40" y="0" font-size="14" font-weight="600" fill="#1d2433">Left side</text>
+    <rect x="36" y="14" width="10" height="56" rx="3" fill="#30343c"/>
+    <rect x="20" y="70" width="70" height="330" rx="16" fill="#2b2f37"/>
+    <rect x="80" y="90" width="10" height="290" rx="4" fill="#20232a"/>
+    <!-- PTT A / PTT B -->
+    <rect x="8" y="110" width="16" height="70" rx="6" fill="#8d3a3a"/>
+    <text x="-8" y="150" font-size="12" fill="#5b6475" text-anchor="end">PTT</text>
+    <rect x="8" y="190" width="16" height="40" rx="6" fill="#8d3a3a"/>
+    <!-- PF1 / PF2 -->
+    <rect x="6" y="246" width="20" height="34" rx="6" fill="#ffb020" stroke="#c77700" stroke-width="2"/>
+    <rect x="6" y="290" width="20" height="34" rx="6" fill="#ffb020" stroke="#c77700" stroke-width="2"/>
+    <line x1="-4" y1="263" x2="-40" y2="263" stroke="#c77700" stroke-width="2"/>
+    <line x1="-4" y1="307" x2="-40" y2="307" stroke="#c77700" stroke-width="2"/>
+    <text x="-44" y="268" font-size="16" font-weight="700" fill="#c77700" text-anchor="end">PF1</text>
+    <text x="-44" y="312" font-size="16" font-weight="700" fill="#c77700" text-anchor="end">PF2</text>
+  </g>
+
+  <!-- front view -->
+  <g transform="translate(250,92)">
+    <text x="0" y="0" font-size="14" font-weight="600" fill="#1d2433">Front</text>
+    <rect x="34" y="14" width="22" height="56" rx="6" fill="#30343c"/>
+    <circle cx="140" cy="44" r="22" fill="#3c414b" stroke="#1d2433" stroke-width="2"/>
+    <circle cx="140" cy="44" r="9" fill="#ffb020"/>
+    <rect x="10" y="70" width="200" height="330" rx="20" fill="#2b2f37"/>
+    <rect x="40" y="88" width="140" height="150" rx="6" fill="#0b1726" stroke="#4d5563" stroke-width="2"/>
+    <text x="110" y="168" font-size="13" fill="#7fd1ff" text-anchor="middle">Screen (LCD)</text>
+    <rect x="36" y="252" width="148" height="112" rx="8" fill="#454b57"/>
+    <text x="110" y="304" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Keypad</text>
+    <text x="110" y="324" font-size="11" fill="#cfd5df" text-anchor="middle">MENU, EXIT, 1, 2, #</text>
+    <!-- power knob callout -->
+    <line x1="164" y1="44" x2="250" y2="44" stroke="#1d2433" stroke-width="1.5"/>
+    <text x="256" y="40" font-size="14" font-weight="700" fill="#1d2433">Power / volume</text>
+    <text x="256" y="58" font-size="14" font-weight="700" fill="#1d2433">knob</text>
+  </g>
+
+  <!-- legend -->
+  <g transform="translate(500,190)">
+    <rect x="0" y="0" width="120" height="204" rx="10" fill="#fff" stroke="#d6dae1"/>
+    <text x="12" y="26" font-size="13" font-weight="700" fill="#1d2433">In this manual</text>
+    <rect x="12" y="40" width="14" height="14" rx="3" fill="#ffb020"/>
+    <text x="32" y="52" font-size="12" fill="#1d2433">PF1 + PF2</text>
+    <text x="32" y="68" font-size="11" fill="#5b6475">Install mode</text>
+    <text x="12" y="96" font-size="12" font-weight="600" fill="#1d2433">MENU</text>
+    <text x="12" y="112" font-size="11" fill="#5b6475">SPI clear</text>
+    <text x="12" y="138" font-size="12" font-weight="600" fill="#1d2433">1 / 2</text>
+    <text x="12" y="154" font-size="11" fill="#5b6475">Pick an option</text>
+    <text x="12" y="178" font-size="12" font-weight="600" fill="#1d2433"># start</text>
+    <text x="12" y="192" font-size="12" font-weight="600" fill="#1d2433">EXIT cancel</text>
+  </g>
+</svg>
