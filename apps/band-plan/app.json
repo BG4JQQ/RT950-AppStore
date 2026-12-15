@@ -5,12 +5,12 @@
  "versions": [
   {
    "version": "1.5",
-   "published": "2026-12-10T03:03:12Z",
+   "published": "2026-12-15T14:52:25Z",
    "issue": 0,
    "by": "phdlee",
    "size": 18272,
-   "crc": "7A127C96",
-   "sha256": "4b2376fc2b9b1d470d96c2143778a3b3cb733b8d3b175c20d3f7fc8a58a2e324",
+   "crc": "74BB1591",
+   "sha256": "d4e8841df43f15b37d55b882b34008622e26fd5457d63bf0e1b94dcb5b43e305",
    "shots": [
     "shot1.png",
     "shot2.png",
@@ -19,8 +19,8 @@
     "shot5.png",
     "shot6.png"
    ],
-   "notes": "Dock 9 float_watch; graph glyph icon (800 B, icon.txt + icon_style glyph, fg #B8E4FF). Smaller CPK vs color tile.",
-   "date": "2026-12-10"
+   "notes": "Update.",
+   "date": "2026-12-15"
   },
   {
    "version": "1.4",
@@ -118,5 +118,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-10T03:03:12Z"
+ "updated": "2026-12-15T14:52:25Z"
 }
