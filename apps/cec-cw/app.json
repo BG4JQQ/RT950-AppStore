@@ -5,12 +5,12 @@
  "versions": [
   {
    "version": "1.9",
-   "published": "2026-12-05T21:54:07Z",
+   "published": "2026-12-15T14:23:54Z",
    "issue": 0,
    "by": "phdlee",
    "size": 23396,
-   "crc": "9575D47B",
-   "sha256": "4652332df1fb135dbf201c04306bff294b62ff6ed82c12c0c1d609ca25943a64",
+   "crc": "65152E04",
+   "sha256": "7c688adaec0767e105c79923fb6b9e62dfffbd1f63fde19c4bc79e018c4fe0e8",
    "shots": [
     "shot1.png",
     "shot2.png",
@@ -19,8 +19,8 @@
     "shot5.png",
     "shot6.png"
    ],
-   "notes": "Store icon: Morse telegraph key (icon.txt).",
-   "date": "2026-12-06"
+   "notes": "Update.",
+   "date": "2026-12-15"
   },
   {
    "version": "1.8",
@@ -61,5 +61,5 @@
    "date": "2026-12-05"
   }
  ],
- "updated": "2026-12-05T21:54:07Z"
+ "updated": "2026-12-15T14:23:54Z"
 }
