@@ -4,6 +4,23 @@
  "created": "2026-12-05T14:59:50Z",
  "versions": [
   {
+   "version": "1.1",
+   "published": "2026-12-15T14:55:15Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 8456,
+   "crc": "FB864ACC",
+   "sha256": "f98ace19d417a7d820d0f9f5343db06509457d72724eb7edeac0c691e1add1c4",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png"
+   ],
+   "notes": "Update.",
+   "date": "2026-12-15"
+  },
+  {
    "version": "1.0",
    "published": "2026-12-15T14:43:53Z",
    "issue": 0,
@@ -18,23 +35,6 @@
     "shot4.png"
    ],
    "notes": "Update.",
-   "date": "2026-12-15"
-  },
-  {
-   "version": "1.1",
-   "published": "2026-12-15T02:02:34Z",
-   "issue": 0,
-   "by": "phdlee",
-   "size": 8456,
-   "crc": "F738D4C8",
-   "sha256": "67f5d0220de9e3c09c545a1482d1f7a520c5fa0483e2854fab55150249e27247",
-   "shots": [
-    "shot1.png",
-    "shot2.png",
-    "shot3.png",
-    "shot4.png"
-   ],
-   "notes": "Store screenshots (2026-12-15). Version bump for shot-only update.",
    "date": "2026-12-15"
   },
   {
@@ -57,5 +57,5 @@
    "date": "2026-12-05"
   }
  ],
- "updated": "2026-12-15T14:43:53Z"
+ "updated": "2026-12-15T14:55:15Z"
 }
