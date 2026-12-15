@@ -1,0 +1,30 @@
+{
+ "slug": "south-shandong-and-north-jiangsu-fm-no-xuzhou-zh",
+ "owner": "15579408BG4JQQ",
+ "created": "2026-12-15T16:37:25Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-15T16:37:25Z",
+   "issue": 18,
+   "by": "15579408BG4JQQ",
+   "file": "fmlist.db",
+   "name": "fmlist.db",
+   "size": 1096,
+   "sha256": "8def0c5bd7fdf8373191f1cec008beaaebaba0e48f838f88dece4834a033894f",
+   "format": "fmlist",
+   "label": "FM broadcast list",
+   "target": "fmlist.db",
+   "type": 13,
+   "compress": false,
+   "records": 34,
+   "summary": "34 FM stations, 88.2-107.6 MHz",
+   "notes": "First version."
+  }
+ ],
+ "title": "South Shandong and North Jiangsu FM, no Xuzhou (ZH)",
+ "category": "fm",
+ "region": "China - Shandong / Jiangsu (no Xuzhou)",
+ "desc": "34 Chinese FM stations of southern Shandong (Zaozhuang, Tengzhou, Xuecheng, Jining, Weishan, Yutai, Linyi with its counties) and the north of Jiangsu except Xuzhou (Lianyungang, Suqian, Huai'an, Yancheng), 88.2-107.6 MHz. Xuzhou and its counties are already covered by the \"Xuzhou area FM stations (ZH)\" entry, so they are left out here. Frequencies and names from the Shandong Broadcast Bureau frequency list (2021), the Zaozhuang Daily 40th-anniversary page (2024) and the Jiangsu Broadcast Bureau in-service FM list (2024); not measured on the air. One station per frequency: 91.2 and 101.1 are the Jiangsu News and Jiangsu Traffic outlets that cover the whole north of Jiangsu on one frequency and appear once; of the 104.2 pair (Jining traffic / Huai'an rural) the Jining one is kept. Names 4 characters, region 2 characters.",
+ "updated": "2026-12-15T16:37:25Z"
+}
