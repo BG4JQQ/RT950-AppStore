@@ -4,6 +4,25 @@
  "created": "2026-12-11T22:59:24Z",
  "versions": [
   {
+   "version": "1.6",
+   "published": "2026-12-15T02:18:02Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 40008,
+   "crc": "D5822762",
+   "sha256": "ecebb16560750add14c4c190d68403486c932904586049259b6d49b472d8dfe6",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Store screenshots (EmulatorCS CLI).",
+   "date": "2026-12-15"
+  },
+  {
    "version": "1.5",
    "published": "2026-12-14T16:20:39Z",
    "issue": 0,
@@ -80,5 +99,5 @@
    "date": "2026-12-12"
   }
  ],
- "updated": "2026-12-14T16:20:39Z"
+ "updated": "2026-12-15T02:18:02Z"
 }
