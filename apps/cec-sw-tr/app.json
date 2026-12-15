@@ -1,0 +1,20 @@
+{
+ "slug": "cec-sw-tr",
+ "owner": "phdlee",
+ "created": "2026-12-15T14:41:35Z",
+ "versions": [
+  {
+   "version": "1.2",
+   "published": "2026-12-15T14:41:35Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 21528,
+   "crc": "A5538C5D",
+   "sha256": "b35efd7b9eca101db5166a1ce5da8367249ffcd9e149c8ab555c24c13948981b",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-15"
+  }
+ ],
+ "updated": "2026-12-15T14:41:35Z"
+}
