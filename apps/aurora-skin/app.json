@@ -4,6 +4,28 @@
  "created": "2026-12-06T05:53:11Z",
  "versions": [
   {
+   "version": "1.4",
+   "published": "2026-12-15T02:13:27Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 58300,
+   "crc": "3D22861A",
+   "sha256": "69db43af50b82fa9f6d46464913a3f411692d5b554c96791ab3ef473e728e748",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png",
+    "shot7.png",
+    "shot8.png",
+    "shot9.png"
+   ],
+   "notes": "Store screenshots (EmulatorCS CLI). Version bump for new shots.",
+   "date": "2026-12-15"
+  },
+  {
    "version": "1.0",
    "published": "2026-12-14T16:18:01Z",
    "issue": 0,
@@ -80,5 +102,5 @@
    "date": "2026-12-08"
   }
  ],
- "updated": "2026-12-14T16:18:01Z"
+ "updated": "2026-12-15T02:13:27Z"
 }
