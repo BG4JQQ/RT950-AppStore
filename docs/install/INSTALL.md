@@ -1,6 +1,6 @@
 # Installing CEC Dock on the RT-950 Pro (first install)
 
-**Version 1.0 — December 2026** · Screenshots were taken with CEC RT-950 Manager 0.6.
+**Version 1.1 — December 2026** · Screenshots taken with CEC RT-950 Manager 0.6.
 
 This guide walks you through the **first** installation of the CEC Dock firmware on a Radtel RT-950 Pro. One guide covers both situations:
 
@@ -11,19 +11,23 @@ This guide walks you through the **first** installation of the CEC Dock firmware
 
 > **Important: have you ever run third-party firmware on this radio?**
 > This applies even if the radio is back on stock firmware now. In that case you **must** clear the SPI flash with the **CEC SPI Tool** (**Step 3**) before installing CEC Dock. Do not skip it.
+>
+> **Stock radio:** if the radio has only ever run the factory firmware, the CEC SPI Tool steps (Steps 1 to 3) are **not required, but recommended**. The first firmware install already writes the patch and fonts anyway.
 
 ## Which path am I on?
 
 | My radio… | What to do |
 |---|---|
-| has only ever run the factory firmware | You can install CEC Dock directly: go to **Step 4**. A backup first (Steps 1 and 2) is optional but a good idea. |
-| has ever run third-party firmware | Follow **Steps 1 to 5** in order. **Step 3 (SPI clear) is mandatory.** Steps 1 and 2 prepare the clear and the backup that lets you return to your previous firmware. |
+| has only ever run the factory firmware | We recommend following **Steps 1 to 5** in order as well (CEC SPI Tool, backup and SPI clear with **CEC basic install**). Steps 1 to 3 are **not required on a stock radio, but recommended**: the first firmware install already writes the patch and fonts anyway. If you skip them, go straight to **Step 4**. |
+| has ever run third-party firmware | Follow **Steps 1 to 5** in order. **Step 3 (SPI clear) is mandatory.** Steps 1 and 2 prepare the clear and the backup that lets you return to your previous firmware. Do not skip Step 3. |
 
 ### Why the paths differ
 
 Third-party firmware leaves its own data in the radio's storage memory (the SPI flash). If that data sits in the areas CEC Dock uses (fonts, packages and so on), Dock wrongly believes they are already installed and does not work properly. A VFO value stored by that firmware can also show up after installation as a strange transmit offset such as `SHIFT +288.2`.
 
-The SPI clear in Step 3 erases only the **14 areas** that CEC Dock and Manager write (1908 KB). The factory firmware never uses these areas, so the clear is safe for the stock OS. It never touches the factory calibration, the factory fonts and voice, the update header, your channels, the radio's settings, APRS or the start-up picture. It also takes the repeater shift out of the VFOs (direction none, offset 0) and writes the standard fonts and the SSB patch.
+The SPI clear in Step 3 erases only the **14 areas** that CEC Dock and Manager write (1908 KB). These are exactly the areas that other third-party firmware used before, and the factory firmware never uses them, so the clear is safe for the stock OS. It never touches the factory calibration, the factory fonts and voice, the update header, your channels, the radio's settings, APRS or the start-up picture. It also takes the repeater shift out of the VFOs (direction none, offset 0) and writes the standard fonts and the SSB patch.
+
+On a stock radio these areas hold nothing from third-party firmware, so the SPI clear is not required there. We still recommend it, because it leaves those areas in a known, clean state before CEC Dock is installed, and a backup taken with the CEC SPI Tool lets you return to the stock firmware later. If you skip it, the first firmware install writes the patch and fonts anyway.
 
 You can back up the radio first (Step 2), and you can always return to your previous firmware (see [Returning to your previous firmware](#returning-to-your-previous-firmware)).
 
@@ -37,8 +41,8 @@ You can back up the radio first (Step 2), and you can always return to your prev
 | Programming cable | USB serial cable (CH340 / CP210x / FTDI chip), plugged into the radio's speaker/microphone jack. |
 | A computer | Windows 10 / 11, macOS, Linux, or Raspberry Pi 4 / 5 (64-bit OS). |
 | CEC RT-950 Manager | You install it in Step 0. |
-| `CECSpiTool.BTF` | The SPI-clear firmware (the CEC SPI Tool). Provided with the beta. |
-| `CECRT950ProBase_Radio.zip` | The CEC firmware: Dock (the base program, like an operating system) + Basic Skin (the main screen that controls the radio) + CEC Radio. Provided with the beta. |
+| `CECSpiTool.BTF` | The SPI-clear firmware (the CEC SPI Tool). Download links will be posted soon: an announcement will be made shortly, and an email will go out to all beta testers. |
+| `CECRT950ProBase_Radio.zip` | The CEC firmware: Dock (the base program, like an operating system) + Basic Skin (the main screen that controls the radio) + CEC Radio. Download links will be posted soon: an announcement will be made shortly, and an email will go out to all beta testers. |
 | *(Previously third-party, optional)* A copy of your channels | Save your channels with your old firmware's own software. If the channel format differs, they are easier to enter again later. |
 
 Keys used in this guide: **PF1** and **PF2** are **the two lowest buttons on the left side of the radio**.
@@ -73,6 +77,8 @@ You use this in Step 1 and again in Step 4. It starts the radio's own installer 
 ---
 
 ## Step 1 - Install the CEC SPI Tool (PF1 + PF2)
+
+**Previously third-party: required.** **Stock radio: not required, but recommended** (Steps 1 to 3).
 
 The CEC SPI Tool (`CECSpiTool.BTF`) is a small service firmware with no radio functions. It lets Manager back up the radio's storage memory (the SPI flash) and clear the space CEC Dock will use. **Don't worry: it does not touch the areas the stock firmware uses.**
 
@@ -109,28 +115,30 @@ The CEC SPI Tool (`CECSpiTool.BTF`) is a small service firmware with no radio fu
 
 ## Step 2 - Back up (strongly recommended)
 
-You need this backup if you ever want to return to your previous firmware. Do it once.
+**Previously third-party: strongly recommended.** **Stock radio: not required, but recommended.** You need this backup if you ever want to return to your previous firmware. Do it once.
 
 On the **Back up the radio** card of the **Backup & Restore** page, choose one:
 
-* **Quick backup** (recommended): everything you changed (channels, settings, apps, user info, start-up picture, APRS, SW list, QSO log, calibration). About 2 min 30 s.
+* **Quick backup** (recommended): saves the areas that the initializer in Step 3 will clear. These are exactly the areas that other third-party firmware used before (and that the stock OS does not use), so this keeps the data such firmware stored there: channels, settings, apps, user info, start-up picture, APRS, SW list, QSO log and calibration. Manager describes it as *Everything you changed*. About 2 min 30 s.
 * **Complete 4 MB**: the whole chip, including the factory fonts and voice data. About 6 min 27 s.
 
 Then click **Start backup**. Do not unplug the cable while it runs. The backup file is saved in your **Documents** folder.
 
 ![Choose Complete 4 MB and click Start backup](img/step08_complete_4mb_backup.png)
 
-*Previously third-party: this saves the radio exactly as it is now, including the data the third-party firmware left behind.*
+*Previously third-party: both options keep the data the third-party firmware left behind, so you can return to it later. **Complete 4 MB** saves the radio exactly as it is now.*
 
 ---
 
 ## Step 3 - SPI clear: CEC basic install
 
 > **Previously third-party: this step is mandatory.** Run the SPI clear with the CEC SPI Tool before installing CEC Dock.
+>
+> **Stock radio: not required, but recommended.** The first firmware install already writes the patch and fonts anyway.
 
 What it does (see the card **SPI tool: initialize the Dock areas**):
 
-* It erases only the **14 areas (1908 KB)** that Dock and Manager write: apps and skins, standard fonts, vector map, SSB patch, disk0, Dock settings, user information, QSO log and SW list. Fonts, apps and files left by third-party firmware disappear here.
+* It erases only the **14 areas (1908 KB)** that Dock and Manager write, which are exactly the areas other third-party firmware used before: apps and skins, standard fonts, vector map, SSB patch, disk0, Dock settings, user information, QSO log and SW list. Fonts, apps and files left by third-party firmware disappear here.
 * **Never touched:** the factory calibration, fonts and voice, the update header, the channels, the radio's settings, APRS and the start-up picture.
 * **CEC basic install (recommended):** erases, then writes the standard fonts and the SSB patch. **Erase only** leaves the areas empty: do not choose it unless you have a specific reason.
 * In both cases the repeater shift is taken out of the radio's VFOs (direction none, offset 0).
@@ -157,11 +165,13 @@ If **FAILED** appears instead, run the step once more.
 |---|---|
 | ![SPI Tool selection screen](img/spitool_choose.png) | ![SPI Tool finished screen](img/spitool_done.png) |
 
-Everything up to this point was preparation, so that you can go back to your previous third-party firmware at any time. **Now comes the actual installation.**
+Everything up to this point was preparation, so that you can go back to your previous firmware (stock or third-party) at any time. **Now comes the actual installation.**
 
 ---
 
 ## Step 4 - Install CEC Dock (PF1 + PF2)
+
+This is the step every radio needs, whether it went through Steps 1 to 3 or not.
 
 For the first installation, use `CECRT950ProBase_Radio.zip`. It contains Dock (the base program, like an operating system), the Basic Skin (the main screen that controls the radio) and CEC Radio. We recommend it to anyone new to the CEC firmware. The installed skin and radio can be deleted at any time.
 
@@ -194,6 +204,10 @@ For the first installation, use `CECRT950ProBase_Radio.zip`. It contains Dock (t
 * No transmit offset such as `SHIFT +288.2` is shown on the main screen (in VFO mode).
 * Manager's **Apps** page lists Basic Skin and CEC Radio as installed.
 * **Previously third-party: check your channels.** If the other firmware stored channels in a different format, names or frequencies may look wrong. Check them on Manager's **Channels** page and fix them, or enter the channels you saved earlier again.
+
+![After a successful install: the CEC home screen on the RT-950 Pro](img/step16_install_complete.jpg)
+
+*After a successful install: the CEC home screen on the RT-950 Pro.*
 
 You are done. Later updates are made with the radio switched on as usual, from Manager's **Firmware** page using **Dock release** (the Update screen is not needed).
 
