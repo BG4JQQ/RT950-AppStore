@@ -2,6 +2,8 @@
 
 **Version 1.2 — December 2026** · Screenshots taken with CEC RT-950 Manager 0.6.
 
+This build runs CEC Dock 1.7, the version with the finalized Dock API.
+
 This guide walks you through the **first** installation of the CEC Dock firmware on a Radtel RT-950 Pro. One guide covers both situations:
 
 * a radio that has only ever run the **factory (stock) firmware**, and
