@@ -12,13 +12,13 @@
 
     <rect x="214" y="64" width="160" height="84" rx="12" fill="#fff4dc" stroke="#ffb020"/>
     <text x="294" y="92" font-weight="700" fill="#1d2433" text-anchor="middle">1. PF1 + PF2</text>
-    <text x="294" y="114" fill="#5b6475" text-anchor="middle">CEC SPI Tool</text>
-    <text x="294" y="132" fill="#5b6475" text-anchor="middle">Flash the firmware</text>
+    <text x="294" y="114" fill="#5b6475" text-anchor="middle">Install CEC SPI Tool</text>
+    <text x="294" y="132" fill="#5b6475" text-anchor="middle">CECSpiTool.BTF</text>
 
     <rect x="404" y="64" width="160" height="84" rx="12" fill="#fff" stroke="#d6dae1"/>
-    <text x="484" y="92" font-weight="700" fill="#1d2433" text-anchor="middle">2. Backup (recommended)</text>
-    <text x="484" y="114" fill="#5b6475" text-anchor="middle">Complete 4 MB</text>
-    <text x="484" y="132" fill="#5b6475" text-anchor="middle">About 7 min</text>
+    <text x="484" y="92" font-weight="700" fill="#1d2433" text-anchor="middle">2. Backup</text>
+    <text x="484" y="114" fill="#5b6475" text-anchor="middle">Quick or Complete 4 MB</text>
+    <text x="484" y="132" fill="#5b6475" text-anchor="middle">about 2.5 / 6.5 min</text>
 
     <rect x="594" y="64" width="142" height="84" rx="12" fill="#e6f6ee" stroke="#2fa36b"/>
     <text x="665" y="92" font-weight="700" fill="#1d2433" text-anchor="middle">3. SPI clear</text>
@@ -27,8 +27,8 @@
 
     <rect x="214" y="190" width="250" height="84" rx="12" fill="#fff4dc" stroke="#ffb020"/>
     <text x="339" y="218" font-weight="700" fill="#1d2433" text-anchor="middle">4. PF1 + PF2</text>
-    <text x="339" y="240" fill="#5b6475" text-anchor="middle">Dock release + CEC Radio</text>
-    <text x="339" y="258" fill="#5b6475" text-anchor="middle">(first install): flash</text>
+    <text x="339" y="240" fill="#5b6475" text-anchor="middle">CECRT950ProBase_Radio.zip</text>
+    <text x="339" y="258" fill="#5b6475" text-anchor="middle">(first install)</text>
 
     <rect x="494" y="190" width="242" height="84" rx="12" fill="#e7f0ff" stroke="#3b7be0"/>
     <text x="615" y="218" font-weight="700" fill="#1d2433" text-anchor="middle">5. Done</text>

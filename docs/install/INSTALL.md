@@ -1,11 +1,11 @@
 # Installing CEC Dock on the RT-950 Pro (first install)
 
-This guide walks you through the **first** installation of the CEC Dock firmware on a Radtel RT-950 Pro. It covers two situations in one place:
+**Version 1.0 — December 2026** · Screenshots were taken with CEC RT-950 Manager 0.6.
+
+This guide walks you through the **first** installation of the CEC Dock firmware on a Radtel RT-950 Pro. One guide covers both situations:
 
 * a radio that has only ever run the **factory (stock) firmware**, and
 * a radio that has **ever run third-party firmware** (firmware made by someone other than the manufacturer).
-
-Follow the steps in order and you will be done in about **15 minutes**, including the backup.
 
 ![First install at a glance](img/flow.svg)
 
@@ -16,16 +16,16 @@ Follow the steps in order and you will be done in about **15 minutes**, includin
 
 | My radio… | What to do |
 |---|---|
-| has only ever run the factory firmware | Follow Steps 0-5. Look for the notes marked **Stock radios**. |
-| has ever run third-party firmware | Follow Steps 0-5 and read the notes marked **Previously third-party**. **Step 3 is mandatory.** |
+| has only ever run the factory firmware | You can install CEC Dock directly: go to **Step 4**. A backup first (Steps 1 and 2) is optional but a good idea. |
+| has ever run third-party firmware | Follow **Steps 1 to 5** in order. **Step 3 (SPI clear) is mandatory.** Steps 1 and 2 prepare the clear and the backup that lets you return to your previous firmware. |
 
 ### Why the paths differ
 
-Third-party firmware leaves its own data in the radio's storage memory (the SPI flash). If that data sits in the areas CEC Dock uses, Dock wrongly believes that a font or an app is already installed and does not work properly. A VFO value stored by that firmware can also show up after installation as a strange transmit offset such as `SHIFT +288.2`.
+Third-party firmware leaves its own data in the radio's storage memory (the SPI flash). If that data sits in the areas CEC Dock uses (fonts, packages and so on), Dock wrongly believes they are already installed and does not work properly. A VFO value stored by that firmware can also show up after installation as a strange transmit offset such as `SHIFT +288.2`.
 
-The SPI clear in Step 3 erases only the Dock areas, which the factory firmware never uses, so it is safe for the stock OS. It also sets the VFO SHIFT to off and OFFSET to 0, and writes the basic font and the SSB patch that the CEC firmware needs. Channels, radio settings, APRS, factory calibration, voice and the boot screen are **not** erased.
+The SPI clear in Step 3 erases only the **14 areas** that CEC Dock and Manager write (1908 KB). The factory firmware never uses these areas, so the clear is safe for the stock OS. It never touches the factory calibration, the factory fonts and voice, the update header, your channels, the radio's settings, APRS or the start-up picture. It also takes the repeater shift out of the VFOs (direction none, offset 0) and writes the standard fonts and the SSB patch.
 
-You can back up the whole SPI flash first (Step 2, about 7 minutes), and you can always return to your previous firmware (see [Returning to your previous firmware](#returning-to-your-previous-firmware)).
+You can back up the radio first (Step 2), and you can always return to your previous firmware (see [Returning to your previous firmware](#returning-to-your-previous-firmware)).
 
 ---
 
@@ -36,37 +36,37 @@ You can back up the whole SPI flash first (Step 2, about 7 minutes), and you can
 | RT-950 Pro radio | Charge the battery to **50 % or more**. The radio must not switch off during installation. |
 | Programming cable | USB serial cable (CH340 / CP210x / FTDI chip), plugged into the radio's speaker/microphone jack. |
 | A computer | Windows 10 / 11, macOS, Linux, or Raspberry Pi 4 / 5 (64-bit OS). |
-| CEC RT-950 Manager | You install it in Step 0. It contains every firmware file needed for the installation. |
+| CEC RT-950 Manager | You install it in Step 0. |
+| `CECSpiTool.BTF` | The SPI-clear firmware (the CEC SPI Tool). Provided with the beta. |
+| `CECRT950ProBase_Radio.zip` | The CEC firmware: Dock (the base program, like an operating system) + Basic Skin (the main screen that controls the radio) + CEC Radio. Provided with the beta. |
 | *(Previously third-party, optional)* A copy of your channels | Save your channels with your old firmware's own software. If the channel format differs, they are easier to enter again later. |
 
-The keys used in this manual are shown below. The most important ones are **PF1** and **PF2**: they are **the two lowest buttons on the left side of the radio**.
+Keys used in this guide: **PF1** and **PF2** are **the two lowest buttons on the left side of the radio**.
 
-![Keys used in this manual](img/radio_keys.svg)
+![Keys used in this guide](img/radio_keys.svg)
 
 ---
 
 ## Step 0 - Install Manager and connect the cable
 
 1. Unpack the Manager you downloaded.
-   * **Windows:** extract `CECManager-<version>-win-x64.zip` to a folder (for example `Documents\CECManager`) and run `CECManager.exe`. If SmartScreen shows a warning, click **More info → Run anyway**. Keep the `apps`, `firmware` and `voicepacks` folders next to the executable; the firmware you will install is in the `firmware` folder.
-   * **macOS / Linux / Raspberry Pi:** follow the `INSTALL-<platform>.md` file that came with the download.
+    * **Windows:** extract `CECManager-<version>-win-x64.zip` to a folder (for example `Documents\CECManager`) and run `CECManager.exe`. If SmartScreen shows a warning, click **More info → Run anyway**. Keep the `apps`, `firmware` and `voicepacks` folders next to the executable.
+    * **macOS / Linux / Raspberry Pi:** follow the `INSTALL-<platform>.md` file that came with the download.
 2. Connect the cable to a USB port on the computer and to the radio.
 3. Check the port. On Windows it looks like `COM3` or `COM5`, on Linux `/dev/ttyUSB0`, on macOS `/dev/cu.usbserial-…`. If no port appears, install the cable's driver (CH340: wch.cn, CP210x: Silicon Labs).
 4. **Previously third-party:** close any other program that may hold the same port, such as another firmware's programming software (CPS) or a web tool.
 
----
+## Entering the Update screen (PF1 + PF2)
 
-## Entering firmware install mode (PF1 + PF2)
+You use this in Step 1 and again in Step 4. It starts the radio's own installer (the bootloader), so any firmware can be written no matter what is on the radio now. **This also works on top of third-party firmware.**
 
-You use this twice, in Step 1 and Step 4. It starts the radio's own installer (the bootloader), so any firmware can be written no matter what is on the radio now. **This also works on top of third-party firmware.**
-
-![Entering firmware install mode](img/update_mode.svg)
+![Entering the Update screen](img/update_mode.svg)
 
 1. **Switch the radio off.**
 2. Hold **PF1 and PF2** together (the two lowest buttons on the left side) and switch the radio on.
-3. When **Update** (the install screen) appears, release the keys.
+3. When the **Update** screen appears, release the keys.
 
-> If the radio starts normally instead of showing the install screen, switch it off, press the two keys **first**, and then switch it on.
+> If the radio starts normally instead of showing the Update screen, switch it off, press the two keys **first**, and then switch it on.
 >
 > **Previously third-party:** if that still does not work, the other firmware may have replaced the bootloader as well. Restore the factory install mode as its author describes, then start this guide again from the beginning.
 
@@ -74,29 +74,53 @@ You use this twice, in Step 1 and Step 4. It starts the radio's own installer (t
 
 ## Step 1 - Install the CEC SPI Tool (PF1 + PF2)
 
-The CEC SPI Tool is a small service firmware with no radio functions. It backs up the radio's storage memory (the SPI flash) and clears the space CEC Dock will use.
+The CEC SPI Tool (`CECSpiTool.BTF`) is a small service firmware with no radio functions. It lets Manager back up the radio's storage memory (the SPI flash) and clear the space CEC Dock will use. **Don't worry: it does not touch the areas the stock firmware uses.**
 
-1. Start the radio in the **Update** screen as described above.
-2. In Manager's left menu, open the **Firmware** page.
-3. Choose **CEC SPI Tool** in the list.
-4. Select your cable's port under **Port**.
-5. Tick **The radio is in the Update screen (flashing mode …)**.
-6. Click **Update the firmware**, then **Update** in the confirmation window.
-7. After about 15 seconds the radio restarts and shows the **CEC SPI TOOL** screen (see the picture in Step 3). Manager reconnects automatically and opens the **Backup & Restore** page.
+1. Start **CEC RT-950 Manager**. **Do not click Connect** on this page.
 
-> **Previously third-party:** if you are curious, press **1** on the radio. Each Dock area shows an orange **USED** if it holds data, or `-` if it is empty. A radio that ran third-party firmware usually shows several **USED** lines. Step 3 cleans them up.
+    ![Manager start page: do not click Connect](img/step01_manager_start.png)
+
+2. In the left menu, click **Firmware**.
+
+    ![Firmware page](img/step02_firmware_page.png)
+
+3. Click **Choose another .BTF file…**
+
+    ![Choose another .BTF file](img/step03_choose_btf.png)
+
+4. Select `CECSpiTool.BTF`. It now appears in the list, selected.
+
+    ![CECSpiTool.BTF selected](img/step04_cecspitool_selected.png)
+
+5. Now put the radio in the Update screen: with the radio off, hold **PF1 + PF2** and switch it on (see [above](#entering-the-update-screen-pf1--pf2)). The radio must show the **Update** screen.
+6. In Manager, under **Connection**, select the port of the radio's cable (here `COM55`), tick **The radio is in the Update screen (flashing mode…)**, and click **Update the firmware**.
+
+    ![Select the port, tick the checkbox, click Update the firmware](img/step05_port_flash_mode_update.png)
+
+7. In the confirmation window, click **Update**. Keep the cable connected and the battery charged for the next minute, and do not switch the radio off.
+
+    ![Confirmation window: click Update](img/step06_confirm_update_spitool.png)
+
+8. When the CEC SPI Tool is in the radio, Manager recognizes it automatically and opens the **Backup & Restore** page. The status at the top left reads **Connected - CECRT950SpiTool 1.1**.
+
+    ![Backup & Restore page, connected to the SPI Tool](img/step07_backup_restore_connected.png)
 
 ---
 
 ## Step 2 - Back up (strongly recommended)
 
-You need this backup if you ever want to return to your previous state. Do it once.
+You need this backup if you ever want to return to your previous firmware. Do it once.
+
+On the **Back up the radio** card of the **Backup & Restore** page, choose one:
+
+* **Quick backup** (recommended): everything you changed (channels, settings, apps, user info, start-up picture, APRS, SW list, QSO log, calibration). About 2 min 30 s.
+* **Complete 4 MB**: the whole chip, including the factory fonts and voice data. About 6 min 27 s.
+
+Then click **Start backup**. Do not unplug the cable while it runs. The backup file is saved in your **Documents** folder.
+
+![Choose Complete 4 MB and click Start backup](img/step08_complete_4mb_backup.png)
 
 *Previously third-party: this saves the radio exactly as it is now, including the data the third-party firmware left behind.*
-
-1. On Manager's **Backup & Restore** page, choose **Complete 4 MB**.
-2. Click **Start backup**. It takes about 7 minutes. Do not unplug the cable.
-3. When it finishes, the folder where the file was saved is shown at the bottom of the screen. Copy that file somewhere safe.
 
 ---
 
@@ -104,46 +128,62 @@ You need this backup if you ever want to return to your previous state. Do it on
 
 > **Previously third-party: this step is mandatory.** Run the SPI clear with the CEC SPI Tool before installing CEC Dock.
 
-What this step does:
+What it does (see the card **SPI tool: initialize the Dock areas**):
 
-* It erases the **14 areas (1.9 MB)** that CEC Dock uses. Fonts, apps and files left by third-party firmware disappear here.
-* It sets the VFO **SHIFT (repeater offset) to off and OFFSET to 0**. VFO frequency and tone are kept.
-* It writes the **basic font** and the **SSB patch** that the CEC firmware needs, then reads them back to verify.
-* It does **not** erase channels, radio settings, APRS, factory calibration, voice or the boot screen.
+* It erases only the **14 areas (1908 KB)** that Dock and Manager write: apps and skins, standard fonts, vector map, SSB patch, disk0, Dock settings, user information, QSO log and SW list. Fonts, apps and files left by third-party firmware disappear here.
+* **Never touched:** the factory calibration, fonts and voice, the update header, the channels, the radio's settings, APRS and the start-up picture.
+* **CEC basic install (recommended):** erases, then writes the standard fonts and the SSB patch. **Erase only** leaves the areas empty: do not choose it unless you have a specific reason.
+* In both cases the repeater shift is taken out of the radio's VFOs (direction none, offset 0).
 
-There are two ways to do it, and the result is the same. Use whichever you prefer.
+Steps in Manager:
 
-**On the radio**
+1. After the backup, on the **SPI tool: initialize the Dock areas** card, select **CEC basic install (recommended)** and click **Initialize**.
 
-1. Press **MENU**. The selection screen appears.
-2. **1 CEC basic install (default)** is already selected (marked with `>`). Leave it as it is. (`2 Erase only` only erases. Do not choose it unless you have a specific reason.)
-3. Press **#** to start. (**EXIT** cancels.)
+    ![Select CEC basic install and click Initialize](img/step09_cec_basic_install_initialize.png)
+
+2. Manager asks whether you really want to continue. Type `INIT` and click **Initialize**.
+
+    ![Type INIT and click Initialize](img/step10_type_init.png)
+
+3. When it finishes, the card shows a message such as: *Done: 71 of 477 sectors erased (the others were blank already), VFO shift off, standard fonts and SSB patch written and verified.* The page looks the same as before, but the radio's SPI flash is now cleared.
+
+    ![Initialize done](img/step11_initialize_done.png)
+
+If **FAILED** appears instead, run the step once more.
+
+**Alternative: on the radio.** The CEC SPI Tool screen on the radio offers the same function. Press **MENU**; **1 CEC basic install (default)** is already selected (marked with `>`). Leave it, then press **#** to start (**EXIT** cancels). Do not choose `2 Erase only`.
 
 | Selection screen | Finished screen |
 |---|---|
 | ![SPI Tool selection screen](img/spitool_choose.png) | ![SPI Tool finished screen](img/spitool_done.png) |
 
-**In Manager**
-
-1. At the top of the **Backup & Restore** page, find the card **SPI tool: initialize the Dock areas** and check that **CEC basic install (recommended)** is selected.
-2. Click **Initialize**, type `INIT` in the confirmation window and confirm.
-
-After about 1 minute a green **Done: CEC basic install** appears at the bottom of the radio's screen, and the font (Standard font) and SSB lines in the list show **CEC**. That means it worked. If a red **FAILED** appears, run the step once more.
-
-*Previously third-party:* every other line should show `-` (empty). To check, press **1** once more (the font and SSB lines are expected to show **USED** now).
+Everything up to this point was preparation, so that you can go back to your previous third-party firmware at any time. **Now comes the actual installation.**
 
 ---
 
 ## Step 4 - Install CEC Dock (PF1 + PF2)
 
-For the first installation, use the file that contains **Dock + Basic Skin + CEC Radio** together.
+For the first installation, use `CECRT950ProBase_Radio.zip`. It contains Dock (the base program, like an operating system), the Basic Skin (the main screen that controls the radio) and CEC Radio. We recommend it to anyone new to the CEC firmware. The installed skin and radio can be deleted at any time.
 
-1. **Switch the radio off.** The SPI Tool is switched off with the power switch.
-2. Hold **PF1 + PF2** and switch on to enter the **Update** screen.
-3. On Manager's **Firmware** page, choose **Dock release + CEC Radio (first install)**. Under the name you will see something like `CECRT950ProBase.BTF + basicskin.cpk + radio.cpk + SSB patch`.
-4. Tick **The radio is in the Update screen (flashing mode …)**.
-5. Click **Update the firmware**, then **Update**. This takes about 1 minute.
-6. The radio restarts as CEC Dock and Manager reconnects automatically. Manager then installs the **Basic Skin** (main screen), **CEC Radio**, maps and so on by itself. The radio restarts a few times during this. Wait until Manager's progress display is finished.
+1. **Switch the radio off**, then hold **PF1 + PF2** and switch it on again to enter the **Update** screen (see [above](#entering-the-update-screen-pf1--pf2)).
+2. In Manager, open the **Firmware** page and click **Choose another .BTF file…**
+
+    ![Firmware page: Choose another .BTF file](img/step12_choose_dock_firmware.png)
+
+3. Select `CECRT950ProBase_Radio.zip`. Its description reads `CECRT950ProBase.BTF + basicskin.cpk + radio.cpk + SSB patch`.
+4. Make sure **The radio is in the Update screen (flashing mode…)** is ticked, then click **Update the firmware**.
+
+    ![CECRT950ProBase_Radio.zip selected](img/step13_select_base_radio_zip.png)
+
+5. In the confirmation window, click **Update**.
+
+    ![Confirmation window: click Update](img/step14_confirm_update_dock.png)
+
+6. The firmware is written (about 1 minute). Keep the cable connected and do not switch the radio off.
+
+    ![Updating the firmware: progress](img/step15_updating_progress.png)
+
+7. The radio restarts as CEC Dock and Manager reconnects by itself. Manager then installs and updates what is missing (Basic Skin, CEC Radio, maps and so on). **The radio switches off and on several times during this. That is normal: it restarts every time an app is installed.** Wait until Manager's progress display is finished.
 
 ---
 
@@ -155,7 +195,7 @@ For the first installation, use the file that contains **Dock + Basic Skin + CEC
 * Manager's **Apps** page lists Basic Skin and CEC Radio as installed.
 * **Previously third-party: check your channels.** If the other firmware stored channels in a different format, names or frequencies may look wrong. Check them on Manager's **Channels** page and fix them, or enter the channels you saved earlier again.
 
-You are done. Later updates are made with the radio switched on as usual, from Manager's **Firmware** page using **Dock release** (install mode is not needed).
+You are done. Later updates are made with the radio switched on as usual, from Manager's **Firmware** page using **Dock release** (the Update screen is not needed).
 
 ---
 
@@ -164,8 +204,8 @@ You are done. Later updates are made with the radio switched on as usual, from M
 | Symptom | What to do |
 |---|---|
 | The port is not in the list | Install the cable driver, try another USB port, make sure no other program is using the port (for example other firmware's CPS), and click **Refresh** in Manager. |
-| `the radio did not enter the bootloader` | Check that the radio is on the **Update** screen, that **flashing mode** is ticked, and that the cable is fully inserted. |
-| Writing the firmware stopped halfway | Do not worry: the installer (bootloader) is never changed. Enter the install screen again with PF1 + PF2 and repeat the same step. |
+| `the radio did not enter the bootloader` | Check that the radio is on the **Update** screen, that **The radio is in the Update screen (flashing mode…)** is ticked, and that the cable is fully inserted. |
+| Writing the firmware stopped halfway | Do not worry: the bootloader is never changed. Enter the Update screen again with PF1 + PF2 and repeat the same step. |
 | SPI clear says **FAILED** | Run Step 3 once more. If it keeps failing, ask for help and include a photo of the screen. |
 | **SHIFT** is shown after installation | In channel mode, that channel's own transmit frequency is different: check it in VFO mode or fix the channel. If it is also shown in VFO mode, Step 3 was skipped: start again from Step 1. |
 | Broken font or odd-looking apps | Step 3 was skipped, or **Erase only** was chosen. Start again from Step 1 and choose **CEC basic install** in Step 3. |
@@ -173,8 +213,8 @@ You are done. Later updates are made with the radio switched on as usual, from M
 
 ## Returning to your previous firmware
 
-1. Enter the install screen with PF1 + PF2, then install **CEC SPI Tool** from Manager's **Firmware** page (same as Step 1).
+1. Enter the Update screen with PF1 + PF2 and install **CECSpiTool.BTF** from Manager's **Firmware** page (same as Step 1).
 2. Go to **Backup & Restore → Restore a backup**, choose the backup file from Step 2 and click **Restore to the radio**.
-3. Enter the install screen with PF1 + PF2 again. On the **Firmware** page choose **Choose another .BTF file…** and install your previous firmware's .BTF file: the manufacturer's stock firmware, or your previous third-party firmware. (If that firmware only supports its own installation tool, use that tool.)
+3. Enter the Update screen with PF1 + PF2 again. On the **Firmware** page choose **Choose another .BTF file…** and install your previous firmware's .BTF file: the manufacturer's stock firmware, or your previous third-party firmware. (If that firmware only supports its own installation tool, use that tool.)
 
 The factory calibration values (transmit power, squelch, battery) are never erased or overwritten in any step.
