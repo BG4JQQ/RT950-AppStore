@@ -1,0 +1,27 @@
+{
+ "slug": "cw-trainer-pro",
+ "owner": "phdlee",
+ "created": "2026-12-17T12:54:47Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-17T12:54:47Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 50812,
+   "crc": "FB22F65D",
+   "sha256": "6cde6506e82a59edc0eb5ecebefd1be52e06eb29ae3a1b398206a43c1e3cccad",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Full CW curriculum app (LEARN/COPY/SEND/PILEUP/QSO). New slug distinct from cw-trainer (cwtrain).",
+   "date": "2026-12-17"
+  }
+ ],
+ "updated": "2026-12-17T12:54:47Z"
+}
