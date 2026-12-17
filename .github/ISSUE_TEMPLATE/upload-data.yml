@@ -44,7 +44,7 @@ body:
     id: file
     attributes:
       label: File
-      description: Drag **one file** here - a .zip holding the file (GitHub takes no .db files as they are), or a .txt / .csv / .tle.txt file. Up to 512 KB.
+      description: Drag **one file** here - a .zip holding the file (GitHub takes no .db files as they are; an FM list may have its programme guide fmprog.db in the same .zip), or a .txt / .csv / .tle.txt file. Up to 512 KB.
       placeholder: Drop the .zip here
     validations:
       required: true

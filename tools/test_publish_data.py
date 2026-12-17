@@ -57,6 +57,12 @@ def fmlist(n=3):
     return b
 
 
+def fmguide(n=2, days=0x1F):
+    b = b"FMP1" + bytes([1, 48]) + struct.pack("<Hh", n, 540) + b"ko" + struct.pack("<I", 1765000000)
+    for i in range(n): b += struct.pack("<IBBHH", 89100 + 6800 * i, days, 1, 420, 540) + f"Morning {i}".encode().ljust(24, b"\0") + b"Kim".ljust(14, b"\0")
+    return b
+
+
 def swlist():
     langs = [b"English", b"Korean"]
     recs = [(6015, 0, 2400, 1, 0, 100, 0, b"KBS World"), (9580, 1200, 1300, 0, 0, 250, 0, b"Radio Test")]
@@ -125,6 +131,18 @@ def main():
     run("a file from outside GitHub is refused", issue(20, "erin", "Outside", "Other", "[x.txt](https://example.com/x.txt)"), False)
     run("a short description is refused", issue(21, "erin", "Short", "Other", attach("y.txt", b"y\n", zipped=False), desc="short"), False)
 
+    run("FM list + programme guide in one zip -> fmlist.db with extra fmprog.db", issue(22, "alice", "London FM", "FM broadcast list",
+        attach("fm", [("fmlist.db", fmlist()), ("fmprog.db", fmguide())]), target="fmlist.db"), True,
+        check=lambda m, v: v["target"] == "fmlist.db" and v["type"] == 13 and len(v["extra"]) == 1 and v["extra"][0]["target"] == "fmprog.db"
+        and v["extra"][0]["type"] == 2 and v["extra"][0]["records"] == 2)
+    run("the guide first in the zip: the list is still the main file", issue(23, "alice", "London FM", "FM broadcast list",
+        attach("fm", [("fmprog.db", fmguide(1)), ("fmlist.db", fmlist())])), True, check=lambda m, v: v["format"] == "fmlist" and v["extra"][0]["records"] == 1 and v["version"] == "2")
+    run("a programme guide alone", issue(24, "alice", "London FM guide", "FM broadcast list", attach("fmprog.db", fmguide())), True,
+        check=lambda m, v: v["target"] == "fmprog.db" and "extra" not in v)
+    run("an FM list with a damaged guide is refused", issue(25, "alice", "Bad guide", "FM broadcast list", attach("fm", [("fmlist.db", fmlist()), ("fmprog.db", fmguide(days=0))])), False)
+    run("an FM list with a program file is refused", issue(26, "alice", "Bad pair", "FM broadcast list", attach("fm", [("fmlist.db", fmlist()), ("x.bin", b"MZ123")])), False)
+    run("two FM lists in one zip are refused", issue(27, "alice", "Two lists", "FM broadcast list", attach("fm", [("a.db", fmlist()), ("b.db", fmlist(2))])), False)
+
     # the catalogue: entries, the hidden one left out
     hp = os.path.join(root, "data", "club-net-times", "data.json")
     m = json.load(open(hp, encoding="utf-8")); m["hidden"] = True; json.dump(m, open(hp, "w", encoding="utf-8"))
@@ -132,9 +150,10 @@ def main():
     d = json.load(open(os.path.join(root, "data.json"), encoding="utf-8"))
     slugs = {e["slug"]: e for e in d["data"]}
     import hashlib
-    good = (set(slugs) == {"seoul-fm-stations", "amateur-satellites", "satellite-channels", "asia-shortwave", "seoul-map", "airband-map-korea"}
+    good = (set(slugs) == {"seoul-fm-stations", "amateur-satellites", "satellite-channels", "asia-shortwave", "seoul-map", "airband-map-korea", "london-fm", "london-fm-guide"}
             and slugs["seoul-fm-stations"]["version"] == "2b" and len(slugs["seoul-fm-stations"]["versions"]) == 3
-            and all(hashlib.sha256(open(os.path.join(root, e["file"]), "rb").read()).hexdigest() == e["sha256"] for e in d["data"])
+            and all(hashlib.sha256(open(os.path.join(root, e["file"]), "rb").read()).hexdigest() == e["sha256"] for e in d["data"] + slugs["london-fm"]["extra"])
+            and "extra" not in slugs["seoul-fm-stations"]
             and d["categories"]["fm"] == "FM broadcast list")
     print(("PASS " if good else "FAIL ") + f"data.json: {len(d['data'])} entries, hidden one left out, SHA-256 of every file matches")
     ok, fail = ok + good, fail + (not good)

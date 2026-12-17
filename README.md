@@ -21,7 +21,8 @@ the Manager, repeaters, places, a frequency DB, CW messages, other files - are s
 
 1. Easiest: CEC RT-950 Manager → **Shared data** → *Share a file*: it zips the file and opens the form below filled in.
 2. Or open **[Share data](../../issues/new?template=upload-data.yml)** by hand: title, category, region, description, and one file
-   (a `.zip` holding it - GitHub takes no `.db` files - or a `.txt` / `.csv` / `.tle.txt` as it is), up to 512 KB.
+   (a `.zip` holding it - GitHub takes no `.db` files - or a `.txt` / `.csv` / `.tle.txt` as it is), up to 512 KB. An FM list
+   (`fmlist.db`) may have its programme guide (`fmprog.db`) in the same `.zip`: the Manager writes both.
 
 `tools/publish_data.py` (Action `publish-data.yml`) checks the file with `tools/datafile.py` (known formats are parsed: `FML1`,
 `SWDB` + CRC, `SATI`, `AIRM`, `AIR1`, `RPTR`, `PLAC`, `FDB1`, TLE checksums, CW lines; programs / app packages are refused), files it

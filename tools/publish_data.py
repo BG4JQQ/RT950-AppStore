@@ -3,7 +3,8 @@ publish_data.py - turn a "Share data" issue into a published data file (run by .
 
 The issue form (.github/ISSUE_TEMPLATE/upload-data.yml) has a title, a category, a region, a description, the file (a .zip holding one
 file - GitHub takes no .db attachments - or a .txt / .csv / .tle file as it is), an optional disk0 file name and version. This script
-downloads the file (GitHub addresses only), checks it (datafile.py: size, known formats are parsed, programs are refused), files it
+downloads the file (GitHub addresses only), checks it (datafile.py: size, known formats are parsed, programs are refused; an FM list may bring its programme guide
+fmprog.db in the same .zip: "extra" in data.json), files it
 under data/<slug>/<version>/ and records the uploader: like apps, an entry belongs to the account that shared it first, and only that
 account (or the store's owner) can publish new versions of it. Hide an entry with "hidden": true in data/<slug>/data.json.
 
@@ -43,8 +44,8 @@ def fetch(url, limit):                    # a seam for tests (tools/test_publish
     return publish.fetch(url, limit)
 
 
-def get_file(text):
-    """(bytes, file name) of the attachment: a .zip with exactly one file, or the file as it is"""
+def get_files(text):
+    """[(bytes, file name), ...] of the attachment: what a .zip holds (one file, or a file and its companion), or the file as it is"""
     links = re.findall(r"\[([^\]]*)\]\((https://[^)\s]+)\)", text)
     urls = [(n, u) for n, u in links] or [("", u.rstrip(".,")) for u in URL.findall(text)]
     if not urls: raise Reject("no file: drop the data file (in a .zip when GitHub does not take it as it is) into the **File** field")
@@ -58,13 +59,27 @@ def get_file(text):
         except zipfile.BadZipFile:
             raise Reject("the .zip is damaged")
         items = [i for i in z.infolist() if not i.is_dir() and not i.filename.startswith("__MACOSX") and not i.filename.endswith(".DS_Store")]
-        if len(items) != 1: raise Reject(f"the .zip must hold exactly one file (it has {len(items)})")
-        if items[0].file_size > datafile.MAX_FILE: raise Reject(f"the file is larger than {datafile.MAX_FILE // 1024} KB (disk0 limit)")
-        return z.read(items[0]), items[0].filename.rsplit("/", 1)[-1]
+        if not 1 <= len(items) <= 2: raise Reject(f"the .zip must hold exactly one file, or fmlist.db with its fmprog.db (it has {len(items)})")
+        if sum(i.file_size for i in items) > datafile.MAX_FILE: raise Reject(f"the file is larger than {datafile.MAX_FILE // 1024} KB (disk0 limit)")
+        return [(z.read(i), i.filename.rsplit("/", 1)[-1]) for i in items]
     if label and "." in label and len(label) < 60: name = label
     for ext in (".tle.txt", ".cw.txt"):                              # GitHub wants .txt: "sats.tle.txt" -> "sats.tle"
         if name.lower().endswith(ext): name = name[:-4]
-    return b, name
+    return [(b, name)]
+
+
+def check_files(files, category, target):
+    """the checked files, the main one first: [(bytes, name, info), ...]; two files only as a known pair (datafile.COMPANIONS)"""
+    out = [(d, n, datafile.check(d, n, category, target if len(files) == 1 else "")) for d, n in files]
+    if len(out) == 1: return out
+    for a, b in (out, out[::-1]):
+        if b[2]["format"] in datafile.COMPANIONS.get(a[2]["format"], ()): return [a, b]
+    raise datafile.DataError("two files in one entry are taken only for an FM list with its programme guide (fmlist.db + fmprog.db); share the others one by one")
+
+
+def file_meta(base, data, name, info):
+    return {"file": base, "name": name, "size": len(data), "sha256": hashlib.sha256(data).hexdigest(), "format": info["format"], "label": info["label"],
+            "target": info["target"], "type": info["type"], "compress": info["compress"], "records": info["records"], "summary": info["summary"]}
 
 
 def next_version(meta):
@@ -85,10 +100,10 @@ def publish_data(issue, owner):
     region = clean(field(sec, "region"))[:40]
     desc = clean(field(sec, "description"))
     if len(desc) < 20: raise Reject("the **Description** is too short: say what is in the file, where it comes from and for which area (20-1500 characters)")
-    data, fname = get_file(field(sec, "file"))
+    files = get_files(field(sec, "file"))
     target = clean(field(sec, "disk0 file name"))
     try:
-        info = datafile.check(data, fname, category, target)
+        files = check_files(files, category, target)
     except datafile.DataError as e:
         raise Reject(f"the file is not taken: {e}")
     slug = slugify(title)
@@ -104,13 +119,14 @@ def publish_data(issue, owner):
     vdir = os.path.join(ddir, ver)
     os.makedirs(vdir, exist_ok=True)
     for f in os.listdir(vdir): os.remove(os.path.join(vdir, f))      # the same version again (a fix by its owner): replaced
-    base = re.sub(r"[^0-9A-Za-z._-]", "_", info["target"].rsplit("/", 1)[-1]) or "data.bin"
-    open(os.path.join(vdir, base), "wb").write(data)
+    metas = []
+    for data, fname, info in files:
+        base = re.sub(r"[^0-9A-Za-z._-]", "_", info["target"].rsplit("/", 1)[-1]) or "data.bin"
+        open(os.path.join(vdir, base), "wb").write(data)
+        metas.append(file_meta(base, data, fname, info))
     now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-    v = {"version": ver, "published": now, "issue": issue["number"], "by": login, "file": base, "name": fname, "size": len(data),
-         "sha256": hashlib.sha256(data).hexdigest(), "format": info["format"], "label": info["label"], "target": info["target"],
-         "type": info["type"], "compress": info["compress"], "records": info["records"], "summary": info["summary"],
-         "notes": clean(field(sec, "what's new"))[:1500]}
+    v = {"version": ver, "published": now, "issue": issue["number"], "by": login, **metas[0], "notes": clean(field(sec, "what's new"))[:1500]}
+    if len(metas) > 1: v["extra"] = metas[1:]                         # an older Manager reads only the main file
     if not meta: meta = {"slug": slug, "owner": login, "created": now, "versions": []}
     meta.update({"title": title, "category": category, "region": region, "desc": desc[:1500], "updated": now})
     meta["versions"] = [x for x in meta["versions"] if x["version"] != ver]
@@ -131,6 +147,7 @@ def main():
         msg = (f"### ✅ {meta['title']} {v['version']} is shared\n\n"
                f"| | |\n|---|---|\n| Category | {datafile.CATEGORY_LABEL[meta['category']]} |\n| Region | {meta['region'] or '-'} |\n"
                f"| Format | {v['label']} - {v['summary']} |\n| On the radio | disk0 `{v['target']}`{' (LZ4)' if v['compress'] else ''} |\n"
+               + "".join(f"| With it | {x['label']} - {x['summary']}, disk0 `{x['target']}` |\n" for x in v.get("extra", [])) +
                f"| Size | {v['size']:,} bytes |\n| SHA-256 | `{v['sha256']}` |\n\n"
                f"It shows on the store in a minute or two: {site}#/data/{meta['slug']}\n\n"
                "Thank you! To publish a new version later, open another **Share data** issue with the same title.")

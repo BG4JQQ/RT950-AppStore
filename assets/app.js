@@ -234,15 +234,16 @@ function dataDetail(slug) {
       <div class="dhead"><div class="dicon big">${DICON[d.category] || "📄"}</div><div>
         <h1>${esc(d.title)}</h1><div class="sub">${esc(d.version)} · shared by ${esc(d.by || d.owner)} · ${esc(d.label)}</div>
         <div class="tags" style="margin-top:8px"><a class="tag" href="#/data" data-dgoto="${esc(d.category)}">${esc(DCAT[d.category] || d.category)}</a>${d.region ? `<span class="tag">${esc(d.region)}</span>` : ""}</div>
-        <p class="lead">${esc(d.summary)}</p></div></div>
+        <p class="lead">${esc(d.summary)}${(d.extra || []).map(x => `<br>+ ${esc(x.label)}: ${esc(x.summary)}`).join("")}</p></div></div>
       <div class="panel"><h3>Description</h3><p class="about">${esc(d.desc)}</p></div>
       ${d.notes ? `<div class="panel"><h3>What's new in ${esc(d.version)}</h3><p class="about">${esc(d.notes)}</p></div>` : ""}
       <div class="panel"><h3>Versions</h3><ul class="vers">${d.versions.map(v => `<li><b>${esc(v.version)}</b> · ${esc(v.published.slice(0, 10))} · ${esc(v.by)} · ${bytes(v.size)} ·
         <a href="${esc(v.file)}" download>download</a>${v.notes ? `<div class="n">${esc(v.notes)}</div>` : ""}</li>`).join("")}</ul></div>
     </div><aside>
       <div class="panel dl"><a class="btn big" href="${esc(d.file)}" download="${esc(d.name || d.target.split("/").pop())}">Download ${esc(d.name || d.target)}</a>
+        ${(d.extra || []).map(x => `<a class="btn" style="margin-top:8px" href="${esc(x.file)}" download="${esc(x.name || x.target)}">Download ${esc(x.name || x.target)} (${esc(x.label)})</a>`).join("")}
         <p class="note">Easiest: in the <b>CEC RT-950 Manager</b>, <b>Shared data</b> → ${esc(d.title)} → <b>Write to disk0</b>. It goes to
-          <b>${esc(d.target)}</b>${d.compress ? " (stored LZ4 compressed, as the Manager's own page does)" : ""}; a file with that name is backed up first, then replaced.</p>
+          <b>${esc(d.target)}</b>${d.compress ? " (stored LZ4 compressed, as the Manager's own page does)" : ""}; a file with that name is backed up first, then replaced.${(d.extra || []).map(x => ` <b>${esc(x.target)}</b> (${esc(x.label)}) is written with it.`).join("")}</p>
         <div class="hash">SHA-256 ${esc(d.sha256)}</div></div>
       <div class="panel"><h3>Details</h3><dl class="facts">
         <dt>Category</dt><dd>${esc(DCAT[d.category] || d.category)}</dd>
@@ -250,7 +251,7 @@ function dataDetail(slug) {
         <dt>Format</dt><dd>${esc(d.label)}</dd>
         <dt>File</dt><dd>${esc(d.name)}</dd>
         <dt>Size</dt><dd>${bytes(d.size)}</dd>
-        <dt>disk0</dt><dd class="mono">${esc(d.target)}${d.compress ? " · LZ4" : ""}</dd>
+        <dt>disk0</dt><dd class="mono">${esc(d.target)}${d.compress ? " · LZ4" : ""}${(d.extra || []).map(x => `<br>${esc(x.target)}`).join("")}</dd>
         <dt>Version</dt><dd>${esc(d.version)}</dd>
         <dt>Updated</dt><dd>${esc(d.updated.slice(0, 10))} (${esc(ago(d.updated))})</dd>
         <dt>Uploader</dt><dd><a href="https://github.com/${esc(d.by || d.owner)}">@${esc(d.by || d.owner)}</a></dd>
@@ -271,14 +272,14 @@ function share() {
       <div class="step"><h3>Easiest: from the Manager</h3><p>CEC RT-950 Manager → <b>Shared data</b> → <b>Share a file…</b>: pick a disk0 file of your radio
         (or a file on the PC), give it a title, category, region and description. The Manager zips the file, shows it in a folder and opens this
         form already filled in - you only drag the zip in and submit. No password or token is stored anywhere.</p></div>
-      <div class="step"><h3>Or by hand</h3><p>Files the Manager makes are recognised: <code>fmlist.db</code>, <code>sats.tle</code>, <code>satinfo.db</code>,
+      <div class="step"><h3>Or by hand</h3><p>Files the Manager makes are recognised: <code>fmlist.db</code> (with <code>fmprog.db</code>, the programme guide, in the same .zip), <code>sats.tle</code>, <code>satinfo.db</code>,
         <code>swlist.db</code>, <code>maps/*.db</code>, <code>airmap.db</code>, <code>airports.db</code>, <code>repeaters.db</code>, <code>places.db</code>,
         <code>freq.fdb</code>, <code>*.cw</code>. Get one with the Manager's Disk0 page → <b>Save file…</b>. Put it in a .zip (GitHub takes no .db files);
         text files (.txt, .csv, a TLE as <code>.tle.txt</code>) may go as they are.</p>
         <p style="margin-top:12px"><a class="btn big amb" href="${SHARE}">Open the share form on GitHub</a></p></div>
     </div>
     <div class="panel" style="margin-top:20px"><h3>Rules</h3><ul class="note" style="margin:0;padding-left:18px">
-      <li>One file per entry, up to 512 KB (disk0 holds 400-548 KB). Known formats are parsed and must be valid; programs and app packages are refused.</li>
+      <li>One file per entry (an FM list may bring its programme guide), up to 512 KB (disk0 holds 400-548 KB). Known formats are parsed and must be valid; programs and app packages are refused.</li>
       <li>An entry belongs to the account that shared it first: only that account can publish new versions (same title).</li>
       <li>Share only data you made or may share (open data, your own lists). Wrong or harmful files are removed.</li></ul></div>`;
 }

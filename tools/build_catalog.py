@@ -96,6 +96,7 @@ def build_data(now):
         e.update({k: cur.get(k) for k in ("version", "by", "name", "size", "sha256", "format", "label", "target", "type", "compress",
                                           "records", "summary", "notes", "issue")})
         e["file"] = path
+        if cur.get("extra"): e["extra"] = [dict(x, file=f"data/{slug}/{cur['version']}/{x['file']}") for x in cur["extra"]]   # e.g. the FM programme guide
         e["versions"] = [{"version": v["version"], "published": v["published"], "by": v.get("by", ""), "notes": v.get("notes", ""),
                           "size": v["size"], "sha256": v["sha256"], "target": v["target"],
                           "file": f"data/{slug}/{v['version']}/{v['file']}"} for v in meta["versions"]]

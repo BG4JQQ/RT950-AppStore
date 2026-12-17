@@ -65,6 +65,22 @@ def fmlist(b):
     return n, f"{n} FM stations, {khz[0] / 1000:.1f}-{khz[-1] / 1000:.1f} MHz"
 
 
+def fmguide(b):
+    """fmprog.db, the programme guide of CEC FM (Manager: Cec.Core/Memory/FmPrograms.cs): 16 byte header, records of 48"""
+    if len(b) < 16: raise DataError("fmprog.db: too short")
+    ver, rs, n = b[4], b[5], _u16(b, 6)
+    if ver != 1 or rs != 48: raise DataError(f"fmprog.db: unknown version {ver} / record size {rs}")
+    if not 0 < n <= 3000: raise DataError(f"fmprog.db: {n} programmes (1..3000)")
+    if len(b) < 16 + 48 * n: raise DataError(f"fmprog.db: {n} programmes announced, the file holds {(len(b) - 16) // 48}")
+    khz = [_u32(b, 16 + 48 * i) for i in range(n)]
+    if any(not 64000 <= k <= 108000 for k in khz): raise DataError("fmprog.db: a frequency is outside 64-108 MHz")
+    for i in range(n):
+        o = 16 + 48 * i
+        if b[o + 4] & 0x7F == 0 or _u16(b, o + 6) > 1439 or not 0 < _u16(b, o + 8) <= 1440: raise DataError(f"fmprog.db: programme {i + 1} has no valid day / time")
+    lang = _cstr(b[10:12]) or "en"
+    return n, f"{n} programmes of {len(set(khz))} stations, language {lang}"
+
+
 def swlist(b):
     if len(b) < 0x200: raise DataError("swlist.db: too short")
     ver, n, nlang, crc = _u16(b, 4), _u16(b, 6), _u16(b, 8), _u16(b, 10)
@@ -166,6 +182,7 @@ def cw(b):
 # magic -> (format, label, check, disk0 type, compress, fixed disk0 name or None, categories it may be listed in)
 BINARY = {
     b"FML1": ("fmlist", "FM broadcast list", fmlist, T_FMLIST, False, "fmlist.db", {"fm"}),
+    b"FMP1": ("fmguide", "FM programme guide", fmguide, T_DATA, False, "fmprog.db", {"fm"}),
     b"SWDB": ("swlist", "Shortwave schedule", swlist, T_SWLIST, True, "swlist.db", {"shortwave"}),
     b"SATI": ("satinfo", "Satellite radio channels", satinfo, T_SATINFO, False, "satinfo.db", {"satellite"}),
     b"AIRM": ("map", "Map", airmap, T_DATA, True, None, {"map", "other"}),
@@ -177,6 +194,10 @@ BINARY = {
 FORBIDDEN = {b"CPK1": "an app package: use the app upload form", b"MZ": "a Windows program", b"\x7fELF": "a program",
              b"PK\x03\x04": "a zip inside the zip", b"#!": "a script"}
 TEXT_EXT = (".txt", ".csv", ".json", ".tle", ".cw", ".md", ".ini", ".cfg", ".xml", ".adi", ".adif")
+
+
+# main format -> the formats that may travel with it in one entry (a .zip with both files): the Manager writes them together
+COMPANIONS = {"fmlist": {"fmguide"}}
 
 
 def fit_name(name):
