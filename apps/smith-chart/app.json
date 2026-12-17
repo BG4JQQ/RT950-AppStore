@@ -4,6 +4,25 @@
  "created": "2026-12-06T00:47:47Z",
  "versions": [
   {
+   "version": "1.4",
+   "published": "2026-12-17T12:55:51Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 30528,
+   "crc": "F2A8F5E5",
+   "sha256": "478f4fa4a81061fbbca0454867f007ae85696bd8d2d779e059fe795646639100",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "TUNE walk-to-50-ohm mode (v1.4).",
+   "date": "2026-12-17"
+  },
+  {
    "version": "1.3",
    "published": "2026-12-15T18:07:43Z",
    "issue": 0,
@@ -80,5 +99,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-15T18:07:43Z"
+ "updated": "2026-12-17T12:55:51Z"
 }
