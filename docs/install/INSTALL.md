@@ -2,7 +2,7 @@
 
 **Version 1.2 — December 2026** · Screenshots taken with CEC RT-950 Manager 0.6.
 
-This build runs CEC Dock 1.7, the version with the finalized Dock API.
+This build runs CEC Dock 1.8.
 
 This guide walks you through the **first** installation of the CEC Dock firmware on a Radtel RT-950 Pro. One guide covers both situations:
 
@@ -42,9 +42,9 @@ You can back up the radio first (Step 2), and you can always return to your prev
 | RT-950 Pro radio | Charge the battery to **50 % or more**. The radio must not switch off during installation. |
 | Programming cable | USB serial cable (CH340 / CP210x / FTDI chip), plugged into the radio's speaker/microphone jack. |
 | A computer | Windows 10 / 11, macOS, Linux, or Raspberry Pi 4 / 5 (64-bit OS). |
-| CEC RT-950 Manager | You install it in Step 0. Download the file for your computer from the [release page](https://github.com/phdlee/RT950-AppStore/releases/tag/v_beta0.2). |
-| `CECSpiTool.BTF` | The SPI-clear firmware (the CEC SPI Tool). [Download CECSpiTool.BTF](https://github.com/phdlee/RT950-AppStore/releases/download/v_beta0.2/CECSpiTool.BTF) (also on the [release page](https://github.com/phdlee/RT950-AppStore/releases/tag/v_beta0.2)). |
-| `CECRT950ProBase_Radio.zip` | The CEC firmware: Dock (the base program, like an operating system) + Basic Skin (the main screen that controls the radio) + CEC Radio. [Download CECRT950ProBase_Radio.zip](https://github.com/phdlee/RT950-AppStore/releases/download/v_beta0.2/CECRT950ProBase_Radio.zip) (also on the [release page](https://github.com/phdlee/RT950-AppStore/releases/tag/v_beta0.2)). |
+| CEC RT-950 Manager | You install it in Step 0. Download the file for your computer from the [release page](https://github.com/phdlee/RT950-AppStore/releases/tag/v_beta0.3). |
+| `CECSpiTool.BTF` | The SPI-clear firmware (the CEC SPI Tool). [Download CECSpiTool.BTF](https://github.com/phdlee/RT950-AppStore/releases/download/v_beta0.3/CECSpiTool.BTF) (also on the [release page](https://github.com/phdlee/RT950-AppStore/releases/tag/v_beta0.3)). |
+| `CECRT950ProBase_Radio.zip` | The CEC firmware: Dock (the base program, like an operating system) + Basic Skin (the main screen that controls the radio) + CEC Radio. [Download CECRT950ProBase_Radio.zip](https://github.com/phdlee/RT950-AppStore/releases/download/v_beta0.3/CECRT950ProBase_Radio.zip) (also on the [release page](https://github.com/phdlee/RT950-AppStore/releases/tag/v_beta0.3)). |
 | *(Previously third-party, optional)* A copy of your channels | Save your channels with your old firmware's own software. If the channel format differs, they are easier to enter again later. |
 
 Keys used in this guide: **PF1** and **PF2** are **the two lowest buttons on the left side of the radio**.
