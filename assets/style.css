@@ -133,3 +133,4 @@ code { background: var(--bg2); border: 1px solid var(--line); border-radius: 5px
   .links .ghost { display: none; }
   .shots img { height: 240px; }
 }
+.dl .try { display: flex; justify-content: center; margin-top: 10px; color: var(--text); border-color: var(--acc); }

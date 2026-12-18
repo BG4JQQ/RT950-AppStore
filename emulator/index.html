@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web radio - RT-950 App Store</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.emu { display: grid; grid-template-columns: 420px minmax(0, 1fr); gap: 26px; align-items: start; }
+.emu h1 { font-size: 22px; margin: 0; } .emu h3 { margin: 0 0 12px; font-size: 15px; }
+.radio { background: linear-gradient(160deg, #2a2d34, #17191e); border: 1px solid #3a3e48; border-radius: 26px; padding: 18px; display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 12px 14px; user-select: none; -webkit-user-select: none; }
+.side { display: flex; flex-direction: column; gap: 10px; }
+.radio button { font: 600 14px "Segoe UI", system-ui, sans-serif; color: #e6edf6; background: #343840; border: 1px solid #4a4f5a; border-radius: 9px; min-height: 42px; cursor: pointer; touch-action: none; padding: 0 4px; }
+.radio button:hover { border-color: #7c8494; }
+.side .ptt { min-height: 72px; background: #5b3030; border-color: #7d4444; } .pad .fn { background: #26405c; border-color: #38597c; }
+.radio button.down { background: var(--acc); color: #04121f; border-color: var(--acc); }
+.knob { margin-top: auto; display: grid; gap: 6px; text-align: center; color: var(--dim); font-size: 12px; } .radio [data-e] { touch-action: manipulation; font-size: 20px; }
+.scr { position: relative; border-radius: 8px; overflow: hidden; background: #000; aspect-ratio: 3 / 4; } #lcd { width: 100%; height: 100%; display: block; }
+#msg { position: absolute; inset: auto 0 0 0; background: rgba(7, 13, 23, .88); padding: 10px 12px; font-size: 14px; text-align: center; } #msg.bad { color: #ffb0b0; }
+.pad { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; }
+.led { width: 10px; height: 10px; border-radius: 50%; background: #3a3e48; display: inline-block; } .led.rx { background: var(--good); } .led.tx { background: var(--bad); }
+.ah { display: flex; gap: 14px; align-items: center; } .ah img { width: 56px; height: 56px; } .ah span { color: var(--dim); font-size: 14px; }
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 10px 0; font-size: 14px; } .row > b { width: 82px; font-weight: 600; color: var(--dim); } .row input[type=range] { flex: 1; min-width: 100px; accent-color: var(--acc); }
+.row input[type=text], .row select, #pick { background: var(--bg2); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font: inherit; } .row input:disabled { opacity: .45; } #pick { width: 100%; }
+.row output { width: 76px; text-align: right; font-variant-numeric: tabular-nums; } #serr { color: #ffb0b0; } #st { font-variant-numeric: tabular-nums; font-size: 14px; line-height: 1.7; } #st span { color: var(--faint); display: inline-block; width: 26px; }
+#hint { border-color: var(--amb); font-size: 14px; line-height: 1.5; } .keys { columns: 2; font-size: 13px; color: var(--dim); line-height: 1.8; padding: 0; margin: 0 0 10px; list-style: none; } .keys b { color: var(--text); }
+[hidden] { display: none !important; } #snd, #re { background: transparent; font-family: inherit; } #snd.on { color: var(--text); border-color: var(--acc); }
+@media (max-width: 900px) { .emu { grid-template-columns: minmax(0, 1fr); } .radio { max-width: 460px; width: 100%; margin: 0 auto; } }
+@media (max-width: 430px) { .radio { grid-template-columns: 56px minmax(0, 1fr); padding: 12px; gap: 10px; } .radio button { font-size: 12px; } main.wrap { width: calc(100% - 16px); padding-top: 10px; } .keys { columns: 1; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap top-in"><a class="brand" href="../"><img src="../assets/favicon.svg" alt="" width="30" height="30"><span><b>RT-950</b> App Store</span></a><nav class="links"><a class="ghost" href="../">All apps</a></nav></div></header>
+<main class="wrap"><div class="emu">
+  <div class="radio">
+    <div class="side">
+      <button class="ptt" data-k="PTT_A">PTT A</button><button class="ptt" data-k="PTT_B">PTT B</button>
+      <button data-k="SIDE_A">SIDE A</button><button data-k="SIDE_B">SIDE B</button>
+      <div class="knob"><button data-e="1" aria-label="Knob right">↻</button>Knob<button data-e="-1" aria-label="Knob left">↺</button></div>
+    </div>
+    <div class="scr"><canvas id="lcd" width="240" height="320"></canvas><div id="msg">Loading…</div></div>
+    <div class="pad">
+      <button class="fn" data-k="MENU">MENU</button><button class="fn" data-k="AB">A/B</button><button class="fn" data-k="EXIT">EXIT</button><button class="fn" data-k="VM">V/M</button>
+      <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button><button class="fn" data-k="UP" aria-label="Up">▲</button>
+      <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button><button class="fn" data-k="DOWN" aria-label="Down">▼</button>
+      <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button><button class="fn" data-k="LEFT" aria-label="Left">◀</button>
+      <button data-k="STAR" aria-label="Star">✱</button><button data-k="0">0</button><button data-k="HASH">#</button><button class="fn" data-k="RIGHT" aria-label="Right">▶</button>
+    </div>
+  </div>
+  <div>
+    <div class="panel"><div id="app"><h1>Web radio</h1><p class="note">The RT-950 Pro with the CEC Dock firmware, emulated in your browser.</p></div>
+      <div class="row"><button class="ghost" id="snd">🔇 Sound off</button><input id="vol" type="range" min="0" max="100" value="60" aria-label="Volume"><button class="ghost" id="re">Restart</button></div>
+      <p class="note" id="slow" hidden></p><select id="pick" aria-label="App to try"></select></div>
+    <div class="panel" id="hint" hidden></div>
+    <div class="panel" id="sig"><h3>Give the radio a signal</h3>
+      <div class="row"><b>Frequency</b><label><input type="checkbox" id="tuned" checked> where the radio is tuned</label><input type="text" id="mhz" inputmode="decimal" size="9" value="145.100" aria-label="Frequency in MHz" disabled> MHz</div>
+      <div class="row"><b>Strength</b><input type="range" id="dbm" min="-125" max="-40" value="-70" aria-label="Strength"><output id="db"></output></div>
+      <div class="row"><b>Sound</b><label><input type="radio" name="src" value="tone" checked> Tone</label><label><input type="radio" name="src" value="wav"> Sound file</label><label><input type="radio" name="src" value="none"> Silent carrier</label></div>
+      <div class="row" id="tonerow"><b>Tone</b><input type="range" id="tone" min="100" max="3000" step="10" value="1000" aria-label="Tone"><output id="hz"></output></div>
+      <div class="row" id="wavrow" hidden><b>File</b><input type="file" id="wav" accept=".wav,audio/*"><span class="note" id="wname"></span></div>
+      <div class="row"><b>CTCSS</b><select id="ct" aria-label="CTCSS"></select></div>
+      <div class="row"><button class="btn" id="inj">Send the signal</button><span id="serr"></span></div>
+      <p class="note">The sound file stays in your browser; nothing is uploaded.</p></div>
+    <div class="panel"><h3>Receivers <i class="led" id="led"></i></h3><div id="st">-</div></div>
+    <div class="panel"><h3>Keyboard</h3><ul class="keys"><li><b>Enter</b> MENU</li><li><b>Esc</b> EXIT</li><li><b>Arrows, 0-9</b> the same keys</li><li><b>A</b> A/B · <b>V</b> V/M</li><li><b>Q</b> SIDE A · <b>W</b> SIDE B</li><li><b>Space</b> PTT A · <b>B</b> PTT B</li><li><b>*</b> ✱ · <b>H</b> or <b>#</b> #</li><li><b>+ / -</b> or the wheel on the screen: knob</li></ul>
+      <p class="note">An emulated radio: nothing is transmitted or received on the air, and reception looks cleaner than on a real radio. DTMF and 5-tone decoding, digital voice and the programming cable are not emulated. What you change here is gone when you close the page. Fonts: GNU Unifont, JetBrains Mono, Barlow (SIL OFL 1.1).</p></div>
+  </div>
+</div></main>
+<script src="ui.js"></script>
+</body>
+</html>

@@ -109,6 +109,9 @@ function home() {
   view.querySelectorAll("[data-cat]").forEach(b => b.onclick = () => { state.cat = b.dataset.cat; home(); });
 }
 
+/* apps that cannot show anything in the web radio (emulator/): they need a digital voice signal / the programming cable */
+const NO_TRY = ["dv-detect", "pc-monitor"];
+
 function detail(slug) {
   const a = CAT.apps.find(x => x.slug === slug);
   if (!a) { view.innerHTML = `<a class="back" href="#/">← All apps</a><div class="empty">This app is not in the store (any more).</div>`; return; }
@@ -127,6 +130,7 @@ function detail(slug) {
         <a href="${esc(v.cpk)}" download>download</a>${v.notes ? `<div class="n">${esc(v.notes)}</div>` : ""}</li>`).join("")}</ul></div>
     </div><aside>
       <div class="panel dl"><a class="btn big" href="${esc(a.cpk)}" download>Download ${esc(a.name)} ${esc(a.version)}</a>
+        ${NO_TRY.includes(a.slug) ? "" : `<a class="ghost try" href="emulator/?app=${encodeURIComponent(a.slug)}">▶ Try it in the browser</a>`}
         <p class="note">Easiest: in the <b>CEC RT-950 Manager</b>, Apps → catalogue <b>App Store</b> → ${esc(a.name)} → Install on the radio.
           Or download the .cpk and use <b>Add files…</b> in the Manager.</p>
         <div class="hash">SHA-256 ${esc(a.sha256)}</div></div>
