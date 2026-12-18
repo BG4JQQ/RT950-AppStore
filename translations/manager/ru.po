@@ -1,0 +1,6164 @@
+# Russian translation of the CEC RT-950 Manager. Edit it with Poedit (free) or any text editor: docs/TRANSLATING.md
+msgid ""
+msgstr ""
+"Project-Id-Version: CEC RT-950 Manager\n"
+"Last-Translator: R6LRO\n"
+"Language: ru\n"
+"X-Language-Name: Русский\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: AboutView
+msgid "by KD8CEC - for the CECRT950ProNew firmware"
+msgstr "Автор KD8CEC — для прошивки CECRT950ProNew"
+
+#: AirbandView
+msgid "Airband Receiver data"
+msgstr "Данные Airband Receiver"
+
+#: AirbandView
+msgid "Every airport of the world with its radio frequencies (ATIS, delivery, ground, tower, approach, departure, center ...) from OurAirports, updated daily. Download it, pick a region with the filters, and upload it to the radio: the Airband Receiver app shows the airports on its world map, the ones nearest to you, and listens to a frequency with one key. Without an upload the app uses its 160 built-in large airports."
+msgstr "Аэропорты всего мира и их радиочастоты (ATIS, delivery, ground, tower, approach, departure, center и т. д.) из OurAirports, обновляемые ежедневно. Скачайте данные, выберите регион с помощью фильтров и загрузите их в рацию. Приложение Airband Receiver покажет аэропорты на карте мира, ближайшие к вам и позволит настроиться на частоту одной кнопкой. Без загрузки приложение использует 160 встроенных крупных аэропортов."
+
+#: AirbandView
+msgid "Download the latest airport data"
+msgstr "Скачать актуальные данные аэропортов"
+
+#: AirbandView MapsView
+msgid "Data folder"
+msgstr "Папка данных"
+
+#: AirbandView
+msgid "Which airports"
+msgstr "Выбор аэропортов"
+
+#: AirbandView
+msgid "Quick:"
+msgstr "Быстро:"
+
+#: AirbandView
+msgid "Major airports (scheduled, large)"
+msgstr "Крупные аэропорты (регулярные рейсы)"
+
+#: AirbandView
+msgid "Large + medium"
+msgstr "Крупные + средние"
+
+#: AirbandView
+msgid "Everything (incl. small, UNICOM)"
+msgstr "Все (включая малые, UNICOM)"
+
+#: AirbandView
+msgid "Continents"
+msgstr "Континенты"
+
+#: AirbandView AppsView TleView
+msgid "All"
+msgstr "Все"
+
+#: AirbandView BackupView TleView
+msgid "None"
+msgstr "Нет"
+
+#: AirbandView
+msgid "Countries (none ticked = every country of the ticked continents)"
+msgstr "Страны (ничего не отмечено = все страны выбранных континентов)"
+
+#: AirbandView
+msgid "find a country"
+msgstr "Поиск страны"
+
+#: AirbandView
+msgid "Clear ticks"
+msgstr "Снять отметки"
+
+#: AirbandView
+msgid "Airport size"
+msgstr "Размер аэропорта"
+
+#: AirbandView
+msgid "Large"
+msgstr "Крупные"
+
+#: AirbandView
+msgid "Medium"
+msgstr "Средние"
+
+#: AirbandView
+msgid "Small (many, mostly UNICOM)"
+msgstr "Малые (много, в основном UNICOM)"
+
+#: AirbandView
+msgid "Only airports with scheduled airline service"
+msgstr "Только аэропорты с регулярными рейсами"
+
+#: AirbandView
+msgid "Frequencies"
+msgstr "Частоты"
+
+#: AirbandView
+msgid "VHF 118-137 MHz (civil, AM)"
+msgstr "УКВ 118-137 МГц (гражданская авиация, AM)"
+
+#: AirbandView
+msgid "UHF 225-400 MHz (military)"
+msgstr "ДМВ 225-400 МГц (военная авиация)"
+
+#: AirbandView
+msgid "Around a place (optional)"
+msgstr "Вокруг точки (необязательно)"
+
+#: AirbandView
+msgid "latitude  37.46"
+msgstr "широта  37.46"
+
+#: AirbandView
+msgid "longitude  126.44"
+msgstr "долгота  126.44"
+
+#: AirbandView
+msgid "within km"
+msgstr "в радиусе, км"
+
+#: AirbandView
+msgid "Search"
+msgstr "Поиск"
+
+#: AirbandView
+msgid "ICAO / IATA code, name or city"
+msgstr "Код ICAO / IATA, название или город"
+
+#: AirbandView
+msgid "To the radio"
+msgstr "В рацию"
+
+#: AirbandView
+msgid "ICAO"
+msgstr "ICAO"
+
+#: AirbandView
+msgid "IATA"
+msgstr "IATA"
+
+#: AirbandView ChannelsView FmStationsView MapsView RecordingsView RepeatersView TleView UserInfoView
+msgid "Name"
+msgstr "Название"
+
+#: AirbandView
+msgid "City"
+msgstr "Город"
+
+#: AirbandView SharedDataView TleView
+msgid "Size"
+msgstr "Размер"
+
+#: AirbandView
+msgid "The list shows the first 400; all of them are uploaded."
+msgstr "В списке первые 400; загружаются все."
+
+#: AirbandView
+msgid "Map of the area"
+msgstr "Карта района"
+
+#: AirbandView
+msgid "at most"
+msgstr "не более"
+
+#: AirbandView Airband
+msgid "Upload to the radio"
+msgstr "Загрузить в рацию"
+
+#: AirbandView
+msgid "Save files…"
+msgstr "Сохранить файлы…"
+
+#: AirbandView TleView
+msgid "On the radio (disk0)"
+msgstr "В рации (disk0)"
+
+#: AirbandView DashboardView FirmwareView MonitorView PcAudioView SharedDataView SwListView TleView
+msgid "Refresh"
+msgstr "Обновить"
+
+#: AirbandView
+msgid "Delete the Airband files"
+msgstr "Удалить файлы Airband"
+
+#: AppsView
+msgid "BasicApp"
+msgstr "BasicApp"
+
+#: AppsView
+msgid "The apps and data that belong to the radio itself: the main screen and the radio receiver of the compact firmware (Main Classic, CEC Radio), the voice recorder (service + Recordings screen) and the Si4732 SSB patch. Install them once with one button; a new app with the same role replaces the old one. Without the SSB patch the receiver works in FM / AM only."
+msgstr "Системные приложения и данные рации: главный экран и радиоприёмник компактной прошивки (Main Classic, CEC Radio), диктофон (служба + экран записей) и SSB-патч Si4732. Установите их одной кнопкой; новое приложение с той же ролью заменяет старое. Без SSB-патча приёмник работает только в FM / AM."
+
+#: AppsView Apps
+msgid "Install BasicApp"
+msgstr "Установить BasicApp"
+
+#: AppsView
+msgid "Install SSB patch"
+msgstr "Установить SSB-патч"
+
+#: AppsView
+msgid "Choose SSB patch file…"
+msgstr "Выбрать файл SSB-патча…"
+
+#: AppsView
+msgid "Check standard fonts"
+msgstr "Проверить стандартные шрифты"
+
+#: AppsView
+msgid "Reads the 28 KB of fonts at SPI 0x038000 back from the radio, compares them with the Manager's set and shows the Dock's own font log line; writes them if they are missing or wrong"
+msgstr "Считывает 28 КБ шрифтов из SPI 0x038000 рации, сравнивает с набором Manager и показывает строку журнала шрифтов Dock; записывает их, если они отсутствуют или неверны"
+
+#: AppsView
+msgid "Restore default main screen"
+msgstr "Восстановить главный экран по умолчанию"
+
+#: AppsView
+msgid "Restore default radio"
+msgstr "Восстановить штатное радио"
+
+#: AppsView TleView
+msgid "Catalogue"
+msgstr "Каталог"
+
+#: AppsView
+msgid "This PC"
+msgstr "Этот ПК"
+
+#: AppsView
+msgid "Apps in the Manager's apps folder and the files you added"
+msgstr "Приложения из папки apps программы Manager и добавленные файлы"
+
+#: AppsView Apps
+msgid "App Store"
+msgstr "App Store"
+
+#: AppsView
+msgid "The online App Store (internet): apps shared by hams"
+msgstr "Онлайн-каталог App Store: приложения от радиолюбителей"
+
+#: AppsView
+msgid "Reload the catalogue from disk"
+msgstr "Перечитать каталог с диска"
+
+#: AppsView
+msgid "Load the App Store again"
+msgstr "Обновить App Store"
+
+#: AppsView
+msgid "Add files…"
+msgstr "Добавить файлы…"
+
+#: AppsView
+msgid "Web page"
+msgstr "Веб-страница"
+
+#: AppsView FreqDbView SharedDataView
+msgid "Category"
+msgstr "Категория"
+
+#: AppsView
+msgid "Time"
+msgstr "Время"
+
+#: AppsView
+msgid "Find name…"
+msgstr "Поиск названия…"
+
+#: AppsView
+msgid "Install on the radio"
+msgstr "Установить в рацию"
+
+#: AppsView
+msgid "Uses: {0}"
+msgstr "Использует: {0}"
+
+#: AppsView
+msgid "Install on the radio  →"
+msgstr "Установить в рацию  →"
+
+#: AppsView SwListView
+msgid "On the radio"
+msgstr "В рации"
+
+#: AppsView
+msgid "Read again"
+msgstr "Перечитать"
+
+#: AppsView
+msgid "SVC"
+msgstr "SVC"
+
+#: AppsView
+msgid "Run / activate"
+msgstr "Запуск / активация"
+
+#: AppsView AssistantView PcAudioView RemoteView
+msgid "Stop"
+msgstr "Стоп"
+
+#: AppsView
+msgid "Menu shortcut on/off"
+msgstr "Ярлык в меню вкл./выкл."
+
+#: AppsView RecordingsView TleView
+msgid "Delete selected"
+msgstr "Удалить выбранное"
+
+#: AppsView
+msgid "Main screen and audio"
+msgstr "Главный экран и звук"
+
+#: AppsView
+msgid "A skin changes how the main screen looks, an audio app filters the received sound. Select one on the radio and press Run / activate. These go back to the radio's own:"
+msgstr "Тема меняет вид главного экрана, звуковое приложение фильтрует принимаемый звук. Выберите приложение в рации и нажмите «Запустить / активировать». Эти кнопки возвращают штатные настройки:"
+
+#: AppsView
+msgid "Main screen: built-in Classic"
+msgstr "Главный экран: встроенный Classic"
+
+#: AppsView
+msgid "Audio app: off"
+msgstr "Звуковое приложение: выкл."
+
+#: AppsView
+msgid "Show the app log"
+msgstr "Показать журнал приложения"
+
+#: AppsView
+msgid "MENU key layout"
+msgstr "Настройка меню MENU"
+
+#: AppsView
+msgid "The tiles of the radio's MENU screen: its own items and the installed apps. The main grid is what the MENU key shows first (6 per page, in this order); 'Advanced' is a last tile that opens the tiles of the Advanced list; 'Not shown' tiles stay out of the MENU (apps can still be started from the app list). Read the radio, move the tiles, then send."
+msgstr "Плитки экрана MENU рации: штатные пункты и установленные приложения. Основная сетка открывается первой при нажатии MENU (6 плиток на страницу в указанном порядке); последняя плитка «Advanced» открывает расширенный список; скрытые плитки не отображаются в MENU (приложения по-прежнему можно запускать из списка приложений). Считайте данные из рации, переместите плитки и запишите изменения."
+
+#: AppsView
+msgid "Main grid"
+msgstr "Основная сетка"
+
+#: AppsView
+msgid "→ Advanced"
+msgstr "→ В расширенное"
+
+#: AppsView
+msgid "Hide"
+msgstr "Скрыть"
+
+#: AppsView
+msgid "Advanced"
+msgstr "Расширенное"
+
+#: AppsView
+msgid "← Main"
+msgstr "← В основное"
+
+#: AppsView
+msgid "Not shown"
+msgstr "Скрытые"
+
+#: AppsView
+msgid "→ Main"
+msgstr "→ В основное"
+
+#: AppsView CwMessagesView FmStationsView FreqDbView RecordingsView UserInfoView
+msgid "Read from the radio"
+msgstr "Считать из рации"
+
+#: AppsView
+msgid "Send to the radio"
+msgstr "Записать в рацию"
+
+#: AppsView
+msgid "Back to default"
+msgstr "Сбросить по умолчанию"
+
+#: AssistantView PrefsView
+msgid "AI assistant"
+msgstr "ИИ-помощник"
+
+#: AssistantView
+msgid "Ask in your own words, in your language: find and install apps, FM lists and other shared data, change settings and channels, update satellites, make a backup, get help. Provider and API key are on the Settings page."
+msgstr "Задавайте вопросы своими словами на своём языке: найдите и установите приложения, списки FM и другие общие данные, измените настройки и каналы, обновите данные спутников, сделайте резервную копию, получите помощь. Провайдер и ключ API находятся в настройках."
+
+#: AssistantView
+msgid "Settings…"
+msgstr "Настройки…"
+
+#: AssistantView
+msgid "Send"
+msgstr "Отправить"
+
+#: AssistantView ChannelsView Channels FmStations
+msgid "Clear"
+msgstr "Очистить"
+
+#: AssistantView
+msgid "Ask the assistant…"
+msgstr "Спросить помощника…"
+
+#: BackupView
+msgid "SPI tool: initialize the Dock areas"
+msgstr "SPI Tool: инициализация областей Dock"
+
+#: BackupView
+msgid "For a radio that ran another (third-party) firmware: its data in the Dock's places (fonts, packages ...) makes the Dock believe they are installed. Back up first, initialize, then write the Dock firmware."
+msgstr "Для рации с ранее установленной сторонней прошивкой: её данные в областях Dock (шрифты, пакеты и т. д.) могут ошибочно распознаваться как уже установленные. Сначала сделайте резервную копию, выполните инициализацию, затем запишите прошивку Dock."
+
+#: BackupView
+msgid "CEC basic install (recommended)"
+msgstr "Базовая установка CEC (рекомендуется)"
+
+#: BackupView
+msgid "Erase, then the standard fonts and the SSB patch."
+msgstr "Очистка, затем стандартные шрифты и SSB-патч."
+
+#: BackupView
+msgid "Erase only"
+msgstr "Только очистка"
+
+#: BackupView
+msgid "The areas stay empty."
+msgstr "Области останутся пустыми."
+
+#: BackupView
+msgid "Both take the repeater shift out of the radio's VFOs (direction none, offset 0)."
+msgstr "Оба варианта сбрасывают репитерный сдвиг VFO (без направления, смещение 0)."
+
+#: BackupView Backup
+msgid "Initialize"
+msgstr "Инициализировать"
+
+#: BackupView DashboardView
+msgid "Back up the radio"
+msgstr "Резервная копия рации"
+
+#: BackupView
+msgid "Quick backup"
+msgstr "Быстрая копия"
+
+#: BackupView
+msgid "Everything you changed. Recommended."
+msgstr "Все ваши изменения. Рекомендуется."
+
+#: BackupView
+msgid "Complete 4 MB"
+msgstr "Полная копия (4 МБ)"
+
+#: BackupView
+msgid "The whole chip incl. fonts and voice."
+msgstr "Вся микросхема, включая шрифты и голос."
+
+#: BackupView
+msgid "A note for this backup (optional)"
+msgstr "Примечание к копии (необязательно)"
+
+#: BackupView
+msgid "Start backup"
+msgstr "Создать копию"
+
+#: BackupView
+msgid "Saved in {0}"
+msgstr "Сохранено в {0}"
+
+#: BackupView
+msgid "Restore a backup"
+msgstr "Восстановление копии"
+
+#: BackupView
+msgid "Choose one of your backups, or open a file."
+msgstr "Выберите резервную копию или откройте файл."
+
+#: BackupView ChannelsView
+msgid "Open file…"
+msgstr "Открыть файл…"
+
+#: BackupView
+msgid "Show the backup folder"
+msgstr "Показать папку резервных копий"
+
+#: BackupView
+msgid "Open"
+msgstr "Открыть"
+
+#: BackupView
+msgid "Delete this backup"
+msgstr "Удалить эту копию"
+
+#: BackupView
+msgid "Choose what to restore"
+msgstr "Выберите данные для восстановления"
+
+#: BackupView
+msgid "Select all"
+msgstr "Выбрать всё"
+
+#: BackupView
+msgid "Only what differs"
+msgstr "Только отличия"
+
+#: BackupView
+msgid "Read back and verify"
+msgstr "Считать и проверить"
+
+#: BackupView
+msgid "Compare with the radio"
+msgstr "Сравнить с рацией"
+
+#: BackupView
+msgid "Export raw .bin"
+msgstr "Экспорт в .bin"
+
+#: BackupView
+msgid "Restore to the radio"
+msgstr "Восстановить в рацию"
+
+#: BackupView
+msgid "The factory calibration (TX power, squelch, battery) is never overwritten, even if it is in the backup. Do not switch the radio off or unplug the cable while a restore is running."
+msgstr "Заводская калибровка (мощность TX, шумоподавитель, батарея) никогда не перезаписывается, даже если она есть в копии. Не выключайте рацию и не отсоединяйте кабель во время восстановления."
+
+#: BootImageView BootImage
+msgid "Choose a picture"
+msgstr "Выбрать изображение"
+
+#: BootImageView
+msgid "Open a picture…"
+msgstr "Открыть изображение…"
+
+#: BootImageView
+msgid "Read the one in the radio"
+msgstr "Считать изображение из рации"
+
+#: BootImageView BootImage
+msgid "Black"
+msgstr "Чёрный"
+
+#: BootImageView
+msgid "Save as PNG…"
+msgstr "Сохранить как PNG…"
+
+#: BootImageView
+msgid "Adjust"
+msgstr "Настроить"
+
+#: BootImageView
+msgid "Zoom"
+msgstr "Масштаб"
+
+#: BootImageView
+msgid "Left / right"
+msgstr "Влево / вправо"
+
+#: BootImageView
+msgid "Up / down"
+msgstr "Вверх / вниз"
+
+#: BootImageView
+msgid "Rotate"
+msgstr "Повернуть"
+
+#: BootImageView
+msgid "Mirror"
+msgstr "Отразить"
+
+#: BootImageView
+msgid "Smooth colours (dither)"
+msgstr "Сглаживание цветов (дизеринг)"
+
+#: BootImageView
+msgid "White bars"
+msgstr "Белые полосы"
+
+#: BootImageView
+msgid "Reset"
+msgstr "Сбросить"
+
+#: BootImageView
+msgid "Text on the picture"
+msgstr "Текст на изображении"
+
+#: BootImageView
+msgid "Use my callsign"
+msgstr "Мой позывной"
+
+#: BootImageView
+msgid "Line 1, e.g. your callsign"
+msgstr "Строка 1, например позывной"
+
+#: BootImageView
+msgid "Line 2 (optional)"
+msgstr "Строка 2 (необязательно)"
+
+#: BootImageView
+msgid "Dark band"
+msgstr "Тёмная полоса"
+
+#: BootImageView
+msgid "Text size"
+msgstr "Размер текста"
+
+#: BootImageView MapsView
+msgid "Write to the radio"
+msgstr "Записать в рацию"
+
+#: BootImageView
+msgid "This firmware cannot replace the start-up picture yet. Update the CECRT950ProNew firmware to the newest version first."
+msgstr "Эта версия прошивки пока не позволяет заменить заставку. Сначала обновите CECRT950ProNew до последней версии."
+
+#: BootImageView
+msgid "The picture is 240 × 320 pixels. The radio's screen shows 65 536 colours - the preview on the left is exactly what it will show. If the radio is set to show the battery voltage at power on instead of the picture, change that in the radio's own menu."
+msgstr "Изображение 240 × 320 пикселей. Экран рации отображает 65 536 цветов — слева показан точный предварительный просмотр. Если при включении отображается напряжение батареи вместо заставки, измените это в меню самой рации."
+
+#: ChannelsView
+msgid "Read from radio"
+msgstr "Считать из рации"
+
+#: ChannelsView
+msgid "Write to radio"
+msgstr "Записать в рацию"
+
+#: ChannelsView RecordingsView
+msgid "Save file…"
+msgstr "Сохранить файл…"
+
+#: ChannelsView RepeatersView
+msgid "Import CSV…"
+msgstr "Импорт CSV…"
+
+#: ChannelsView QsoView RepeatersView
+msgid "Export CSV…"
+msgstr "Экспорт CSV…"
+
+#: ChannelsView
+msgid "Search name or frequency"
+msgstr "Поиск по названию или частоте"
+
+#: ChannelsView
+msgid "Hide empty"
+msgstr "Скрыть пустые"
+
+#: ChannelsView
+msgid "Duplicate"
+msgstr "Дублировать"
+
+#: ChannelsView
+msgid "Copy the selected channel to the next empty one"
+msgstr "Копировать выбранный канал в следующий свободный"
+
+#: ChannelsView
+msgid "Move up"
+msgstr "Вверх"
+
+#: ChannelsView
+msgid "Move down"
+msgstr "Вниз"
+
+#: ChannelsView
+msgid "Pos"
+msgstr "№"
+
+#: ChannelsView RepeatersView
+msgid "RX MHz"
+msgstr "RX, МГц"
+
+#: ChannelsView RepeatersView
+msgid "TX MHz"
+msgstr "TX, МГц"
+
+#: ChannelsView RepeatersView Channels
+msgid "RX tone"
+msgstr "Тон RX"
+
+#: ChannelsView RepeatersView Channels
+msgid "TX tone"
+msgstr "Тон TX"
+
+#: ChannelsView RepeatersView
+msgid "Power"
+msgstr "Мощность"
+
+#: ChannelsView
+msgid "Mod"
+msgstr "Мод."
+
+#: ChannelsView
+msgid "Filter"
+msgstr "Фильтр"
+
+#: ChannelsView
+msgid "Narrow"
+msgstr "Узкая"
+
+#: ChannelsView
+msgid "Busy"
+msgstr "Блок. зан."
+
+#: ChannelsView
+msgid "Scan"
+msgstr "Скан."
+
+#: ChannelsView
+msgid "No channels loaded yet"
+msgstr "Каналы ещё не загружены"
+
+#: ChannelsView
+msgid "Read them from the radio, or open a saved channel file or a CSV."
+msgstr "Считайте каналы из рации или откройте ранее сохранённый файл каналов либо CSV."
+
+#: CwMessagesView CwMessages
+msgid "CW messages"
+msgstr "Сообщения CW"
+
+#: CwMessagesView
+msgid "Messages for the Dock's CW mode (Setting > Mode & CW > Main Mode = CW). The radio lists them under the VFO (key + title); holding the digit sends the text, holding a digit again stops it. Up to 10 messages on the keys 1..9 and 0. Title: up to 10 characters. Text: up to 63 characters, letters, digits and / ? . , = (sent in upper case)."
+msgstr "Сообщения для режима CW в Dock (Setting > Mode & CW > Main Mode = CW). Рация отображает их под VFO (кнопка + название); удержание цифры отправляет текст, повторное удержание останавливает передачу. До 10 сообщений на кнопках 1..9 и 0. Название: до 10 символов. Текст: до 63 символов, буквы, цифры и / ? . , = (передаются в верхнем регистре)."
+
+#: CwMessagesView FmStationsView FreqDbView RepeatersView SettingsView
+msgid "Add"
+msgstr "Добавить"
+
+#: CwMessagesView FmStationsView FreqDbView MapsView RepeatersView Airband Apps Backup Maps Recordings Tle
+msgid "Delete"
+msgstr "Удалить"
+
+#: CwMessagesView FmStationsView FreqDbView
+msgid "Import…"
+msgstr "Импорт…"
+
+#: CwMessagesView FmStationsView FreqDbView
+msgid "Export…"
+msgstr "Экспорт…"
+
+#: CwMessagesView RepeatersView
+msgid "Save"
+msgstr "Сохранить"
+
+#: CwMessagesView
+msgid "Key"
+msgstr "Кнопка"
+
+#: CwMessagesView SharedDataView
+msgid "Title"
+msgstr "Заголовок"
+
+#: CwMessagesView
+msgid "Text"
+msgstr "Текст"
+
+#: CwMessagesView
+msgid "File name on the radio"
+msgstr "Имя файла в рации"
+
+#: CwMessagesView FmStationsView FreqDbView
+msgid "Upload to the radio (disk0)"
+msgstr "Загрузить в рацию (disk0)"
+
+#: DashboardView
+msgid "Radio connection"
+msgstr "Подключение рации"
+
+#: DashboardView
+msgid "Serial port"
+msgstr "Последовательный порт"
+
+#: DashboardView
+msgid "Look for ports again"
+msgstr "Обновить список портов"
+
+#: DashboardView Dashboard
+msgid "Connect"
+msgstr "Подключить"
+
+#: DashboardView
+msgid "Emulator (headless)"
+msgstr "Эмулятор (без окна)"
+
+#: DashboardView
+msgid "Spawn Rt950Cli --mcp (no window). Same as the old Try the emulator."
+msgstr "Запустить Rt950Cli --mcp (без окна). Аналог прежней команды Try the emulator."
+
+#: DashboardView
+msgid "Emulator + GUI"
+msgstr "Эмулятор + GUI"
+
+#: DashboardView
+msgid "Spawn Rt950Cli --mcp --gui: interactive WinForms emulator while Manager uses the MCP pipe."
+msgstr "Запустить Rt950Cli --mcp --gui: интерактивный эмулятор WinForms, Manager работает через канал MCP."
+
+#: DashboardView Dashboard
+msgid "Disconnect"
+msgstr "Отключить"
+
+#: DashboardView
+msgid "No serial port found. Plug in the programming cable (or pair the radio's Bluetooth) and press the refresh button."
+msgstr "Последовательный порт не найден. Подключите кабель программирования (или выполните сопряжение Bluetooth рации) и нажмите «Обновить»."
+
+#: DashboardView
+msgid "LIVE"
+msgstr "НА СВЯЗИ"
+
+#: DashboardView
+msgid "App space"
+msgstr "Место приложений"
+
+#: DashboardView
+msgid "This firmware can"
+msgstr "Возможности прошивки"
+
+#: DashboardView
+msgid "read and write the whole flash (backup / restore)"
+msgstr "чтение и запись всей флеш-памяти (резервирование / восстановление)"
+
+#: DashboardView
+msgid "install apps, skins and audio filters"
+msgstr "установка приложений, тем и звуковых фильтров"
+
+#: DashboardView
+msgid "replace the start-up picture"
+msgstr "замена заставки"
+
+#: DashboardView
+msgid "What do you want to do?"
+msgstr "Что вы хотите сделать?"
+
+#: DashboardView
+msgid "Save everything in one file, or restore it."
+msgstr "Сохранить всё в одном файле или восстановить."
+
+#: DashboardView Channels
+msgid "Memory channels"
+msgstr "Каналы памяти"
+
+#: DashboardView
+msgid "Edit, import and export the 990 channels."
+msgstr "Редактирование, импорт и экспорт 990 каналов."
+
+#: DashboardView Apps
+msgid "Apps"
+msgstr "Приложения"
+
+#: DashboardView
+msgid "Install and remove apps and skins."
+msgstr "Установка и удаление приложений и тем."
+
+#: DashboardView UserInfo
+msgid "My information"
+msgstr "Мои данные"
+
+#: DashboardView
+msgid "Callsign and locator for FT8."
+msgstr "Позывной и локатор для FT8."
+
+#: DashboardView BootImage
+msgid "Start-up picture"
+msgstr "Заставка"
+
+#: DashboardView
+msgid "Show your own picture at power on."
+msgstr "Ваше изображение при включении."
+
+#: DashboardView FlashMap
+msgid "Flash map"
+msgstr "Карта флеш-памяти"
+
+#: DashboardView
+msgid "See what is stored where."
+msgstr "Посмотрите, где хранятся данные."
+
+#: FirmwareView Firmware
+msgid "Firmware"
+msgstr "Прошивка"
+
+#: FirmwareView
+msgid "Writes a firmware (.BTF) to the radio with the radio's own bootloader, over the programming cable - the same protocol as the OEM updater. The bootloader is never changed, so a failed update can always be repeated. When it is done the Manager connects again by itself and offers to install the BasicApp (main screen, radio, voice recorder, SSB patch) if the radio lacks them."
+msgstr "Записывает прошивку (.BTF) через штатный загрузчик рации и кабель программирования по тому же протоколу, что и заводская программа. Загрузчик не изменяется, поэтому неудачную прошивку всегда можно повторить. После завершения Manager автоматически подключается и предлагает установить BasicApp (главный экран, радио, диктофон, SSB-патч), если их нет в рации."
+
+#: FirmwareView
+msgid "Choose another .BTF file…"
+msgstr "Выбрать другой файл .BTF…"
+
+#: FirmwareView
+msgid "Connection"
+msgstr "Подключение"
+
+#: FirmwareView
+msgid "Port"
+msgstr "Порт"
+
+#: FirmwareView
+msgid "The radio is connected on the Radio page: the same port is used and opened again after the update."
+msgstr "Рация подключена на странице «Рация»: тот же порт используется и открывается снова после обновления."
+
+#: FirmwareView
+msgid "The radio is in the Update screen (flashing mode: switched on with the side keys PF1 + PF2 held; also for the first install and to recover a radio that does not start)"
+msgstr "Рация на экране Update (режим прошивки: включение с зажатыми боковыми кнопками PF1 + PF2; также для первой установки и восстановления не запускающейся рации)"
+
+#: FirmwareView Firmware
+msgid "Update the firmware"
+msgstr "Обновить прошивку"
+
+#: FlashMapView
+msgid "4 MB flash, sector by sector"
+msgstr "4 МБ флеш-памяти, по секторам"
+
+#: FlashMapView
+msgid "each square = 4 KB, each row = 256 KB"
+msgstr "квадрат = 4 КБ, строка = 256 КБ"
+
+#: FlashMapView
+msgid "channels"
+msgstr "каналы"
+
+#: FlashMapView
+msgid "radio settings"
+msgstr "настройки рации"
+
+#: FlashMapView
+msgid "my information"
+msgstr "мои данные"
+
+#: FlashMapView
+msgid "SW stations"
+msgstr "КВ-станции"
+
+#: FlashMapView
+msgid "CEC settings"
+msgstr "настройки CEC"
+
+#: FlashMapView Qso
+msgid "QSO log"
+msgstr "журнал QSO"
+
+#: FlashMapView
+msgid "app space"
+msgstr "место приложений"
+
+#: FlashMapView
+msgid "start-up picture"
+msgstr "заставка"
+
+#: FlashMapView
+msgid "calibration"
+msgstr "калибровка"
+
+#: FlashMapView
+msgid "fonts and voice"
+msgstr "шрифты и голос"
+
+#: FlashMapView
+msgid "reserved"
+msgstr "зарезервировано"
+
+#: FlashMapView
+msgid "Areas"
+msgstr "Области"
+
+#: FmStationsView FmStations SharedData
+msgid "FM stations"
+msgstr "FM-станции"
+
+#: FmStationsView
+msgid "The FM stations and their programme guide for the radio apps (CEC Radio: STATIONS in FM mode; CEC FM: station names, LIST, the programme on air). Make them with an AI, Import a shared file, a preset or Wikidata; Export saves stations and programmes in one file to share; Upload writes both to the radio."
+msgstr "FM-станции и их программы передач для приложений рации (CEC Radio: STATIONS в режиме FM; CEC FM: названия станций, LIST, передача в эфире). Создайте их с помощью ИИ, импортируйте общий файл, готовый набор или Wikidata; экспорт сохраняет станции и программы в одном файле для обмена; загрузка записывает и то и другое в рацию."
+
+#: FmStationsView
+msgid "Generate stations + programme guide with AI"
+msgstr "Создать список станций и программ с ИИ"
+
+#: FmStationsView
+msgid "1. Where do you listen? Country and city or region (any language), and the language of the names and titles (English for the standard apps)"
+msgstr "1. Где вы слушаете? Страна и город или регион (на любом языке), а также язык названий и передач (английский для стандартных приложений)"
+
+#: FmStationsView
+msgid "e.g. London, UK / Tokyo, Japan / Bavaria, Germany"
+msgstr "например, Лондон, Великобритания / Токио, Япония / Бавария, Германия"
+
+#: FmStationsView
+msgid "The language of the station names and programme titles. English = ASCII for the standard apps; others are UTF-8 for a language version of the radio app (it needs that language's font)."
+msgstr "Язык названий станций и передач. Английский = ASCII для стандартных приложений; остальные используют UTF-8 для локализованного приложения рации (требуется шрифт этого языка)."
+
+#: FmStationsView
+msgid "Make the prompt"
+msgstr "Создать запрос"
+
+#: FmStationsView
+msgid "2. Copy the prompt, paste it into Gemini, ChatGPT, Claude ... and run it"
+msgstr "2. Скопируйте запрос, вставьте в Gemini, ChatGPT, Claude и т. д. и выполните его"
+
+#: FmStationsView
+msgid "The prompt appears here"
+msgstr "Здесь появится запрос"
+
+#: FmStationsView
+msgid "Copy prompt"
+msgstr "Копировать запрос"
+
+#: FmStationsView
+msgid "3. Copy the AI's whole answer and paste it here"
+msgstr "3. Скопируйте весь ответ ИИ и вставьте сюда"
+
+#: FmStationsView
+msgid "Paste the AI's answer here"
+msgstr "Вставьте ответ ИИ сюда"
+
+#: FmStationsView
+msgid "Apply to FM stations"
+msgstr "Применить к FM-станциям"
+
+#: FmStationsView
+msgid "4. Check the list below, then Upload to the radio. Export saves it to share with others (they Import it)."
+msgstr "4. Проверьте список ниже, затем загрузите в рацию. Экспорт сохранит файл для обмена с другими пользователями (они смогут импортировать его)."
+
+#: FmStationsView
+msgid "Built-in preset (offline)"
+msgstr "Встроенный набор (офлайн)"
+
+#: FmStationsView SwListView UserInfoView
+msgid "Country"
+msgstr "Страна"
+
+#: FmStationsView FmStations
+msgid "Load preset"
+msgstr "Загрузить набор"
+
+#: FmStationsView
+msgid "Wikidata (SPARQL)"
+msgstr "Wikidata (SPARQL)"
+
+#: FmStationsView PrefsView SwListView VoiceView
+msgid "Language"
+msgstr "Язык"
+
+#: FmStationsView
+msgid "Download from Wikidata"
+msgstr "Скачать из Wikidata"
+
+#: FmStationsView SharedDataView
+msgid "Share on the App Store…"
+msgstr "Поделиться в App Store…"
+
+#: FmStationsView
+msgid "Stations and programme guide together, for other RT-950 users"
+msgstr "Станции и программы передач вместе, для других пользователей RT-950"
+
+#: FmStationsView FmStations
+msgid "Clear list"
+msgstr "Очистить список"
+
+#: FmStationsView FreqDbView
+msgid "Save / sort"
+msgstr "Сохранить / сортировать"
+
+#: FmStationsView
+msgid "Info"
+msgstr "Информация"
+
+#: FreqDbView FreqDb
+msgid "Frequency DB"
+msgstr "База частот"
+
+#: FreqDbView
+msgid "What a frequency is used for: band plan segments (CW, phone, digital), FT8 / FT4 / JT65 / WSPR dial frequencies, time signals, weather fax and more. The Basic Skin shows the category and mode of the frequency a VFO is on (for example FT8 USB). Start / End in MHz, kHz resolution; leave End empty for a spot (a dial frequency, it matches 1 kHz below to 3 kHz above). Category: up to 11 characters, at most 255 different ones. The list starts with a built-in set (IARU Region 3 band plan, simplified) - edit it to your needs."
+msgstr "Назначение частот: участки частотного плана (CW, голос, цифра), частоты настройки FT8 / FT4 / JT65 / WSPR, сигналы точного времени, метеофакс и другое. Basic Skin отображает категорию и режим частоты VFO (например, FT8 USB). Начало / конец в МГц, точность до кГц; оставьте конец пустым для отдельной частоты (совпадает от 1 кГц ниже до 3 кГц выше). Категория: до 11 символов, не более 255 разных. Изначально используется встроенный упрощённый частотный план IARU, район 3 — измените под свои задачи."
+
+#: FreqDbView FreqDb
+msgid "Built-in list"
+msgstr "Встроенный список"
+
+#: FreqDbView
+msgid "Start (MHz)"
+msgstr "Начало (МГц)"
+
+#: FreqDbView
+msgid "End (MHz)"
+msgstr "Конец (МГц)"
+
+#: FreqDbView
+msgid "Mode (AM FM LSB USB CW Any)"
+msgstr "Режим (AM FM LSB USB CW Any)"
+
+#: HamClockView
+msgid "HamClock on the radio shows space weather, DX cluster and POTA spots, contests and news. The radio has no Internet: while the relay runs, the Manager fetches the data and answers HamClock's requests over the programming cable. Start it, then leave HamClock running on the radio."
+msgstr "HamClock в рации показывает космическую погоду, DX-кластер и споты POTA, соревнования и новости. У рации нет интернета: пока работает ретрансляция данных, Manager получает их и отвечает на запросы HamClock по кабелю программирования. Запустите её, затем оставьте HamClock работающим в рации."
+
+#: HamClockView
+msgid "Start relay"
+msgstr "Запустить канал данных"
+
+#: HamClockView
+msgid "Stop relay"
+msgstr "Остановить канал данных"
+
+#: HamClockView
+msgid "Fetch the data now"
+msgstr "Получить данные сейчас"
+
+#: HamClockView
+msgid "Space weather"
+msgstr "Космическая погода"
+
+#: HamClockView
+msgid "Bands"
+msgstr "Диапазоны"
+
+#: HamClockView
+msgid "Lists"
+msgstr "Списки"
+
+#: HamClockView
+msgid "Prefixes"
+msgstr "Префиксы"
+
+#: HamClockView RemoteView
+msgid "Log"
+msgstr "Журнал"
+
+#: HamClockView
+msgid "How it works"
+msgstr "Как это работает"
+
+#: HamClockView
+msgid "1  Install HamClock (hamclock.cpk) on the radio (page Apps) and connect the programming cable here.\n2  Start relay: the Manager starts HamClock on the radio with its relay link open. The cable carries the relay while it runs (no CAT: the Radio page's live frequency pauses).\n3  Stop relay: HamClock keeps running and keeps the data; the cable is CAT again.\nWithout a connection: start HamClock on the radio, press V/M there (the cable becomes HamClock's), then Start relay here - it opens the port chosen on the Radio page."
+msgstr "1  Установите HamClock (hamclock.cpk) в рацию (страница «Приложения») и подключите кабель программирования.\n2  Запустите ретрансляцию: Manager запускает HamClock в рации с открытым каналом данных. Пока она работает, кабель занят (без CAT: обновление частоты на странице «Рация» приостанавливается).\n3  Остановите ретрансляцию: HamClock продолжит работу и сохранит данные; кабель снова работает в режиме CAT.\nБез подключения: запустите HamClock в рации, нажмите V/M (кабель переключится на HamClock), затем запустите ретрансляцию здесь — откроется порт, выбранный на странице «Рация»."
+
+#: HamClockView
+msgid "Sources"
+msgstr "Источники"
+
+#: MainView
+msgid "CEC RT-950"
+msgstr "CEC RT-950"
+
+#: MainView
+msgid "MANAGER"
+msgstr "MANAGER"
+
+#: MainView
+msgid "© KD8CEC  ·  for CECRT950ProNew"
+msgstr "© KD8CEC  ·  для CECRT950ProNew"
+
+#: MainView
+msgid "SPI tool firmware"
+msgstr "Прошивка SPI Tool"
+
+#: MainView
+msgid "The radio runs the SPI tool: only Backup & Restore (back up, restore, initialize the Dock areas), the flash map and the Firmware page work. Write the Dock firmware afterwards."
+msgstr "В рации запущен SPI Tool: работают только резервирование и восстановление (копия, восстановление, инициализация областей Dock), карта флеш-памяти и страница прошивки. После этого запишите прошивку Dock."
+
+#: MainView
+msgid "Go to Radio"
+msgstr "Перейти к рации"
+
+#: MainView
+msgid "Keep the cable connected and do not switch the radio off."
+msgstr "Не отсоединяйте кабель и не выключайте рацию."
+
+#: MainView Session
+msgid "Cancel"
+msgstr "Отмена"
+
+#: MainView
+msgid "Continue in the background"
+msgstr "Продолжить в фоне"
+
+#: MainView
+msgid "Type {0} to continue"
+msgstr "Введите {0} для продолжения"
+
+#: MapsView
+msgid "Your own maps"
+msgstr "Собственные карты"
+
+#: MapsView
+msgid "The apps show the Dock's world map up to 32x. Zoom in further only where you put a map of your own: select an area, pick the detail and the layers, look at the preview and the size, and write it to the radio (disk0, folder maps). Land, lakes and borders come from Natural Earth; roads, rivers, railways and place names of small areas from OpenStreetMap (© OpenStreetMap contributors, ODbL)."
+msgstr "Приложения показывают карту мира Dock с увеличением до 32x. Большее увеличение доступно в областях, куда вы добавили свои карты: выберите область, детализацию и слои, проверьте предпросмотр и размер, затем запишите карту в рацию (disk0, папка maps). Суша, озёра и границы из Natural Earth; дороги, реки, железные дороги и названия населённых пунктов небольших областей из OpenStreetMap (© участники OpenStreetMap, ODbL)."
+
+#: MapsView
+msgid "Whole world"
+msgstr "Весь мир"
+
+#: MapsView
+msgid "Zoom to the selection"
+msgstr "Приблизить выбранную область"
+
+#: MapsView
+msgid "Clear the selection"
+msgstr "Снять выделение"
+
+#: MapsView
+msgid "Detail"
+msgstr "Детализация"
+
+#: MapsView
+msgid "Layers"
+msgstr "Слои"
+
+#: MapsView
+msgid "Preview (download and build)"
+msgstr "Предпросмотр (скачать и собрать)"
+
+#: MapsView
+msgid "Estimated size"
+msgstr "Ожидаемый размер"
+
+#: MapsView
+msgid "Save as a file"
+msgstr "Сохранить в файл"
+
+#: MapsView
+msgid "Maps on the radio"
+msgstr "Карты в рации"
+
+#: MapsView SharedDataView
+msgid "Read disk0"
+msgstr "Считать disk0"
+
+#: MapsView
+msgid "Show"
+msgstr "Показать"
+
+#: MonitorView
+msgid "The radio becomes a small screen of the PC: a virtual monitor of Windows (an extra screen, not a mirror) is sent to the app PC Monitor on the radio over the programming cable."
+msgstr "Рация становится небольшим экраном ПК: виртуальный монитор Windows (дополнительный экран, не дублирование) передаётся в приложение PC Monitor по кабелю программирования."
+
+#: MonitorView
+msgid "Screen capture needs Windows."
+msgstr "Для захвата экрана требуется Windows."
+
+#: MonitorView
+msgid "Monitor"
+msgstr "Монитор"
+
+#: MonitorView PcAudioView RemoteView
+msgid "Link"
+msgstr "Соединение"
+
+#: MonitorView PcAudioView RemoteView
+msgid "Fast link: 921600 baud after the handshake (else 460800 / 230400 / 115200)"
+msgstr "Быстрое соединение: 921600 бод после согласования (иначе 460800 / 230400 / 115200)"
+
+#: MonitorView
+msgid "Picture"
+msgstr "Изображение"
+
+#: MonitorView
+msgid "Half resolution (about 4x faster, softer)"
+msgstr "Половинное разрешение (примерно в 4 раза быстрее, менее чётко)"
+
+#: MonitorView
+msgid "12-bit colour (smaller)"
+msgstr "12-битный цвет (меньше данных)"
+
+#: MonitorView
+msgid "Max fps"
+msgstr "Макс. кадр/с"
+
+#: MonitorView
+msgid "Connect as a monitor"
+msgstr "Подключить как монитор"
+
+#: MonitorView
+msgid "Stop transfer"
+msgstr "Остановить передачу"
+
+#: MonitorView
+msgid "Setup (once)"
+msgstr "Настройка (однократно)"
+
+#: PcAudioView
+msgid "The radio becomes a sound card of the PC: a Windows sound device is sent to the app PC Audio on the radio over the programming cable (the radio plays it, or sends it ON AIR), and the radio's receiver audio comes back to a playback device of the PC."
+msgstr "Рация становится звуковой картой ПК: звук из Windows передаётся в приложение PC Audio по кабелю программирования (рация воспроизводит его или передаёт в эфир), а звук приёмника рации поступает на устройство воспроизведения ПК."
+
+#: PcAudioView
+msgid "Sound devices need Windows."
+msgstr "Для работы со звуковыми устройствами требуется Windows."
+
+#: PcAudioView
+msgid "Source"
+msgstr "Источник"
+
+#: PcAudioView
+msgid "Quality"
+msgstr "Качество"
+
+#: PcAudioView
+msgid "Radio audio to"
+msgstr "Звук рации на"
+
+#: PcAudioView
+msgid "Gain"
+msgstr "Усиление"
+
+#: PcAudioView RemoteView
+msgid "The radio's CAT (FT-817) on TCP port"
+msgstr "CAT рации (FT-817) на TCP-порту"
+
+#: PcAudioView
+msgid "while live (remote transceiver programs, hamlib 127.0.0.1:port)"
+msgstr "во время соединения (программы удалённого управления, hamlib 127.0.0.1:port)"
+
+#: PcAudioView
+msgid "Connect as a sound card"
+msgstr "Подключить как звуковую карту"
+
+#: PcAudioView
+msgid "ON AIR"
+msgstr "В ЭФИР"
+
+#: PcAudioView
+msgid "FM on the radio's selected VFO (the radio must allow it: App Settings > PC Audio > PC may key ON AIR)"
+msgstr "FM на выбранном VFO рации (нужно разрешить в меню рации: App Settings > PC Audio > PC may key ON AIR)"
+
+#: PcAudioView
+msgid "PC → radio"
+msgstr "ПК → рация"
+
+#: PcAudioView
+msgid "Radio → PC"
+msgstr "Рация → ПК"
+
+#: PcAudioView
+msgid "Radio buffer"
+msgstr "Буфер рации"
+
+#: PcAudioView RemoteView
+msgid "Setup"
+msgstr "Настройка"
+
+#: PrefsView
+msgid "Restart the Manager"
+msgstr "Перезапустить Manager"
+
+#: PrefsView
+msgid "Reload the language files"
+msgstr "Перечитать языковые файлы"
+
+#: PrefsView
+msgid "For translators: closes and opens the Manager, so a changed .po file is read again."
+msgstr "Для переводчиков: закрывает и снова запускает Manager, чтобы перечитать изменённый файл .po."
+
+#: PrefsView
+msgid "Open the language folder"
+msgstr "Открыть папку языков"
+
+#: PrefsView
+msgid "Developer"
+msgstr "Разработчик"
+
+#: PrefsView
+msgid "Developer Mode"
+msgstr "Режим разработчика"
+
+#: PrefsView
+msgid "Show emulator path settings and Radio emulator connect buttons. Stored in manager.json."
+msgstr "Показывает настройки путей эмулятора и кнопки его подключения на странице «Рация». Сохраняется в manager.json."
+
+#: PrefsView
+msgid "Off by default. Turn on only when you need the RT-950 emulator from this PC."
+msgstr "По умолчанию выключено. Включайте только для использования эмулятора RT-950 на этом ПК."
+
+#: PrefsView
+msgid "SWPC 27-day HF forecast"
+msgstr "Прогноз КВ SWPC на 27 дней"
+
+#: PrefsView
+msgid "While the Manager runs it downloads the NOAA SWPC 27-day outlook in the background and builds the HF forecast for your locator (User information). On connecting (Dock 10 or later) it is sent when the radio's copy is this many days old or more - connecting never downloads. The radio shows it in the status bar (a small Yagi for the active VFO; Setting > SWPC Scroll, default every 3 min) and in the HF Forecast app."
+msgstr "Во время работы Manager в фоне скачивает прогноз NOAA SWPC на 27 дней и формирует прогноз прохождения КВ для вашего локатора (страница «Мои данные»). При подключении (Dock 10 или новее) прогноз передаётся, если копия в рации старше указанного числа дней — при подключении скачивание не выполняется. Рация показывает прогноз в строке состояния (небольшая антенна Яги для активного VFO; Setting > SWPC Scroll, по умолчанию каждые 3 мин) и в приложении HF Forecast."
+
+#: PrefsView
+msgid "Send every (days)"
+msgstr "Отправлять каждые (дней)"
+
+#: PrefsView
+msgid "Rebuild now"
+msgstr "Пересчитать сейчас"
+
+#: PrefsView
+msgid "Provider, API key and model for the Assistant tab. The key stays on this PC only (assistant.cfg in the Manager folder of your user profile)."
+msgstr "Провайдер, ключ API и модель для вкладки помощника. Ключ хранится только на этом ПК (assistant.cfg в папке Manager вашего профиля)."
+
+#: PrefsView
+msgid "API key"
+msgstr "Ключ API"
+
+#: PrefsView
+msgid "Load models"
+msgstr "Загрузить модели"
+
+#: PrefsView
+msgid "Forget key"
+msgstr "Удалить ключ"
+
+#: PrefsView
+msgid "Emulator"
+msgstr "Эмулятор"
+
+#: PrefsView
+msgid "Paths used when you press Emulator on the Radio tab. Stored in manager.json."
+msgstr "Пути, используемые при запуске эмулятора на вкладке «Рация». Сохраняются в manager.json."
+
+#: PrefsView
+msgid "Choose..."
+msgstr "Выбрать..."
+
+#: PrefsView
+msgid "Pick the .BTF the emulator starts with"
+msgstr "Выберите .BTF для запуска эмулятора"
+
+#: PrefsView
+msgid "Newest Dock"
+msgstr "Последний Dock"
+
+#: PrefsView
+msgid "Always use the newest Dock firmware build"
+msgstr "Всегда использовать последнюю сборку Dock"
+
+#: PrefsView
+msgid "CLI..."
+msgstr "CLI..."
+
+#: PrefsView
+msgid "Pick Rt950Cli.exe (headless MCP)"
+msgstr "Выберите Rt950Cli.exe (MCP без окна)"
+
+#: PrefsView
+msgid "Auto"
+msgstr "Авто"
+
+#: PrefsView
+msgid "Auto-discover under EmulatorCS"
+msgstr "Автопоиск в EmulatorCS"
+
+#: PrefsView
+msgid "GUI..."
+msgstr "GUI..."
+
+#: PrefsView
+msgid "Pick Rt950Emu.exe (Emulator + GUI)"
+msgstr "Выберите Rt950Emu.exe (эмулятор + GUI)"
+
+#: PrefsView
+msgid "Auto-discover under EmulatorCS\\Rt950Emu"
+msgstr "Автопоиск в EmulatorCS\\Rt950Emu"
+
+#: PrefsView
+msgid "Apps catalogue"
+msgstr "Каталог приложений"
+
+#: PrefsView
+msgid "Folder scanned for the Apps tab (.cpk under build/, and flat .cap/.cpk)."
+msgstr "Папка для вкладки «Приложения» (.cpk в build/ и .cap/.cpk непосредственно в папке)."
+
+#: PrefsView
+msgid "Apps..."
+msgstr "Приложения..."
+
+#: PrefsView
+msgid "Use the manager exe directory (default)"
+msgstr "Использовать папку исполняемого файла Manager (по умолчанию)"
+
+#: QsoView
+msgid "Save the log and clear the radio…"
+msgstr "Сохранить журнал и очистить рацию…"
+
+#: QsoView
+msgid "Read the log"
+msgstr "Считать журнал"
+
+#: QsoView
+msgid "Export ADIF…"
+msgstr "Экспорт ADIF…"
+
+#: QsoView
+msgid "Date"
+msgstr "Дата"
+
+#: QsoView RepeatersView
+msgid "Mode"
+msgstr "Режим"
+
+#: QsoView UserInfoView
+msgid "Callsign"
+msgstr "Позывной"
+
+#: QsoView
+msgid "Grid"
+msgstr "Локатор"
+
+#: QsoView
+msgid "Sent"
+msgstr "Передан"
+
+#: QsoView
+msgid "Rcvd"
+msgstr "Принят"
+
+#: RecordingsView Maps
+msgid "disk0"
+msgstr "disk0"
+
+#: RecordingsView
+msgid "400 KB of flash for files (548 KB with Dock 9 or later): recordings, music, Game Boy ROMs for PeanutGB, Sat Track TLE (*.tle / *.txt — or use the Satellites page), data of your own apps. Apps read and write it with api->tmp_* (DISK0.md). .gb uploads are checked first (ROM-only cart type 0x00, valid header; no size cap beyond disk0 free space); MBC carts are refused. Voice recorder: hold EXIT on the main screen (needs the Voice Recorder service from the BasicApp); the Recordings app lists and plays them."
+msgstr "400 КБ флеш-памяти для файлов (548 КБ с Dock 9 или новее): записи, музыка, ROM Game Boy для PeanutGB, TLE для Sat Track (*.tle / *.txt — или используйте страницу «Спутники»), данные своих приложений. Приложения читают и пишут их через api->tmp_* (DISK0.md). Файлы .gb проверяются перед загрузкой (картридж только ROM типа 0x00, корректный заголовок; размер ограничен свободным местом disk0); картриджи MBC не принимаются. Диктофон: удерживайте EXIT на главном экране (нужна служба Voice Recorder из BasicApp); приложение Recordings показывает и воспроизводит записи."
+
+#: RecordingsView
+msgid "Save as WAV…"
+msgstr "Сохранить как WAV…"
+
+#: RecordingsView
+msgid "Save raw (.cecrec)…"
+msgstr "Сохранить исходный файл (.cecrec)…"
+
+#: RecordingsView
+msgid "Folder"
+msgstr "Папка"
+
+#: RecordingsView
+msgid "Upload files…"
+msgstr "Загрузить файлы…"
+
+#: RecordingsView
+msgid "new folder"
+msgstr "новая папка"
+
+#: RecordingsView
+msgid "Create folder"
+msgstr "Создать папку"
+
+#: RecordingsView Recordings
+msgid "Delete folder"
+msgstr "Удалить папку"
+
+#: RecordingsView
+msgid "Compress (LZ4)"
+msgstr "Сжать (LZ4)"
+
+#: RecordingsView
+msgid "Store uploaded files compressed in chunks: saves space, apps read them as the original. Best for files an app loads once (ROMs); leave off for files read in many small pieces."
+msgstr "Сохранять загруженные файлы сжатыми блоками: экономит место, приложения читают их как оригиналы. Подходит для файлов, загружаемых приложением целиком один раз (ROM); выключите для файлов, часто читаемых небольшими частями."
+
+#: RecordingsView
+msgid "Import WAV / MP3 / .cecrec…"
+msgstr "Импорт WAV / MP3 / .cecrec…"
+
+#: RecordingsView
+msgid "Bit rate"
+msgstr "Битрейт"
+
+#: RecordingsView
+msgid "Normalize volume"
+msgstr "Нормализовать громкость"
+
+#: RecordingsView
+msgid "Music"
+msgstr "Музыка"
+
+#: RecordingsView
+msgid "Recorded"
+msgstr "Записано"
+
+#: RecordingsView
+msgid "Length"
+msgstr "Длительность"
+
+#: RecordingsView
+msgid "Size (read as)"
+msgstr "Размер (при чтении)"
+
+#: RecordingsView
+msgid "Stored"
+msgstr "На диске"
+
+#: RecordingsView
+msgid "Type"
+msgstr "Тип"
+
+#: RemoteView
+msgid "The radio as a remote transceiver: CEC Remote runs on the radio over the programming cable, and this Manager runs a web server - open its address on a PC or a smartphone in your network and you get a web transceiver (frequency, mode, VFOs, S-meter, band scope and waterfall, memories, the receiver audio and PTT)."
+msgstr "Рация как удалённый трансивер: CEC Remote работает в рации через кабель программирования, а Manager запускает веб-сервер. Откройте его адрес на ПК или смартфоне в вашей сети: вы получите веб-интерфейс трансивера (частота, режим, VFO, S-метр, спектр и водопад, каналы памяти, звук приёмника и PTT)."
+
+#: RemoteView
+msgid "Web server"
+msgstr "Веб-сервер"
+
+#: RemoteView
+msgid "HTTP port"
+msgstr "Порт HTTP"
+
+#: RemoteView
+msgid "HTTPS port"
+msgstr "Порт HTTPS"
+
+#: RemoteView
+msgid "Access code"
+msgstr "Код доступа"
+
+#: RemoteView
+msgid "none (open in the network)"
+msgstr "нет (открыто в сети)"
+
+#: RemoteView
+msgid "the browser asks for it once"
+msgstr "браузер попросит его один раз"
+
+#: RemoteView
+msgid "Transmit"
+msgstr "Передача"
+
+#: RemoteView
+msgid "Allow TX from the web (PTT with the browser's microphone)"
+msgstr "Разрешить TX из браузера (PTT с микрофоном браузера)"
+
+#: RemoteView
+msgid "your call"
+msgstr "ваш позывной"
+
+#: RemoteView
+msgid "grid"
+msgstr "локатор"
+
+#: RemoteView
+msgid "decoded on this PC, sent by the radio; QSOs to remote_ft8.adi"
+msgstr "декодируется на ПК, передаётся рацией; QSO в remote_ft8.adi"
+
+#: RemoteView
+msgid "Start the web transceiver"
+msgstr "Запустить веб-трансивер"
+
+#: RemoteView
+msgid "Open in a browser"
+msgstr "Открыть в браузере"
+
+#: RepeatersView
+msgid "Repeaters"
+msgstr "Репитеры"
+
+#: RepeatersView
+msgid "The Dock's repeater mode (Setting > Repeater Mode, or hold 0 on the main screen) sets the radio to a repeater from this list, nearest first when the position is known, and puts the old frequency back afterwards. With a position the 'Repeater Near' alert shows a repeater in range. RX = what the radio receives (the repeater's output), TX = what it transmits. Tones: 88.5 or D023."
+msgstr "Репитерный режим Dock (Setting > Repeater Mode или удержание 0 на главном экране) настраивает рацию на репитер из списка, начиная с ближайшего при известном местоположении, а затем возвращает прежнюю частоту. При известном местоположении оповещение «Repeater Near» покажет репитер в зоне действия. RX — приём рации (выход репитера), TX — передача рации. Субтоны: 88.5 или D023."
+
+#: RepeatersView
+msgid "Lat"
+msgstr "Широта"
+
+#: RepeatersView
+msgid "Lon"
+msgstr "Долгота"
+
+#: RepeatersView UserInfoView
+msgid "Note"
+msgstr "Примечание"
+
+#: RepeatersView
+msgid "Places"
+msgstr "Места"
+
+#: RepeatersView
+msgid "SOTA summits, POTA parks, clubs, repeater sites, events: map apps on the radio can show them, and the 'Places Near' alert tells you when you are within the radius. Kind: other, sota, pota, club, repeater, event."
+msgstr "Вершины SOTA, парки POTA, клубы, репитеры, мероприятия: картографические приложения рации могут их показывать, а оповещение «Places Near» уведомляет при входе в заданный радиус. Тип: other, sota, pota, club, repeater, event."
+
+#: RepeatersView
+msgid "Kind"
+msgstr "Вид"
+
+#: RepeatersView
+msgid "Radius m"
+msgstr "Радиус, м"
+
+#: RepeatersView
+msgid "Ref"
+msgstr "Обозначение"
+
+#: RepeatersView
+msgid "No alert"
+msgstr "Без оповещения"
+
+#: RepeatersView
+msgid "Upload both to the radio (disk0)"
+msgstr "Загрузить оба в рацию (disk0)"
+
+#: SettingsView
+msgid "As on the radio's menu. A choice is set on the radio at once; editors take the value with Set; items marked 'on the radio' open their screen there."
+msgstr "Как в меню рации. Выбранный вариант сразу устанавливается в рации; значения в редакторах применяются кнопкой «Установить»; пункты «В рации» открывают соответствующий экран на ней."
+
+#: SettingsView
+msgid "Reload"
+msgstr "Перечитать"
+
+#: SettingsView Settings
+msgid "Open on the radio"
+msgstr "Открыть на рации"
+
+#: SettingsView
+msgid "Set"
+msgstr "Установить"
+
+#: SettingsView
+msgid "Settings the radio's menu does not have. Change them, then Write and save. The callsign and locator are on the 'My information' page; after a new cable speed connect again with that speed."
+msgstr "Настройки, отсутствующие в меню рации. Измените их, затем запишите и сохраните. Позывной и локатор находятся на странице «Мои данные»; после изменения скорости кабеля подключитесь с новой скоростью."
+
+#: SettingsView VoiceView
+msgid "Read"
+msgstr "Считать"
+
+#: SettingsView
+msgid "Write and save"
+msgstr "Записать и сохранить"
+
+#: SettingsView Settings
+msgid "TX bands"
+msgstr "Диапазоны TX"
+
+#: SettingsView
+msgid "Green = the radio may transmit. Drag across a row to paint TX in; drag with the right button (or Shift, or Erase on) to cut it out; a click on a faint stripe takes that whole band. The country presets stay as they were - add one, then change it by hand. Apply sends at most 8 ranges."
+msgstr "Зелёный = передача разрешена. Проведите по строке, чтобы разрешить TX; проведите правой кнопкой мыши (или с Shift, или включив «Стереть»), чтобы запретить; нажатие на бледную полосу выбирает весь диапазон. Готовые наборы стран сохраняются без изменений — добавьте набор и отредактируйте вручную. «Применить» отправляет не более 8 диапазонов."
+
+#: SettingsView
+msgid "All TX"
+msgstr "Весь TX"
+
+#: SettingsView
+msgid "15-1400 MHz (the airband stays receive only)"
+msgstr "15-1400 МГц (авиационный диапазон только на приём)"
+
+#: SettingsView
+msgid "Invert"
+msgstr "Инверсия"
+
+#: SettingsView
+msgid "TX where it is not, none where it is"
+msgstr "Разрешить TX там, где он запрещён, и наоборот"
+
+#: SettingsView
+msgid "No TX"
+msgstr "Без TX"
+
+#: SettingsView
+msgid "Block TX everywhere"
+msgstr "Запретить передачу везде"
+
+#: SettingsView
+msgid "Factory limits"
+msgstr "Заводские ограничения"
+
+#: SettingsView
+msgid "Nothing painted: the radio's own limits"
+msgstr "Ничего не закрашено: штатные ограничения рации"
+
+#: SettingsView
+msgid "Undo"
+msgstr "Отменить"
+
+#: SettingsView SwList
+msgid "Erase"
+msgstr "Стереть"
+
+#: SettingsView
+msgid "A drag cuts TX out (as the right button)"
+msgstr "Перетаскивание запрещает TX (как правая кнопка)"
+
+#: SettingsView
+msgid "More than 8 ranges: the radio keeps 8 - join neighbours or erase some before Apply."
+msgstr "Более 8 диапазонов: рация сохраняет 8 — объедините соседние или удалите некоторые перед применением."
+
+#: SettingsView
+msgid "Amateur bands of a country"
+msgstr "Любительские диапазоны страны"
+
+#: SettingsView
+msgid "Add country"
+msgstr "Добавить страну"
+
+#: SettingsView
+msgid "27 MHz CB 40CH"
+msgstr "27 МГц CB 40 каналов"
+
+#: SettingsView
+msgid "FRS / PMR / UHF CB"
+msgstr "FRS / PMR / UHF CB"
+
+#: SettingsView
+msgid "Add FRS"
+msgstr "Добавить FRS"
+
+#: SettingsView
+msgid "from MHz"
+msgstr "от, МГц"
+
+#: SettingsView
+msgid "to MHz"
+msgstr "до, МГц"
+
+#: SettingsView
+msgid "Add range"
+msgstr "Добавить диапазон"
+
+#: SettingsView
+msgid "Cut range"
+msgstr "Исключить диапазон"
+
+#: SettingsView Settings
+msgid "Apply"
+msgstr "Применить"
+
+#: SharedDataView SharedData
+msgid "Shared data"
+msgstr "Общие данные"
+
+#: SharedDataView
+msgid "Open on the store page"
+msgstr "Открыть страницу каталога"
+
+#: SharedDataView
+msgid "Data files RT-950 users shared on the App Store: FM station lists, satellite TLE sets and channels, shortwave schedules by region, maps made on the Maps page and more. Pick one and write it into your radio's disk0 - as a new file, or over the file you have (that one is backed up to the PC first). Every download is checked against the store's SHA-256; every write is checked by reading the whole file back."
+msgstr "Файлы, которыми пользователи RT-950 поделились в App Store: списки FM-станций, наборы TLE и каналы спутников, расписания КВ-вещания по регионам, карты со страницы «Карты» и другое. Выберите файл и запишите в disk0 рации как новый или поверх имеющегося (предыдущий будет скопирован на ПК). Каждая загрузка проверяется по SHA-256 каталога; каждая запись проверяется полным обратным чтением."
+
+#: SharedDataView
+msgid "Search (title, region, satellite ...)"
+msgstr "Поиск (название, регион, спутник…)"
+
+#: SharedDataView
+msgid "Region"
+msgstr "Регион"
+
+#: SharedDataView
+msgid "disk0 file"
+msgstr "Файл disk0"
+
+#: SharedDataView
+msgid "Version"
+msgstr "Версия"
+
+#: SharedDataView
+msgid "Uploader"
+msgstr "Автор"
+
+#: SharedDataView
+msgid "Updated"
+msgstr "Обновлено"
+
+#: SharedDataView
+msgid "Write into the radio's disk0"
+msgstr "Записать в disk0 рации"
+
+#: SharedDataView
+msgid "Add as a new file named"
+msgstr "Добавить как новый файл с именем"
+
+#: SharedDataView
+msgid "Free name"
+msgstr "Свободное имя"
+
+#: SharedDataView
+msgid "A name not used on the radio yet (fmlist_2.db ...)"
+msgstr "Имя, ещё не используемое в рации (fmlist_2.db ...)"
+
+#: SharedDataView
+msgid "Overwrite"
+msgstr "Перезаписать"
+
+#: SharedDataView
+msgid "the disk0 file to replace"
+msgstr "файл disk0 для замены"
+
+#: SharedDataView SharedData
+msgid "Write to disk0"
+msgstr "Записать в disk0"
+
+#: SharedDataView
+msgid "Open in FM stations"
+msgstr "Открыть в FM-станциях"
+
+#: SharedDataView
+msgid "Into the FM stations page: edit the stations and the programme guide there, then upload"
+msgstr "На страницу FM-станций: отредактируйте станции и программы, затем загрузите"
+
+#: SharedDataView
+msgid "Save to PC…"
+msgstr "Сохранить на ПК…"
+
+#: SharedDataView
+msgid "Open the backups folder"
+msgstr "Открыть папку копий"
+
+#: SharedDataView
+msgid "Share a file"
+msgstr "Поделиться файлом"
+
+#: SharedDataView
+msgid "Share a disk0 file of your radio (or a file on this PC) with other RT-950 users. The Manager zips it, shows the zip in a folder and opens the store's GitHub form already filled in: sign in to GitHub in your browser, drag the zip into the File field and submit. Nothing is uploaded by the Manager itself and no GitHub password or token is stored anywhere. The store checks the file and lists it a minute later."
+msgstr "Поделитесь файлом disk0 рации (или файлом с ПК) с другими пользователями RT-950. Manager упакует его в ZIP, покажет архив в папке и откроет заполненную форму GitHub каталога: войдите в GitHub в браузере, перетащите архив в поле File и отправьте. Manager ничего не загружает сам, пароль или токен GitHub нигде не сохраняется. Каталог проверит файл и добавит его в список через минуту."
+
+#: SharedDataView
+msgid "a disk0 file (Read disk0 first)"
+msgstr "файл disk0 (сначала считайте disk0)"
+
+#: SharedDataView
+msgid "Use this disk0 file"
+msgstr "Использовать этот файл disk0"
+
+#: SharedDataView
+msgid "Or a file on this PC…"
+msgstr "Или файл на этом ПК…"
+
+#: SharedDataView
+msgid "e.g. London FM stations, Amateur satellites (FM), Europe shortwave A26"
+msgstr "например, FM-станции Лондона, любительские спутники (FM), КВ Европы A26"
+
+#: SharedDataView
+msgid "e.g. UK - London, Europe, Worldwide"
+msgstr "например, Великобритания — Лондон, Европа, весь мир"
+
+#: SharedDataView
+msgid "Description"
+msgstr "Описание"
+
+#: SharedDataView
+msgid "What is in it, where the data comes from, how up to date it is"
+msgstr "Что в файле, откуда данные и насколько они актуальны"
+
+#: SharedDataView
+msgid "disk0 name"
+msgstr "Имя в disk0"
+
+#: SharedDataView
+msgid "empty = automatic"
+msgstr "пусто = автоматически"
+
+#: SwListView SwList
+msgid "Shortwave stations"
+msgstr "КВ-станции"
+
+#: SwListView
+msgid "Download the current EiBi broadcast schedule (eibispace.de) or open your own CSV, filter, pick the stations, and upload them. The radio's broadcast receiver lists them by frequency and time and shows them on its world map (the transmitter's coordinates where EiBi knows them, else a place inside its country); the Dock keeps the list LZ4 compressed on disk0 (swlist.db). Your list and picks are remembered on this PC."
+msgstr "Скачайте текущее расписание вещания EiBi (eibispace.de) или откройте свой CSV, отфильтруйте и выберите станции, затем загрузите их. Приёмник рации показывает их по частоте и времени, а также на карте мира (координаты передатчика, если они известны EiBi, иначе точку внутри страны); Dock хранит список в disk0 в сжатом LZ4 виде (swlist.db). Ваш список и выбор сохраняются на ПК."
+
+#: SwListView
+msgid "Download latest (EiBi)"
+msgstr "Скачать актуальное (EiBi)"
+
+#: SwListView
+msgid "Open a CSV…"
+msgstr "Открыть CSV…"
+
+#: SwListView
+msgid "Save picked as CSV…"
+msgstr "Сохранить выбранные как CSV…"
+
+#: SwListView
+msgid "Save a template…"
+msgstr "Сохранить шаблон…"
+
+#: SwListView
+msgid "station or kHz"
+msgstr "станция или кГц"
+
+#: SwListView
+msgid "Band"
+msgstr "Диапазон"
+
+#: SwListView
+msgid "from"
+msgstr "от"
+
+#: SwListView
+msgid "Picked only"
+msgstr "Только выбранные"
+
+#: SwListView
+msgid "With a country only"
+msgstr "Только со страной"
+
+#: SwListView
+msgid "Only stations whose transmitter country is known (the radio app's map shows them)"
+msgstr "Только станции с известной страной передатчика (отображаются на карте рации)"
+
+#: SwListView
+msgid "With coordinates only"
+msgstr "Только с координатами"
+
+#: SwListView
+msgid "Only stations whose transmitter coordinates are known (EiBi's site list, or lat / lon in your CSV). The others are placed inside their country, a little apart (~)"
+msgstr "Только станции с известными координатами передатчика (список площадок EiBi или lat / lon в CSV). Остальные размещаются внутри страны с небольшим разносом (~)"
+
+#: SwListView
+msgid "Clear filter"
+msgstr "Сбросить фильтр"
+
+#: SwListView
+msgid "Select shown"
+msgstr "Выбрать видимые"
+
+#: SwListView
+msgid "Unselect shown"
+msgstr "Снять выбор видимых"
+
+#: SwListView
+msgid "Select none"
+msgstr "Снять весь выбор"
+
+#: SwListView
+msgid "Days"
+msgstr "Дни"
+
+#: SwListView UserInfoView
+msgid "Station"
+msgstr "Станция"
+
+#: SwListView
+msgid "Place (~ approx.)"
+msgstr "Место (~ прибл.)"
+
+#: SwListView
+msgid "Upload picked to the radio"
+msgstr "Загрузить выбранное в рацию"
+
+#: SwListView
+msgid "Use the built-in list"
+msgstr "Использовать встроенный список"
+
+#: SwListView
+msgid "CSV columns: {0}"
+msgstr "Столбцы CSV: {0}"
+
+#: TleView Tle
+msgid "Satellites"
+msgstr "Спутники"
+
+#: TleView
+msgid "Download a public TLE catalogue (or open a local .tle / .txt), pick satellites, and upload one file to disk0. Sat Track scans disk0 for *.tle / *.txt (Dock: sats.tle with up to 160 satellites, plus satinfo.db with their uplink / downlink / mode / beacon frequencies from SatNOGS). Popular FM birds used by Sat Track are pre-selected when you fetch."
+msgstr "Скачайте общедоступный каталог TLE (или откройте локальный .tle / .txt), выберите спутники и загрузите один файл в disk0. Sat Track ищет в disk0 файлы *.tle / *.txt (Dock: sats.tle до 160 спутников и satinfo.db с частотами uplink / downlink / режимом / маяком из SatNOGS). Популярные FM-спутники Sat Track автоматически выбираются при загрузке."
+
+#: TleView
+msgid "Fetch catalogue"
+msgstr "Получить каталог"
+
+#: TleView
+msgid "Open .tle…"
+msgstr "Открыть .tle…"
+
+#: TleView
+msgid "Popular FM"
+msgstr "Популярные FM"
+
+#: TleView
+msgid "With frequencies (up / down / mode / beacon)"
+msgstr "С частотами (uplink / downlink / режим / маяк)"
+
+#: TleView
+msgid "NORAD"
+msgstr "NORAD"
+
+#: TleView
+msgid "Radio channels (SatNOGS)"
+msgstr "Радиоканалы (SatNOGS)"
+
+#: TleView
+msgid "disk0 file name"
+msgstr "Имя файла disk0"
+
+#: TleView
+msgid "Upload to disk0"
+msgstr "Загрузить в disk0"
+
+#: TleView
+msgid "Save .tle…"
+msgstr "Сохранить .tle…"
+
+#: UserInfoView
+msgid "Locator (grid square)"
+msgstr "Локатор (квадрат)"
+
+#: UserInfoView
+msgid "My exact position (saved in the radio with the rest: HamClock uses it when the GPS has no fix; Get: the locator from it)"
+msgstr "Моё точное местоположение (сохраняется в рации вместе с остальными данными; HamClock использует его без фикса GPS; «Получить» — локатор по координатам)"
+
+#: UserInfoView
+msgid "Latitude 37.55"
+msgstr "Широта 37.55"
+
+#: UserInfoView
+msgid "Longitude 126.98"
+msgstr "Долгота 126.98"
+
+#: UserInfoView
+msgid "Get"
+msgstr "Получить"
+
+#: UserInfoView
+msgid "CQ zone"
+msgstr "Зона CQ"
+
+#: UserInfoView
+msgid "ITU zone"
+msgstr "Зона ITU"
+
+#: UserInfoView
+msgid "Operator"
+msgstr "Оператор"
+
+#: UserInfoView
+msgid "City / QTH"
+msgstr "Город / QTH"
+
+#: UserInfoView
+msgid "Licence class"
+msgstr "Категория"
+
+#: UserInfoView
+msgid "E-mail"
+msgstr "Эл. почта"
+
+#: UserInfoView
+msgid "Also set the callsign and locator used by FT8 / FT4 (recommended)"
+msgstr "Также задать позывной и локатор для FT8 / FT4 (рекомендуется)"
+
+#: UserInfoView
+msgid "Save in the radio"
+msgstr "Сохранить в рации"
+
+#: UserInfoView
+msgid "The radio's own clock and position (every app uses them, also without GPS)"
+msgstr "Часы и местоположение рации (используются всеми приложениями, в том числе без GPS)"
+
+#: UserInfoView
+msgid "Set radio position now"
+msgstr "Установить местоположение рации"
+
+#: UserInfoView
+msgid "Sends the latitude / longitude above (or the locator's centre) to the radio at once, without a restart. A GPS fix replaces it while the GPS has one."
+msgstr "Сразу отправляет указанные выше широту / долготу (или центр локатора) в рацию без перезапуска. При получении фикса GPS эти данные заменяются координатами GPS."
+
+#: UserInfoView
+msgid "Your information is kept in a spare sector of the radio's flash memory that the original firmware never uses. New versions of this program and of the firmware can add more fields later; fields it does not know yet are kept when you save. The radio restarts after saving."
+msgstr "Ваши данные хранятся в резервном секторе флеш-памяти рации, который никогда не использует оригинальная прошивка. Новые версии программы и прошивки могут добавлять поля; неизвестные текущей версии поля сохраняются. После сохранения рация перезапускается."
+
+#: VoiceView
+msgid "Languages in the radio"
+msgstr "Языки рации"
+
+#: VoiceView
+msgid "Install a voice pack"
+msgstr "Установка голосового пакета"
+
+#: VoiceView
+msgid "Included packs"
+msgstr "Встроенные пакеты"
+
+#: VoiceView
+msgid "Pick a language that comes with the program (natural voices)"
+msgstr "Выберите язык из комплекта программы (естественные голоса)"
+
+#: VoiceView
+msgid "Open a voice pack (.cvp)…"
+msgstr "Открыть голосовой пакет (.cvp)…"
+
+#: VoiceView FmStations FreqDb
+msgid "Replace"
+msgstr "Заменить"
+
+#: VoiceView
+msgid "Install (backs up first)"
+msgstr "Установить (с резервной копией)"
+
+#: VoiceView
+msgid "Before every install the whole voice area (both languages, their names and whether each is the factory voice) is saved as a new backup - also when an older backup exists. The included packs (Japanese, Spanish, French, ... - natural neural voices) fit next to the factory English. Other packs are made below or with sdk/tools/mkvoice.py (docs/VOICE_PACK.md); sample packs are in CECDockerApp/languagepack."
+msgstr "Перед каждой установкой вся голосовая область (оба языка, их названия и признак заводского голоса) сохраняется в новую копию, даже если есть старая. Встроенные пакеты (японский, испанский, французский и другие — естественные нейроголоса) помещаются рядом с заводским английским. Другие пакеты создаются ниже или с помощью sdk/tools/mkvoice.py (docs/VOICE_PACK.md); примеры в CECDockerApp/languagepack."
+
+#: VoiceView
+msgid "Make a voice pack (free voices)"
+msgstr "Создать голосовой пакет (бесплатные голоса)"
+
+#: VoiceView
+msgid "Pick a speech engine and a language: the 60 prompts are filled in (number words, menu names - edit any of them). Windows voices work offline; Google TTS is a free online voice without an account (natural, one voice per language) - both built in, nothing else to install. The sound is converted for the radio (7937 Hz, its ADPCM) and saved as a .cvp, ready for Install above. Both languages share about 447 KB in the radio: a pack that does not fit next to the other language is not made - shorten the texts or raise Speed."
+msgstr "Выберите синтезатор речи и язык: 60 фраз заполняются автоматически (числа и пункты меню, можно редактировать). Голоса Windows работают офлайн; Google TTS — бесплатный онлайн-синтезатор без учётной записи (естественный голос, один на язык). Оба встроены, ничего устанавливать не нужно. Звук преобразуется для рации (7937 Гц, её ADPCM) и сохраняется в .cvp для установки выше. Два языка делят примерно 447 КБ памяти рации: если пакет не помещается рядом с другим языком, он не будет создан — сократите фразы или увеличьте скорость."
+
+#: VoiceView
+msgid "Engine"
+msgstr "Синтезатор"
+
+#: VoiceView Voice
+msgid "Voice"
+msgstr "Голос"
+
+#: VoiceView
+msgid "Refresh voices"
+msgstr "Обновить голоса"
+
+#: VoiceView
+msgid "Speed"
+msgstr "Скорость"
+
+#: VoiceView
+msgid "Prompt"
+msgstr "Фраза"
+
+#: VoiceView
+msgid "Text spoken"
+msgstr "Озвучиваемый текст"
+
+#: VoiceView
+msgid "Make the voice pack (.cvp)"
+msgstr "Создать голосовой пакет (.cvp)"
+
+#: VoiceView
+msgid "Backups"
+msgstr "Резервные копии"
+
+#: VoiceView
+msgid "Back up now"
+msgstr "Создать копию"
+
+#: VoiceView
+msgid "Add a backup file…"
+msgstr "Добавить файл копии…"
+
+#: VoiceView
+msgid "Open folder"
+msgstr "Открыть папку"
+
+#: VoiceView
+msgid "Restore the selected backup"
+msgstr "Восстановить выбранную копию"
+
+#: TxBandMap
+msgid "AIR - RX only"
+msgstr "AIR — только RX"
+
+#: FileService
+msgid "CEC backup"
+msgstr "Резервная копия CEC"
+
+#: FileService
+msgid "Raw 4 MB image"
+msgstr "Исходный образ 4 МБ"
+
+#: FileService
+msgid "CEC app / Dock package"
+msgstr "Приложение CEC / пакет Dock"
+
+#: FileService
+msgid "Pictures"
+msgstr "Изображения"
+
+#: FileService
+msgid "PNG picture"
+msgstr "Изображение PNG"
+
+#: FileService
+msgid "RT-950 channels"
+msgstr "Каналы RT-950"
+
+#: FileService
+msgid "WAV audio"
+msgstr "Звук WAV"
+
+#: FileService
+msgid "WAV / MP3 audio"
+msgstr "Звук WAV / MP3"
+
+#: FileService
+msgid "CEC recording"
+msgstr "Запись CEC"
+
+#: FileService
+msgid "Firmware or Dock release"
+msgstr "Прошивка или релиз Dock"
+
+#: FileService Apps
+msgid "SSB patch"
+msgstr "SSB-патч"
+
+#: FileService
+msgid "WAV / MP3 / CEC recordings"
+msgstr "Записи WAV / MP3 / CEC"
+
+#: FileService
+msgid "TLE / text"
+msgstr "TLE / текст"
+
+#: FileService
+msgid "Executable"
+msgstr "Исполняемый файл"
+
+#: FileService
+msgid "All files"
+msgstr "Все файлы"
+
+#: ScreenCapture
+msgid "  (main screen)"
+msgstr "  (главный экран)"
+
+#: Session MainView
+msgid "Not connected"
+msgstr "Не подключено"
+
+#: Session
+msgid "Connected - official firmware (channels only)"
+msgstr "Подключено — заводская прошивка (только каналы)"
+
+#: Session
+msgid "Connecting"
+msgstr "Подключение"
+
+#: Session
+msgid "the radio is not ready yet"
+msgstr "рация ещё не готова"
+
+#. {0} = e
+#: Session
+msgid ", clock set (was {0:+0.0;-0.0} s)"
+msgstr ", часы установлены (было {0:+0.0;-0.0} с)"
+
+#: Session
+msgid ", clock set"
+msgstr ", часы установлены"
+
+#: Session
+msgid ", clock not set: "
+msgstr ", часы не установлены: "
+
+#. {0} = r.DisplayIdent, {1} = clock
+#: Session
+msgid "Connected: {0}{1}"
+msgstr "Подключено: {0}{1}"
+
+#: Session
+msgid "Connected, but the radio did not answer the CEC extension - official firmware? Only channel programming is available."
+msgstr "Подключено, но рация не ответила на расширение CEC — заводская прошивка? Доступно только программирование каналов."
+
+#: Session
+msgid "Reconnecting to the radio"
+msgstr "Повторное подключение к рации"
+
+#: Session
+msgid "the radio did not answer after the restart"
+msgstr "рация не ответила после перезапуска"
+
+#: Session
+msgid "The radio restarted: its clock was set again from this PC."
+msgstr "Рация перезапущена: её часы снова установлены по времени ПК."
+
+#: Session
+msgid "The connection to the radio was lost (cable unplugged?)."
+msgstr "Связь с рацией потеряна (кабель отсоединён?)."
+
+#: Session
+msgid "Connected. The Manager is reading what is on the radio; the pages fill in when it is done."
+msgstr "Подключено. Manager считывает содержимое рации; страницы заполнятся по завершении."
+
+#: Session Prefs
+msgid "Another operation is still running."
+msgstr "Другая операция ещё выполняется."
+
+#. {0} = title
+#: Session
+msgid "{0}: cancelled"
+msgstr "{0}: отменено"
+
+#. {0} = title, {1} = ex.Message
+#: Session
+msgid "{0} failed: {1}"
+msgstr "{0}: ошибка: {1}"
+
+#. {0} = FormatSpan((p.Total - p.Done) / _ema)
+#: Session
+msgid "  about {0} left"
+msgstr "  осталось около {0}"
+
+#. {0} = Math.Max(1, (int)sec)
+#: Session
+msgid "{0} s"
+msgstr "{0} с"
+
+#. {0} = (int)(sec / 60), {1} = (int)(sec % 60)
+#: Session
+msgid "{0} min {1} s"
+msgstr "{0} мин {1} с"
+
+#. {0} = (Default ? "★ " : ""), {1} = Name
+#: SoundDevices
+msgid "{0}{1}  —  what it plays"
+msgstr "{0}{1}  —  воспроизведение"
+
+#. {0} = (Default ? "★ " : ""), {1} = Name
+#: SoundDevices
+msgid "{0}{1}  —  input"
+msgstr "{0}{1}  —  вход"
+
+#: SoundDevices
+msgid "PC Audio capture"
+msgstr "Захват PC Audio"
+
+#: SoundDevices
+msgid "PC Audio render"
+msgstr "Воспроизведение PC Audio"
+
+#: SwpcService
+msgid "No forecast yet."
+msgstr "Прогноза пока нет."
+
+#. {0} = i.Built, {1} = i.Grid, {2} = i.Days, {3} = i.Day0
+#: SwpcService
+msgid "Forecast built {0:yyyy-MM-dd HH:mm} UTC for {1}, {2} days from {3:MMM dd}."
+msgstr "Прогноз создан {0:yyyy-MM-dd HH:mm} UTC для {1}, на {2} дн. с {3:MMM dd}."
+
+#: SwpcService
+msgid "Set your locator in User information to build the SWPC forecast."
+msgstr "Укажите локатор на странице «Мои данные» для построения прогноза SWPC."
+
+#: SwpcService
+msgid "The SWPC outlook could not be read."
+msgstr "Не удалось получить прогноз SWPC."
+
+#: SwpcService
+msgid "SWPC outlook: no internet ("
+msgstr "Прогноз SWPC: нет интернета ("
+
+#: About
+msgid "About & help"
+msgstr "О программе и справка"
+
+#: About
+msgid "RT950 Manager"
+msgstr "RT950 Manager"
+
+#: About
+msgid "CONNECTING\nPlug the programming cable into the radio and the PC, choose its serial port and press Connect. Bluetooth works too: pair the radio, choose its serial (SPP) port. The cable speed is 115200 unless you changed it in the radio settings; this program switches the radio to 115200 by itself when it has to program.\n\n"
+msgstr "ПОДКЛЮЧЕНИЕ\nПодключите кабель программирования к рации и ПК, выберите последовательный порт и нажмите «Подключить». Bluetooth тоже поддерживается: выполните сопряжение и выберите последовательный порт (SPP). Скорость кабеля 115200, если вы не изменили её в настройках рации; программа сама переключает рацию на 115200 для программирования.\n\n"
+
+#: About
+msgid "BACKUP FIRST\nBackup & Restore reads the radio's 4 MB flash (quick: about 2 minutes, whole chip: about 7 minutes) into one .cecbak file. Keep a copy before you write channels, apps or pictures. A restore never touches the factory calibration (TX power, squelch, battery) - no program can lose it by accident.\n\n"
+msgstr "СНАЧАЛА РЕЗЕРВНАЯ КОПИЯ\nРезервирование и восстановление считывает 4 МБ флеш-памяти рации (быстрая копия: около 2 минут, вся микросхема: около 7 минут) в один файл .cecbak. Сделайте копию перед записью каналов, приложений или изображений. Восстановление никогда не затрагивает заводскую калибровку (мощность TX, шумоподавитель, батарея) — программа не может случайно её потерять.\n\n"
+
+#: About
+msgid "OTHER PROGRAMS\nFor WSJT-X, flrig or logging software use 8 data bits, handshake none, PTT method CAT. hamlib accepts at most 38400 baud - set that in Radio settings first. Close this program (or disconnect) while another program uses the port.\n\n"
+msgstr "ДРУГИЕ ПРОГРАММЫ\nДля WSJT-X, flrig или программы журнала используйте 8 бит данных, без управления потоком, PTT через CAT. hamlib принимает скорость не выше 38400 бод — предварительно установите её в настройках рации. Закройте Manager (или отключитесь), пока порт занят другой программой.\n\n"
+
+#: About
+msgid "OFFICIAL FIRMWARE\nWith the original firmware only the memory channels can be read and written. Everything else needs the CECRT950ProNew firmware."
+msgstr "ЗАВОДСКАЯ ПРОШИВКА\nС оригинальной прошивкой можно только читать и записывать каналы памяти. Для всего остального нужна прошивка CECRT950ProNew."
+
+#: Airband
+msgid "Airband"
+msgstr "Авиация"
+
+#: Airband
+msgid "World airports and their frequencies for the Airband Receiver app"
+msgstr "Аэропорты мира и их частоты для приложения Airband Receiver"
+
+#: Airband
+msgid "No detail map (the built-in world map only)"
+msgstr "Без детальной карты (только встроенная карта мира)"
+
+#: Airband
+msgid "Detail map 1:50m (Natural Earth)"
+msgstr "Детальная карта 1:50m (Natural Earth)"
+
+#: Airband
+msgid "Detail map 1:10m (Natural Earth, finest)"
+msgstr "Детальная карта 1:10m (Natural Earth, максимальная)"
+
+#: Airband
+msgid "No airport data yet: press Download."
+msgstr "Данных аэропортов пока нет: нажмите «Скачать»."
+
+#: Airband
+msgid "Read disk0 to see the Airband files on the radio."
+msgstr "Считайте disk0, чтобы увидеть файлы Airband в рации."
+
+#: Airband
+msgid "Reading the airport data"
+msgstr "Чтение данных аэропортов"
+
+#. {0} = when, {1} = all.Count, {2} = _all.Count, {3} = _all.Sum(a => a.Freqs.Count)
+#: Airband
+msgid "OurAirports, downloaded {0:yyyy-MM-dd HH:mm}: {1:N0} airports, {2:N0} of them with airband frequencies ({3:N0} frequencies, 118-137 / 225-400 MHz)."
+msgstr "OurAirports, скачано {0:yyyy-MM-dd HH:mm}: аэропортов {1:N0}, из них с авиационными частотами — {2:N0} (частот {3:N0}, 118-137 / 225-400 МГц)."
+
+#: Airband
+msgid "Downloading the world's airports (OurAirports)"
+msgstr "Загрузка аэропортов мира (OurAirports)"
+
+#: Airband
+msgid "Reading ..."
+msgstr "Чтение ..."
+
+#: Airband
+msgid "Airport data downloaded"
+msgstr "Данные аэропортов скачаны"
+
+#: Airband
+msgid "No airport passes these filters."
+msgstr "Ни один аэропорт не соответствует фильтрам."
+
+#. {0} = free / 1024
+#: Airband
+msgid "  ·  disk0 has {0} KB for it: too big, narrow the filters"
+msgstr "  ·  на disk0 доступно {0} КБ: слишком большой объём, сузьте фильтры"
+
+#. {0} = free / 1024
+#: Airband
+msgid "  ·  disk0: {0} KB available"
+msgstr "  ·  disk0: доступно {0} КБ"
+
+#. {0} = _sel.Count, {1} = large, {2} = med, {3} = sm, {4} = nf, {5} = stored / 1024 + 1, {6} = fit
+#: Airband
+msgid "{0:N0} airports ({1} large, {2} medium, {3} small), {4:N0} frequencies  ·  airports.db {5} KB on disk0 (compressed){6}"
+msgstr "Аэропортов: {0:N0} (крупных {1}, средних {2}, малых {3}), частот {4:N0}  ·  airports.db {5} КБ на disk0 (сжато){6}"
+
+#: Airband
+msgid "  ·  more than disk0 can hold"
+msgstr "  ·  превышено свободное место disk0"
+
+#: Airband
+msgid "The app draws its built-in world map (1:110m)."
+msgstr "Приложение рисует встроенную карту мира (1:110m)."
+
+#. {0} = b.Lat0, {1} = b.Lat1, {2} = b.Lon0, {3} = b.Lon1, {4} = w, {5} = h, {6} = MapBudget
+#: Airband
+msgid "Area {0:0.0}..{1:0.0}° N, {2:0.0}..{3:0.0}° E ({4:0}° x {5:0}°), up to {6} KB."
+msgstr "Область {0:0.0}..{1:0.0}° N, {2:0.0}..{3:0.0}° E ({4:0}° x {5:0}°), до {6} КБ."
+
+#: Airband
+msgid "  A large area: the coasts get simplified to fit; pick fewer countries for a sharper map."
+msgstr "  Большая область: береговые линии упрощаются для экономии места; выберите меньше стран для более чёткой карты."
+
+#. {0} = lv.Name
+#: Airband
+msgid "Building the {0} map ..."
+msgstr "Построение карты {0} ..."
+
+#: Airband Apps Backup BootImage Maps Qso Recordings SharedData SwList Tle UserInfo
+msgid "Connect to a radio with the CEC firmware first."
+msgstr "Сначала подключите рацию с прошивкой CEC."
+
+#: Airband
+msgid "No airports selected."
+msgstr "Аэропорты не выбраны."
+
+#: Airband
+msgid "Preparing the map"
+msgstr "Подготовка карты"
+
+#: Airband Recordings Tle
+msgid "disk0 full"
+msgstr "disk0 заполнен"
+
+#. {0} = need / 1024, {1} = free / 1024
+#: Airband
+msgid "Need {0} KB, disk0 has {1} KB for it.\nNarrow the filters, pick a smaller map, or free disk0 (Recordings)."
+msgstr "Требуется {0} КБ, на disk0 доступно {1} КБ.\nСузьте фильтры, выберите меньшую карту или освободите disk0 (записи)."
+
+#. {0} = _sel.Count, {1} = files[0].Payload.Length / 1024 + 1
+#: Airband
+msgid "{0:N0} airports ({1} KB)"
+msgstr "Аэропортов: {0:N0} ({1} КБ)"
+
+#. {0} = AirMap.Levels[MapLevel == 1 ? 1 : 2].Name, {1} = files[1].Payload.Length / 1024 + 1
+#: Airband
+msgid " and the {0} map ({1} KB)"
+msgstr " и карта {0} ({1} КБ)"
+
+#. {0} = what, {1} = (old.Count > 0 ? L.T("\nThe Airband files on the radio ar...
+#. {0} = what, {1} = rep
+#: Airband Recordings
+msgid "Write {0} to disk0?{1}\nThe radio restarts afterwards."
+msgstr "Записать {0} в disk0?{1}\nЗатем рация перезапустится."
+
+#: Airband
+msgid "\nThe Airband files on the radio are replaced."
+msgstr "\nФайлы Airband в рации будут заменены."
+
+#: Airband CwMessages FmStations FreqDb Recordings Repeaters SwList Tle
+msgid "Upload"
+msgstr "Загрузить"
+
+#: Airband
+msgid "Writing the Airband data to disk0"
+msgstr "Запись данных Airband в disk0"
+
+#. {0} = what
+#: Airband
+msgid "Airband data uploaded: {0}"
+msgstr "Данные Airband загружены: {0}"
+
+#: Airband Recordings SharedData Tle
+msgid "Reading disk0"
+msgstr "Чтение disk0"
+
+#: Airband
+msgid "airports.db: not on the radio (the app uses its 160 built-in airports)"
+msgstr "airports.db: нет в рации (приложение использует 160 встроенных аэропортов)"
+
+#. {0} = a.Size / 1024 + 1, {1} = a.Utc
+#: Airband
+msgid "airports.db: {0} KB, {1:yyyy-MM-dd}"
+msgstr "airports.db: {0} КБ, {1:yyyy-MM-dd}"
+
+#: Airband
+msgid "airmap.db: none"
+msgstr "airmap.db: нет"
+
+#. {0} = m.Size / 1024 + 1
+#: Airband
+msgid "airmap.db: {0} KB"
+msgstr "airmap.db: {0} КБ"
+
+#. {0} = l!.FreeBytes / 1024
+#: Airband
+msgid "disk0: {0} KB free"
+msgstr "disk0: свободно {0} КБ"
+
+#: Airband
+msgid "No Airband files on the radio."
+msgstr "Нет файлов Airband в рации."
+
+#: Airband
+msgid "Delete airports.db / airmap.db from disk0?\nThe app goes back to its built-in airports. The radio restarts afterwards."
+msgstr "Удалить airports.db / airmap.db из disk0?\nПриложение вернётся к встроенным аэропортам. Затем рация перезапустится."
+
+#: Airband Apps Recordings Tle
+msgid "Deleting"
+msgstr "Удаление"
+
+#: Airband
+msgid "Save airports.db"
+msgstr "Сохранить airports.db"
+
+#: Airband
+msgid "Save airmap.db"
+msgstr "Сохранить airmap.db"
+
+#. {0} = n
+#. {0} = pn
+#: Airband BootImage Channels CwMessages FmStations FreqDb Maps Qso Recordings Repeaters SharedData SwList Tle
+msgid "Saved {0}"
+msgstr "Сохранено: {0}"
+
+#: Apps
+msgid "  ·  NEW"
+msgstr "  ·  НОВОЕ"
+
+#. {0} = (App.RawSize + 1023) / 1024
+#: Apps
+msgid "  ·  packed (unpacks to {0} KB)"
+msgstr "  ·  сжато (распаковывается до {0} КБ)"
+
+#: Apps
+msgid "today"
+msgstr "сегодня"
+
+#: Apps
+msgid "yesterday"
+msgstr "вчера"
+
+#. {0} = (int)d
+#: Apps
+msgid "{0} days ago"
+msgstr "{0} дн. назад"
+
+#: Apps
+msgid "● menu shortcut"
+msgstr "● ярлык в меню"
+
+#: Apps
+msgid "● ACTIVE"
+msgstr "● АКТИВНО"
+
+#: Apps
+msgid "● running"
+msgstr "● запущено"
+
+#: Apps
+msgid "Read the radio to see the installed apps."
+msgstr "Считайте данные рации для просмотра установленных приложений."
+
+#. {0} = _store.Count
+#: Apps
+msgid "The online App Store: {0} apps shared by hams. Select and Install: the package is downloaded (checked against the store's checksum) and installed. New apps appear here as they are uploaded."
+msgstr "Онлайн-каталог App Store: приложений от радиолюбителей — {0}. Выберите и установите: пакет будет скачан (с проверкой контрольной суммы каталога) и установлен. Новые приложения появляются по мере публикации."
+
+#: Apps
+msgid "Apps on this PC. All A–Z · Category groups by package categories (multi-tag apps appear in each) · Time newest first. Filter and Find narrow the list. Select (Ctrl / Shift, Ctrl+A) and Install, or right-click → Install."
+msgstr "Приложения на ПК. Все — А–Я · Категория — группировка по категориям пакетов (приложения с несколькими метками есть в каждой) · Время — сначала новые. Фильтр и поиск сужают список. Выберите (Ctrl / Shift, Ctrl+A) и установите или нажмите правой кнопкой → «Установить»."
+
+#: Apps
+msgid "Loading the App Store …"
+msgstr "Загрузка App Store …"
+
+#. {0} = i, {1} = n
+#: Apps
+msgid "Loading the App Store … {0} / {1}"
+msgstr "Загрузка App Store … {0} / {1}"
+
+#. {0} = ex.Message
+#: Apps
+msgid "The App Store could not be reached ({0}). Check the internet connection, then press refresh."
+msgstr "Не удалось связаться с App Store ({0}). Проверьте подключение к интернету и нажмите «Обновить»."
+
+#: Apps
+msgid "All categories"
+msgstr "Все категории"
+
+#: Apps
+msgid "Install, remove and manage apps, skins and audio filters"
+msgstr "Установка, удаление и управление приложениями, темами и звуковыми фильтрами"
+
+#: Apps
+msgid "Installed apps, the main menu and the SSB patch"
+msgstr "Установленные приложения, главное меню и SSB-патч"
+
+#: Apps
+msgid "Main screen (skin) and the SSB patch"
+msgstr "Главный экран (тема) и SSB-патч"
+
+#: Apps
+msgid "Checking the main screen and the radio apps failed: "
+msgstr "Ошибка проверки главного экрана и приложений радио: "
+
+#: Apps
+msgid "Reading the installed apps"
+msgstr "Чтение установленных приложений"
+
+#: Apps
+msgid "Installed apps"
+msgstr "Установленные приложения"
+
+#: Apps
+msgid "Main menu"
+msgstr "Главное меню"
+
+#: Apps
+msgid "The Manager is getting the installed apps from the radio. Apps it has seen before come from its cache, so later reads are quick."
+msgstr "Manager получает список установленных приложений из рации. Уже известные приложения берутся из кэша, поэтому повторное чтение выполняется быстро."
+
+#: Apps
+msgid "Getting the information of the installed apps from the radio ..."
+msgstr "Получение сведений об установленных приложениях из рации ..."
+
+#: Apps Main
+msgid "Ready"
+msgstr "Готово"
+
+#: Apps
+msgid "main screen"
+msgstr "главный экран"
+
+#: Apps
+msgid "radio receiver"
+msgstr "радиоприёмник"
+
+#: Apps
+msgid "voice recorder"
+msgstr "диктофон"
+
+#: Apps
+msgid "SSB patch (SSB and CW modes of the receiver)"
+msgstr "SSB-патч (режимы SSB и CW приёмника)"
+
+#. {0} = x.App.Name, {1} = x.App.Version
+#: Apps
+msgid "{0} {1} (newer)"
+msgstr "{0} {1} (новее)"
+
+#: Apps
+msgid "This radio runs the Dock firmware: its main screen and broadcast receiver come from the default skin pack (Basic Skin)."
+msgstr "В рации установлена прошивка Dock: главный экран и вещательный приёмник входят в стандартный пакет тем (Basic Skin)."
+
+#: Apps
+msgid "This radio runs the compact firmware: its main screen and radio receiver are apps."
+msgstr "В рации установлена компактная прошивка: главный экран и радиоприёмник реализованы приложениями."
+
+#: Apps
+msgid "The BasicApp adds what the firmware itself does not contain."
+msgstr "BasicApp добавляет то, чего нет в самой прошивке."
+
+#: Apps
+msgid "default skin pack (main screen + radio)"
+msgstr "стандартный пакет тем (главный экран + радио)"
+
+#: Apps
+msgid "\nMissing or older on this radio: "
+msgstr "\nНа этой рации отсутствует или устарело: "
+
+#: Apps
+msgid ".\nInstall now? One button; the radio restarts a few times."
+msgstr ".\nУстановить сейчас? Одно нажатие; рация несколько раз перезапустится."
+
+#: Apps Voice
+msgid "Install"
+msgstr "Установить"
+
+#: Apps
+msgid "Vector map: could not read ("
+msgstr "Векторная карта: не удалось считать ("
+
+#: Apps
+msgid "Standard fonts (header): "
+msgstr "Стандартные шрифты (заголовок): "
+
+#: Apps
+msgid "Standard fonts: in the radio (header and end checked; the button compares all 28 KB)"
+msgstr "Стандартные шрифты: в рации (проверены начало и конец; кнопка сравнивает все 28 КБ)"
+
+#: Apps
+msgid "Standard fonts: the end does not match - damaged, they are written again"
+msgstr "Стандартные шрифты: конец не совпадает — повреждены, будут записаны заново"
+
+#: Apps
+msgid "Standard fonts: could not read ("
+msgstr "Стандартные шрифты: не удалось считать ("
+
+#: Apps
+msgid "Connect a radio with the Dock firmware first."
+msgstr "Сначала подключите рацию с прошивкой Dock."
+
+#: Apps
+msgid "Checking the standard fonts"
+msgstr "Проверка стандартных шрифтов"
+
+#: Apps
+msgid "Standard fonts"
+msgstr "Стандартные шрифты"
+
+#: Apps
+msgid "\nWrite the Manager's standard fonts (28 KB at SPI 0x038000) now? The radio restarts."
+msgstr "\nЗаписать стандартные шрифты Manager (28 КБ в SPI 0x038000)? Рация перезапустится."
+
+#: Apps Channels Maps SharedData
+msgid "Write"
+msgstr "Записать"
+
+#: Apps
+msgid "Writing the standard fonts"
+msgstr "Запись стандартных шрифтов"
+
+#: Apps
+msgid "Standard fonts written."
+msgstr "Стандартные шрифты записаны."
+
+#: Apps
+msgid "After writing: "
+msgstr "После записи: "
+
+#: Apps
+msgid "Standard fonts: could not read back ("
+msgstr "Стандартные шрифты: не удалось считать обратно ("
+
+#: Apps
+msgid "the SSB patch"
+msgstr "SSB-патч"
+
+#: Apps
+msgid "the vector map"
+msgstr "векторная карта"
+
+#: Apps
+msgid "the standard fonts"
+msgstr "стандартные шрифты"
+
+#: Apps
+msgid "the SWPC forecast"
+msgstr "прогноз SWPC"
+
+#: Apps
+msgid " and "
+msgstr " и "
+
+#: Apps
+msgid "Writing "
+msgstr "Запись "
+
+#: Apps
+msgid " written."
+msgstr " записано."
+
+#: Apps
+msgid "The standard fonts did not verify after writing: "
+msgstr "Стандартные шрифты не прошли проверку после записи: "
+
+#. {0} = Catalog.Count
+#: Apps
+msgid "Catalogue refreshed ({0} apps)"
+msgstr "Каталог обновлён (приложений: {0})"
+
+#: Apps
+msgid "Add apps (.cap)"
+msgstr "Добавить приложения (.cap)"
+
+#. {0} = f.Name
+#: Apps
+msgid "{0} is not a CEC app."
+msgstr "{0} не является приложением CEC."
+
+#. {0} = n
+#: Apps
+msgid "{0} app(s) added to the catalogue"
+msgstr "Приложений добавлено в каталог: {0}"
+
+#. {0} = i, {1} = n, {2} = (name != "" ? ": " + name : "")
+#: Apps
+msgid "App {0} of {1}{2}"
+msgstr "Приложение {0} из {1}{2}"
+
+#: Apps
+msgid "Reading the apps failed: "
+msgstr "Ошибка чтения приложений: "
+
+#. {0} = sum.Count, {1} = used, {2} = sum.TotalKb, {3} = sum.FreeKb
+#: Apps
+msgid "{0} installed · {1} KB of {2} KB used · {3} KB free"
+msgstr "Установлено: {0} · занято {1} из {2} КБ · свободно {3} КБ"
+
+#: Apps
+msgid "The main menu"
+msgstr "Главное меню"
+
+#: Apps
+msgid "Select one or more apps in the catalogue first."
+msgstr "Сначала выберите одно или несколько приложений в каталоге."
+
+#. {0} = sel[0].App.Name
+#. {0} = d.Title
+#: Apps SharedData Tle
+msgid "Downloading {0}"
+msgstr "Загрузка {0}"
+
+#. {0} = sel.Count
+#: Apps
+msgid "Downloading {0} apps"
+msgstr "Загрузка приложений: {0}"
+
+#. {0} = it.App.Name, {1} = it.App.Version
+#: Apps
+msgid "downloading {0} {1}"
+msgstr "загрузка {0} {1}"
+
+#: Apps
+msgid "Downloaded from the App Store"
+msgstr "Скачано из App Store"
+
+#. {0} = bad.App.Name, {1} = bad.App.Fits()
+#: Apps
+msgid "{0} cannot be installed: {1}"
+msgstr "Не удалось установить {0}: {1}"
+
+#. {0} = sel.Count, {1} = string.Join(", ", sel.Take(6).Select(x => x.App.Name)), {2} = (sel.Count > 6 ? ", …" : "")
+#. {0} = sel.Count, {1} = string.Join(", ", sel.Take(6).Select(x => x.Title)), {2} = (sel.Count > 6 ? ", …" : "")
+#: Apps
+msgid "{0} apps ({1}{2})"
+msgstr "Приложений: {0} ({1}{2})"
+
+#: Apps
+msgid "Install app"
+msgstr "Установка приложения"
+
+#. {0} = what
+#: Apps
+msgid "Install {0}?\nAn installed version is replaced (its data is kept). The radio restarts once when all are installed."
+msgstr "Установить {0}?\nУстановленная версия будет заменена (данные сохранятся). Рация перезапустится один раз после установки всех приложений."
+
+#. {0} = sel[0].App.Name
+#: Apps
+msgid "Installing {0}"
+msgstr "Установка {0}"
+
+#. {0} = sel.Count
+#: Apps
+msgid "Installing {0} apps"
+msgstr "Установка приложений: {0}"
+
+#. {0} = sel.Count
+#: Apps
+msgid "{0} apps installed"
+msgstr "Приложений установлено: {0}"
+
+#: Apps
+msgid "The default app is not part of this copy of the manager."
+msgstr "Стандартное приложение отсутствует в этой копии Manager."
+
+#: Apps
+msgid "Restore the default"
+msgstr "Восстановить стандартное"
+
+#. {0} = def.RoleName.ToLowerInvariant(), {1} = def.Name, {2} = def.Version
+#: Apps
+msgid "Replace the current {0} app with the default {1} {2}?\nThe radio restarts."
+msgstr "Заменить текущее приложение {0} на стандартное {1} {2}?\nРация перезапустится."
+
+#: Apps Backup Voice
+msgid "Restore"
+msgstr "Восстановить"
+
+#: Apps
+msgid "Restoring "
+msgstr "Восстановление "
+
+#: Apps BootImage SwList UserInfo
+msgid "waiting for the radio to restart"
+msgstr "ожидание перезапуска рации"
+
+#: Apps
+msgid "SSB patch: could not read ("
+msgstr "SSB-патч: не удалось считать ("
+
+#: Apps
+msgid "Writing the SSB patch"
+msgstr "Запись SSB-патча"
+
+#: Apps
+msgid "SSB patch written."
+msgstr "SSB-патч записан."
+
+#: Apps
+msgid "Choose the SSB patch (.cecpatch or the raw 15832 byte patch)"
+msgstr "Выберите SSB-патч (.cecpatch или исходный патч размером 15832 байта)"
+
+#: Apps
+msgid "This copy of the Manager has no SSB patch file. Use 'Choose SSB patch file…'."
+msgstr "В этой копии Manager нет файла SSB-патча. Используйте «Выбрать файл SSB-патча…»."
+
+#: Apps
+msgid "Nothing to install: the apps are not in the catalogue (add them with 'Add files…') and the SSB patch is in place."
+msgstr "Нечего устанавливать: приложений нет в каталоге (добавьте их кнопкой «Добавить файлы…»), SSB-патч уже установлен."
+
+#: Apps
+msgid "Install "
+msgstr "Установить "
+
+#: Apps
+msgid "?\nAn app replaces the app with the same role. The radio restarts after each part."
+msgstr "?\nПриложение заменяет имеющее ту же роль. Рация перезапускается после каждой части."
+
+#: Apps
+msgid "Installing BasicApp"
+msgstr "Установка BasicApp"
+
+#: Apps
+msgid "SSB patch written"
+msgstr "SSB-патч записан"
+
+#: Apps
+msgid "Select one or more apps on the radio first."
+msgstr "Сначала выберите одно или несколько приложений в рации."
+
+#. {0} = what
+#: Apps
+msgid "Delete {0} from the radio, including the data of the app(s)?"
+msgstr "Удалить {0} из рации вместе с данными приложений?"
+
+#: Apps
+msgid "the radio refused (is the app running?)"
+msgstr "рация отказала (приложение запущено?)"
+
+#. {0} = what
+#: Apps
+msgid "{0} deleted"
+msgstr "Удалено: {0}"
+
+#. {0} = sel.Count - failed.Count, {1} = string.Join(", ", failed)
+#: Apps
+msgid "{0} deleted, refused: {1}"
+msgstr "Удалено: {0}, отказ: {1}"
+
+#: Apps
+msgid "Menu shortcut"
+msgstr "Ярлык меню"
+
+#: Apps
+msgid "Starting"
+msgstr "Запуск"
+
+#. {0} = it.Title
+#: Apps
+msgid "{0} started (skins and audio apps become active)"
+msgstr "Запущено: {0} (темы и звуковые приложения активируются)"
+
+#: Apps
+msgid "the radio refused"
+msgstr "рация отказала"
+
+#: Apps
+msgid "Stopping"
+msgstr "Остановка"
+
+#: Apps
+msgid "Stop sent"
+msgstr "Команда остановки отправлена"
+
+#: Apps
+msgid "Main screen"
+msgstr "Главный экран"
+
+#: Apps
+msgid "Main screen: built-in Classic skin"
+msgstr "Главный экран: встроенная тема Classic"
+
+#: Apps PcAudio
+msgid "no answer"
+msgstr "нет ответа"
+
+#: Apps
+msgid "Audio app"
+msgstr "Звуковое приложение"
+
+#: Apps
+msgid "Audio app switched off"
+msgstr "Звуковое приложение выключено"
+
+#: Apps
+msgid "Dock firmware: every package entry is an icon (shown here as the package declares it). Move an entry on the radio: Apps > # > 0."
+msgstr "Прошивка Dock: каждый пункт пакета является значком (здесь показан так, как объявлено в пакете). Перемещение пункта в рации: Apps > # > 0."
+
+#: Apps
+msgid "No answer."
+msgstr "Нет ответа."
+
+#: Apps
+msgid "radio menu item"
+msgstr "пункт меню рации"
+
+#: Apps
+msgid "Your own arrangement is in the radio."
+msgstr "В рации используется ваш собственный порядок."
+
+#: Apps
+msgid "Default arrangement (favourites and shortcut apps in the main grid, all items in Advanced)."
+msgstr "Порядок по умолчанию (избранное и ярлыки приложений в основной сетке, все пункты в Advanced)."
+
+#: Apps
+msgid "MENU layout read"
+msgstr "Структура MENU считана"
+
+#: Apps
+msgid "Put at least one tile in the main grid or in Advanced."
+msgstr "Поместите хотя бы одну плитку в основную сетку или в Advanced."
+
+#: Apps
+msgid "MENU layout"
+msgstr "Структура MENU"
+
+#: Apps
+msgid "MENU layout saved on the radio"
+msgstr "Структура MENU сохранена в рации"
+
+#: Apps
+msgid "MENU layout: default"
+msgstr "Структура MENU: по умолчанию"
+
+#: AssistantTools Assistant
+msgid "Assistant"
+msgstr "Помощник"
+
+#: AssistantTools
+msgid "Yes"
+msgstr "Да"
+
+#: Assistant
+msgid "You"
+msgstr "Вы"
+
+#: Assistant
+msgid "Ask in your own words: it operates the Manager for you"
+msgstr "Просите своими словами: помощник управляет Manager за вас"
+
+#: Assistant
+msgid "Thinking…"
+msgstr "Обдумываю…"
+
+#: Assistant
+msgid "Connecting to the radio…"
+msgstr "Подключение к рации…"
+
+#: Assistant
+msgid "Checking the radio…"
+msgstr "Проверка рации…"
+
+#: Assistant
+msgid "Reading installed apps…"
+msgstr "Чтение установленных приложений…"
+
+#: Assistant
+msgid "Searching the app catalogue…"
+msgstr "Поиск в каталоге приложений…"
+
+#: Assistant
+msgid "Installing apps…"
+msgstr "Установка приложений…"
+
+#: Assistant
+msgid "Removing apps…"
+msgstr "Удаление приложений…"
+
+#: Assistant
+msgid "Looking up transmit regions…"
+msgstr "Поиск регионов передачи…"
+
+#: Assistant
+msgid "Updating transmit region…"
+msgstr "Обновление региона передачи…"
+
+#: Assistant
+msgid "Starting an app…"
+msgstr "Запуск приложения…"
+
+#: Assistant
+msgid "Reading settings…"
+msgstr "Чтение настроек…"
+
+#: Assistant
+msgid "Changing a setting…"
+msgstr "Изменение настройки…"
+
+#: Assistant
+msgid "Tuning the radio…"
+msgstr "Настройка частоты рации…"
+
+#: Assistant
+msgid "Reading the radio log…"
+msgstr "Чтение журнала рации…"
+
+#: Assistant
+msgid "Searching the shared data…"
+msgstr "Поиск общих данных…"
+
+#: Assistant
+msgid "Writing data to the radio…"
+msgstr "Запись данных в рацию…"
+
+#: Assistant
+msgid "Reading disk0…"
+msgstr "Чтение disk0…"
+
+#: Assistant
+msgid "Deleting files…"
+msgstr "Удаление файлов…"
+
+#: Assistant
+msgid "Reading the channels…"
+msgstr "Чтение каналов…"
+
+#: Assistant
+msgid "Writing the channels…"
+msgstr "Запись каналов…"
+
+#: Assistant
+msgid "Reading your station data…"
+msgstr "Чтение данных вашей станции…"
+
+#: Assistant
+msgid "Working…"
+msgstr "Выполнение…"
+
+#: Assistant
+msgid "Set up the AI provider, key and model on the Settings page first."
+msgstr "Сначала укажите провайдера ИИ, ключ и модель на странице «Настройки»."
+
+#: Assistant
+msgid "Switching model…"
+msgstr "Переключение модели…"
+
+#: Assistant
+msgid "(stopped)"
+msgstr "(остановлено)"
+
+#: Assistant
+msgid "Today's free amount of this AI model is used up."
+msgstr "Исчерпан бесплатный лимит этой модели ИИ на сегодня."
+
+#. {0} = wait
+#: Assistant
+msgid "Try again in {0}."
+msgstr "Повторите через {0}."
+
+#: Assistant
+msgid "Or choose another model on the Settings page: each model has its own amount."
+msgstr "Или выберите другую модель на странице «Настройки»: у каждой модели свой лимит."
+
+#: Assistant
+msgid "The AI provider's account has no credit left. Check the billing page of the provider, or use a free Groq key."
+msgstr "На счёте провайдера ИИ закончились средства. Проверьте раздел оплаты провайдера или используйте бесплатный ключ Groq."
+
+#: Assistant
+msgid "The AI provider does not accept the API key. Check it on the Settings page."
+msgstr "Провайдер ИИ не принимает ключ API. Проверьте его в настройках."
+
+#: Assistant
+msgid "The AI provider is busy or its limit per minute is reached. Wait a minute, then ask again."
+msgstr "Провайдер ИИ занят или достигнут минутный лимит. Подождите минуту и запросите снова."
+
+#: Assistant
+msgid "No internet connection: the assistant needs it."
+msgstr "Нет интернета: он необходим помощнику."
+
+#: Assistant
+msgid "Error: "
+msgstr "Ошибка: "
+
+#: Assistant
+msgid "Set up my new radio step by step"
+msgstr "Настрой мою новую рацию пошагово"
+
+#: Assistant
+msgid "Find an FM station list with programme guide for my city and put it on the radio"
+msgstr "Найди список FM-станций с программой передач для моего города и загрузи его в рацию"
+
+#: Assistant
+msgid "Which of my apps have updates? Install them"
+msgstr "Какие мои приложения обновились? Установи обновления"
+
+#: Assistant
+msgid "Update the satellites"
+msgstr "Обнови данные спутников"
+
+#: Assistant
+msgid "What can I do with this radio?"
+msgstr "Что я могу делать с этой рацией?"
+
+#: Assistant
+msgid "Make a backup"
+msgstr "Сделай резервную копию"
+
+#: Backup
+msgid "differs from the radio"
+msgstr "отличается от рации"
+
+#: Backup
+msgid "same as the radio"
+msgstr "совпадает с рацией"
+
+#: Backup
+msgid "can be restored"
+msgstr "можно восстановить"
+
+#: Backup
+msgid "Backup & Restore"
+msgstr "Копии и восстановление"
+
+#: Backup
+msgid "Save and restore the radio's 4 MB flash"
+msgstr "Сохранение и восстановление флеш-памяти рации объёмом 4 МБ"
+
+#. {0} = bytes / 1024, {1} = Session.FormatSpan(sec)
+#: Backup
+msgid "{0} KB · about {1}  -  channels, settings, apps, user info, start-up picture, APRS, SW list, QSO log, calibration"
+msgstr "{0} КБ · около {1}  -  каналы, настройки, приложения, данные пользователя, заставка, APRS, КВ-список, журнал QSO, калибровка"
+
+#. {0} = bytes / 1048576, {1} = Session.FormatSpan(sec)
+#: Backup
+msgid "{0} MB · about {1}  -  the whole chip, including the factory fonts and voice data"
+msgstr "{0} МБ · около {1}  -  вся микросхема, включая заводские шрифты и голосовые данные"
+
+#: Backup
+msgid "Save backup"
+msgstr "Сохранить резервную копию"
+
+#: Backup
+msgid "Backing up (quick)"
+msgstr "Резервирование (быстрое)"
+
+#: Backup
+msgid "Backing up the whole flash"
+msgstr "Резервирование всей флеш-памяти"
+
+#. {0} = saved
+#: Backup
+msgid "Backup saved: {0}"
+msgstr "Копия сохранена: {0}"
+
+#: Backup
+msgid "Delete backup"
+msgstr "Удалить резервную копию"
+
+#. {0} = f.Name
+#: Backup
+msgid "Delete {0}?"
+msgstr "Удалить {0}?"
+
+#. {0} = (string.IsNullOrEmpty(h.Created) ? L.T("raw image") : h.C..., {1} = Cec.Core.Radio.RadioConnection.ShownIdent(h.Ident ?? ""), {2} = img.TotalBytes / 1024, {3} = img.Segments.Count(), {4} = (string.IsNullOrEmpty(h.Note) ? "" : " · " + h.Note)
+#: Backup
+msgid "{0}  ·  {1}  ·  {2} KB in {3} part(s){4}"
+msgstr "{0}  ·  {1}  ·  {2} КБ, частей: {3}{4}"
+
+#: Backup
+msgid "raw image"
+msgstr "исходный образ"
+
+#: Backup
+msgid "Connect the radio to check that this backup belongs to it."
+msgstr "Подключите рацию, чтобы проверить, принадлежит ли ей эта копия."
+
+#: Backup
+msgid "This backup has no calibration data, so the radio cannot be identified."
+msgstr "В копии нет данных калибровки, поэтому рацию нельзя идентифицировать."
+
+#: Backup
+msgid "✓ This backup comes from the connected radio."
+msgstr "✓ Копия сделана с подключённой рации."
+
+#: Backup
+msgid "⚠ This backup comes from a different radio (its calibration is not the same). Channels and settings can still be copied, but check the apps and the settings carefully."
+msgstr "⚠ Копия сделана с другой рации (калибровка не совпадает). Каналы и настройки можно скопировать, но тщательно проверьте приложения и настройки."
+
+#: Backup
+msgid "Open backup"
+msgstr "Открыть копию"
+
+#: Backup
+msgid "a raw image is at most 4 MB"
+msgstr "размер исходного образа не более 4 МБ"
+
+#: Backup
+msgid "Export raw 4 MB image"
+msgstr "Экспорт исходного образа 4 МБ"
+
+#. {0} = n
+#: Backup
+msgid "Exported {0} (blank 0xFF where the backup has no data)"
+msgstr "Экспортировано {0} (пустые области 0xFF там, где нет данных в копии)"
+
+#: Backup
+msgid "Connect the radio and open a backup first."
+msgstr "Сначала подключите рацию и откройте копию."
+
+#: Backup
+msgid "Comparing with the radio"
+msgstr "Сравнение с рацией"
+
+#: Backup
+msgid "The radio already matches this backup."
+msgstr "Содержимое рации уже совпадает с этой копией."
+
+#. {0} = n
+#: Backup
+msgid "{0} area(s) differ from the backup."
+msgstr "Областей, отличающихся от копии: {0}."
+
+#: Backup
+msgid "Select at least one area to restore."
+msgstr "Выберите хотя бы одну область для восстановления."
+
+#. {0} = sel.Count - 12
+#: Backup
+msgid "\n  … and {0} more"
+msgstr "\n  … и ещё {0}"
+
+#: Backup
+msgid "\n\n⚠ This backup is from a different radio."
+msgstr "\n\n⚠ Копия сделана с другой рации."
+
+#: Backup
+msgid "Restore from backup"
+msgstr "Восстановление из копии"
+
+#. {0} = list, {1} = warn
+#: Backup
+msgid "These areas of the radio will be ERASED and replaced with the backup:\n\n{0}{1}\n\nThe factory calibration is never touched. The radio restarts afterwards."
+msgstr "Эти области рации будут СТЁРТЫ и заменены копией:\n\n{0}{1}\n\nЗаводская калибровка не затрагивается. Затем рация перезапустится."
+
+#: Backup
+msgid "Restoring"
+msgstr "Восстановление"
+
+#. {0} = SpiTool.DockAreas.Length, {1} = SpiTool.DockAreaBytes / 1024
+#: Backup
+msgid "Erases only the {0} areas the Dock and this Manager write ({1} KB: apps and skins, standard fonts, vector map, SSB patch, disk0, Dock settings, user information, QSO log, SW list). Never touched: the factory calibration, fonts and voice, the update header, the channels, the radio's settings, APRS and the start-up picture."
+msgstr "Стирает только {0} областей, записываемых Dock и Manager ({1} КБ: приложения и темы, стандартные шрифты, векторная карта, SSB-патч, disk0, настройки Dock, данные пользователя, журнал QSO, КВ-список). Не затрагиваются: заводская калибровка, шрифты и голос, заголовок обновления, каналы, настройки рации, APRS и заставка."
+
+#: Backup
+msgid "Connect a radio running the SPI tool firmware (CECSpiTool.BTF) first."
+msgstr "Сначала подключите рацию с прошивкой SPI Tool (CECSpiTool.BTF)."
+
+#: Backup
+msgid "CEC basic install: the areas erased, then the standard fonts and the SSB patch written by the radio itself."
+msgstr "Базовая установка CEC: очистка областей, затем запись стандартных шрифтов и SSB-патча самой рацией."
+
+#: Backup
+msgid "Erase only: the areas stay empty (the Manager writes the fonts and the SSB patch when the Dock connects)."
+msgstr "Только очистка: области остаются пустыми (Manager записывает шрифты и SSB-патч при подключении Dock)."
+
+#: Backup
+msgid "Initialize the Dock areas"
+msgstr "Инициализация областей Dock"
+
+#: Backup
+msgid "\n\nBoth: the repeater shift of the VFOs off (direction none, offset 0).\n\nBack up the radio first if you may need anything in these areas. Afterwards write the Dock firmware (+ Basic Skin + CEC Radio)."
+msgstr "\n\nВ обоих случаях: репитерный сдвиг VFO выключается (без направления, смещение 0).\n\nСначала сделайте копию рации, если могут понадобиться данные этих областей. Затем запишите прошивку Dock (+ Basic Skin + CEC Radio)."
+
+#: Backup
+msgid "CEC basic install"
+msgstr "Базовая установка CEC"
+
+#: Backup
+msgid "Initializing the Dock areas"
+msgstr "Инициализация областей Dock"
+
+#: BootImage
+msgid "The picture shown when the radio is switched on"
+msgstr "Изображение при включении рации"
+
+#: BootImage
+msgid "No picture chosen"
+msgstr "Изображение не выбрано"
+
+#: BootImage
+msgid "Fill (crop the edges)"
+msgstr "Заполнить (обрезать края)"
+
+#: BootImage
+msgid "Fit (show everything)"
+msgstr "Вписать (показать целиком)"
+
+#: BootImage
+msgid "Stretch"
+msgstr "Растянуть"
+
+#: BootImage
+msgid "Top"
+msgstr "Верх"
+
+#: BootImage
+msgid "Middle"
+msgstr "Середина"
+
+#: BootImage
+msgid "Bottom"
+msgstr "Низ"
+
+#: BootImage
+msgid "White"
+msgstr "Белый"
+
+#: BootImage
+msgid "Yellow"
+msgstr "Жёлтый"
+
+#: BootImage
+msgid "Cyan"
+msgstr "Голубой"
+
+#: BootImage
+msgid "Green"
+msgstr "Зелёный"
+
+#: BootImage
+msgid "Orange"
+msgstr "Оранжевый"
+
+#: BootImage
+msgid "240 × 320 pixels"
+msgstr "240 × 320 пикселей"
+
+#: BootImage
+msgid "Cannot read this picture: "
+msgstr "Не удалось прочитать изображение: "
+
+#: BootImage
+msgid "Reading the start-up picture"
+msgstr "Чтение заставки"
+
+#: BootImage
+msgid "The radio has no start-up picture (blank)."
+msgstr "В рации нет заставки (пусто)."
+
+#: BootImage
+msgid "Picture read from the radio"
+msgstr "Изображение считано из рации"
+
+#: BootImage
+msgid "This firmware cannot replace the start-up picture. Update the CECRT950ProNew firmware."
+msgstr "Эта прошивка не может заменять заставку. Обновите CECRT950ProNew."
+
+#: BootImage
+msgid "Write start-up picture"
+msgstr "Записать заставку"
+
+#: BootImage
+msgid "Replace the radio's start-up picture with this one?\nThe radio restarts and shows it at the next power on.\n\nTip: make a backup first (Backup & Restore) - the old picture is part of it."
+msgstr "Заменить заставку рации этим изображением?\nРация перезапустится и покажет его при следующем включении.\n\nСовет: сначала сделайте резервную копию («Резервирование и восстановление») — старая заставка входит в неё."
+
+#: BootImage
+msgid "Write picture"
+msgstr "Записать изображение"
+
+#: BootImage
+msgid "Writing the start-up picture"
+msgstr "Запись заставки"
+
+#: BootImage
+msgid "Start-up picture written - switch the radio off and on to see it"
+msgstr "Заставка записана — выключите и включите рацию, чтобы увидеть её"
+
+#: BootImage
+msgid "Save picture"
+msgstr "Сохранить изображение"
+
+#: BootImage
+msgid "Connect to a radio with the CEC firmware first (or type the text)."
+msgstr "Сначала подключите рацию с прошивкой CEC (или введите текст)."
+
+#: BootImage
+msgid "No callsign stored in the radio yet - set it on the 'My information' page."
+msgstr "В рации ещё нет позывного — задайте его на странице «Мои данные»."
+
+#: BootImage
+msgid "Black screen"
+msgstr "Чёрный экран"
+
+#. {0} = No, {1} = what, {2} = ex.Message
+#: Channels
+msgid "Channel {0}: {1}: {2}"
+msgstr "Канал {0}: {1}: {2}"
+
+#: Channels
+msgid "RX frequency"
+msgstr "Частота RX"
+
+#: Channels
+msgid "TX frequency"
+msgstr "Частота TX"
+
+#: Channels
+msgid "busy lock"
+msgstr "блокировка занятого канала"
+
+#: Channels
+msgid "All zones"
+msgstr "Все зоны"
+
+#. {0} = z
+#: Channels
+msgid "Zone {0}"
+msgstr "Зона {0}"
+
+#: Channels
+msgid "No channels loaded - read them from the radio or open a file."
+msgstr "Каналы не загружены — считайте из рации или откройте файл."
+
+#: Channels
+msgid "990 channels in 10 zones"
+msgstr "990 каналов в 10 зонах"
+
+#. {0} = _all.Count(r => !r.IsEmpty), {1} = Channel.Count, {2} = (Dirty ? L.T(" - changed, not yet written") : "")
+#: Channels
+msgid "{0} channels in use of {1}{2}"
+msgstr "Занято каналов: {0} из {1}{2}"
+
+#: Channels
+msgid " - changed, not yet written"
+msgstr " — изменено, ещё не записано"
+
+#: Channels Voice
+msgid "Connect to the radio first."
+msgstr "Сначала подключите рацию."
+
+#: Channels
+msgid "Reading channels"
+msgstr "Чтение каналов"
+
+#: Channels
+msgid "Channels read from the radio"
+msgstr "Каналы считаны из рации"
+
+#: Channels
+msgid "Write channels"
+msgstr "Записать каналы"
+
+#: Channels
+msgid "Write the changed channels to the radio?\nThe radio restarts afterwards. Make a backup first if you are unsure."
+msgstr "Записать изменённые каналы в рацию?\nЗатем рация перезапустится. Если сомневаетесь, сначала сделайте копию."
+
+#: Channels
+msgid "Writing channels"
+msgstr "Запись каналов"
+
+#: Channels Settings
+msgid "Nothing changed"
+msgstr "Нет изменений"
+
+#. {0} = n
+#: Channels
+msgid "{0} blocks written - the radio is restarting"
+msgstr "Записано блоков: {0} — рация перезапускается"
+
+#: Channels
+msgid "Open channels"
+msgstr "Открыть каналы"
+
+#: Channels
+msgid "This file is not a channel file (too short)."
+msgstr "Это не файл каналов (слишком короткий)."
+
+#: Channels
+msgid "Save channels"
+msgstr "Сохранить каналы"
+
+#: Channels
+msgid "Export channels as CSV"
+msgstr "Экспорт каналов в CSV"
+
+#. {0} = n
+#: Channels Qso
+msgid "Exported {0}"
+msgstr "Экспортировано: {0}"
+
+#: Channels
+msgid "Import channels from CSV"
+msgstr "Импорт каналов из CSV"
+
+#. {0} = n, {1} = (bad > 0 ? L.F($", {bad} lines skipped") : "")
+#: Channels
+msgid "{0} channels imported{1}"
+msgstr "Импортировано каналов: {0}{1}"
+
+#. {0} = bad
+#: Channels
+msgid ", {0} lines skipped"
+msgstr ", пропущено строк: {0}"
+
+#: Channels
+msgid "Clear channel"
+msgstr "Очистить канал"
+
+#. {0} = Selected.Pos, {1} = Selected.Name
+#: Channels
+msgid "Clear channel {0} \"{1}\"?"
+msgstr "Очистить канал {0} \"{1}\"?"
+
+#: Channels
+msgid "No empty channel left."
+msgstr "Свободных каналов не осталось."
+
+#. {0} = free.Pos
+#: Channels
+msgid "Copied to channel {0}"
+msgstr "Скопировано в канал {0}"
+
+#: CwMessages
+msgid "Messages the radio sends in CW mode (hold a digit)"
+msgstr "Сообщения, передаваемые рацией в режиме CW (удержанием цифры)"
+
+#. {0} = Messages.Count, {1} = CwMessages.CleanName(SetName)
+#: CwMessages
+msgid "{0} messages, file \"{1}.cw\" (kept on this PC)"
+msgstr "Сообщений: {0}, файл \"{1}.cw\" (хранится на ПК)"
+
+#: CwMessages
+msgid "All 10 keys are used."
+msgstr "Все 10 кнопок заняты."
+
+#: CwMessages
+msgid "Import CW messages (.cw / .txt)"
+msgstr "Импорт сообщений CW (.cw / .txt)"
+
+#: CwMessages
+msgid "No messages in that file. One per line: key|title|text"
+msgstr "В файле нет сообщений. По одному в строке: key|title|text"
+
+#. {0} = l.Count
+#: CwMessages
+msgid "{0} messages imported."
+msgstr "Импортировано сообщений: {0}."
+
+#: CwMessages
+msgid "Export CW messages"
+msgstr "Экспорт сообщений CW"
+
+#: CwMessages FmStations FreqDb Repeaters Settings
+msgid "Connect to a radio with the Dock firmware first."
+msgstr "Сначала подключите рацию с прошивкой Dock."
+
+#: CwMessages
+msgid "Reading the CW messages"
+msgstr "Чтение сообщений CW"
+
+#: CwMessages
+msgid "no CW messages on the radio"
+msgstr "в рации нет сообщений CW"
+
+#. {0} = got.Count, {1} = f.Name
+#: CwMessages
+msgid "{0} messages read ({1})"
+msgstr "Считано сообщений: {0} ({1})"
+
+#: CwMessages FmStations FreqDb
+msgid "Not uploaded: "
+msgstr "Не загружено: "
+
+#. {0} = Messages.Count, {1} = name
+#: CwMessages
+msgid "Write {0} CW messages to disk0 as {1}? The radio restarts."
+msgstr "Записать {0} сообщений CW в disk0 как {1}? Рация перезапустится."
+
+#: CwMessages
+msgid "Uploading the CW messages"
+msgstr "Загрузка сообщений CW"
+
+#. {0} = Messages.Count, {1} = name
+#: CwMessages
+msgid "{0} CW messages uploaded ({1})"
+msgstr "Загружено сообщений CW: {0} ({1})"
+
+#: Dashboard
+msgid "Radio"
+msgstr "Рация"
+
+#: Dashboard
+msgid "Connection and status"
+msgstr "Подключение и состояние"
+
+#: Dashboard
+msgid "Choose the serial port of the programming cable (or the Bluetooth port)."
+msgstr "Выберите последовательный порт кабеля программирования (или порт Bluetooth)."
+
+#: Dashboard
+msgid "Flash memory and app pool"
+msgstr "Флеш-память и область приложений"
+
+#. {0} = sum.Count, {1} = used, {2} = sum.TotalKb, {3} = sum.FreeKb
+#: Dashboard
+msgid "{0} installed, {1} KB of {2} KB used - {3} KB free"
+msgstr "Установлено: {0}, занято {1} из {2} КБ — свободно {3} КБ"
+
+#. {0} = sum.TotalKb, {1} = sum.ReservedKb
+#: Dashboard
+msgid "4 MB flash: {0} KB for apps, {1} KB held back for future features"
+msgstr "4 МБ флеш-памяти: {0} КБ для приложений, {1} КБ зарезервировано для будущих возможностей"
+
+#. {0} = Detail, {1} = Info.Problem
+#: Firmware
+msgid "{0}  ·  not usable: {1}"
+msgstr "{0}  ·  недоступно: {1}"
+
+#: Firmware
+msgid "Update the radio's firmware over the cable"
+msgstr "Обновление прошивки рации по кабелю"
+
+#: Firmware
+msgid "Dock release + CEC Radio (first install)"
+msgstr "Релиз Dock + CEC Radio (первая установка)"
+
+#: Firmware
+msgid "Dock release"
+msgstr "Релиз Dock"
+
+#: Firmware
+msgid " (skin and patch only where missing or older)"
+msgstr " (тема и патч только при отсутствии или устаревании)"
+
+#: Firmware
+msgid "CEC SPI Tool"
+msgstr "CEC SPI Tool"
+
+#: Firmware
+msgid "no radio function: back up, restore and initialize the SPI flash (then write a Dock release)"
+msgstr "не радиофункции: резервирование, восстановление и инициализация SPI-флеш (затем запишите релиз Dock)"
+
+#: Firmware
+msgid "Dock firmware"
+msgstr "Прошивка Dock"
+
+#: Firmware
+msgid "Compact firmware"
+msgstr "Компактная прошивка"
+
+#: Firmware
+msgid "Standard firmware"
+msgstr "Стандартная прошивка"
+
+#: Firmware
+msgid "then the Basic Skin and the SSB patch of this Manager (only what is missing or older)"
+msgstr "затем Basic Skin и SSB-патч этого Manager (только отсутствующие или устаревшие)"
+
+#: Firmware
+msgid "main screen and radio receiver are apps (install BasicApp afterwards)"
+msgstr "главный экран и радиоприёмник — приложения (затем установите BasicApp)"
+
+#: Firmware
+msgid "everything built in"
+msgstr "всё встроено"
+
+#: Firmware
+msgid "Choose a firmware file (.BTF) or a Dock release (.zip)"
+msgstr "Выберите файл прошивки (.BTF) или релиз Dock (.zip)"
+
+#: Firmware
+msgid "your file"
+msgstr "ваш файл"
+
+#: Firmware
+msgid "Choose a firmware first."
+msgstr "Сначала выберите прошивку."
+
+#. {0} = c.Info.Problem
+#: Firmware
+msgid "This file cannot be written: {0}"
+msgstr "Этот файл невозможно записать: {0}"
+
+#: Firmware
+msgid "Choose the serial port of the programming cable."
+msgstr "Выберите последовательный порт кабеля программирования."
+
+#: Firmware
+msgid "The radio must show the Update screen (switched on with the side keys PF1 + PF2 held)."
+msgstr "На рации должен быть экран Update (включение с зажатыми боковыми кнопками PF1 + PF2)."
+
+#: Firmware
+msgid "The radio must be on and running its normal firmware."
+msgstr "Рация должна быть включена и работать на обычной прошивке."
+
+#. {0} = c.Name, {1} = c.Info.Size / 1024, {2} = how
+#: Firmware
+msgid "Write {0} ({1} KB) to the radio?\n\n{2}\n• Keep the cable connected and the battery charged for the next minute; do not switch the radio off.\n• The bootloader is never touched. If an update is interrupted the radio can always be recovered with the flashing mode.\n• Channels, settings, apps and the files in the SPI flash are kept.\n• Afterwards the Manager brings the Basic Skin and the SSB patch up to date (only what is missing or older; the firmware does not carry them).\n• The Manager connects again by itself afterwards."
+msgstr "Записать {0} ({1} КБ) в рацию?\n\n{2}\n• Не отсоединяйте кабель и следите за зарядом батареи в течение следующей минуты; не выключайте рацию.\n• Загрузчик не затрагивается. При прерывании обновления рацию можно восстановить через режим прошивки.\n• Каналы, настройки, приложения и файлы в SPI-флеш сохраняются.\n• Затем Manager обновит Basic Skin и SSB-патч (только отсутствующие или устаревшие; в прошивку они не входят).\n• После этого Manager снова подключится автоматически."
+
+#: Firmware
+msgid "Update"
+msgstr "Обновить"
+
+#: Firmware
+msgid "Updating the firmware"
+msgstr "Обновление прошивки"
+
+#: Firmware
+msgid "The firmware was written; the emulated radio restarted."
+msgstr "Прошивка записана; эмулируемая рация перезапустилась."
+
+#: Firmware
+msgid "The firmware was written. The radio restarts."
+msgstr "Прошивка записана. Рация перезапускается."
+
+#: Firmware
+msgid "The firmware is written. Connect to the radio again from the Radio page when it has restarted."
+msgstr "Прошивка записана. После перезапуска снова подключите рацию на странице «Рация»."
+
+#: FlashMap
+msgid "blank"
+msgstr "пусто"
+
+#. {0} = UsedFraction
+#: FlashMap
+msgid "{0:P0} used"
+msgstr "занято {0:P0}"
+
+#: FlashMap
+msgid "read only"
+msgstr "только чтение"
+
+#: FlashMap
+msgid "Open a backup or make one to see how full each area is."
+msgstr "Откройте или создайте резервную копию, чтобы увидеть заполнение каждой области."
+
+#: FlashMap
+msgid "What lives where in the 4 MB chip"
+msgstr "Распределение данных в микросхеме 4 МБ"
+
+#. {0} = S.LastImageName
+#: FlashMap
+msgid "Sector usage from: {0}"
+msgstr "Занятость секторов из: {0}"
+
+#: FlashMap
+msgid "(connect the radio or open a backup to look inside)"
+msgstr "(подключите рацию или откройте копию для просмотра)"
+
+#. {0} = n, {1} = from
+#: FlashMap
+msgid "first {0} bytes from the {1}\n\n"
+msgstr "первые {0} байт из {1}\n\n"
+
+#: FmStations
+msgid "Paste the AI's whole answer here."
+msgstr "Вставьте сюда полный ответ ИИ."
+
+#: FmStations
+msgid "Type the country and city or region first (e.g. London, UK)."
+msgstr "Сначала введите страну и город или регион (например, Лондон, Великобритания)."
+
+#. {0} = ns, {1} = np
+#: FmStations
+msgid "Found {0} stations and {1} programmes - Apply puts them into FM stations."
+msgstr "Найдено станций: {0}, передач: {1} — «Применить» добавит их в FM-станции."
+
+#: FmStations
+msgid "the AI's answer"
+msgstr "ответ ИИ"
+
+#: FmStations
+msgid "The FM broadcast list the radio apps show and tune"
+msgstr "Список FM-вещания, отображаемый и используемый приложениями рации"
+
+#. {0} = Stations.Count, {1} = _programs.Count, {2} = _lang, {3} = 8 + 32 * Stations.Count + (_programs.Count > 0 ? 16 + 48 ..., {4} = FmList.FileName, {5} = FmPrograms.FileName
+#: FmStations
+msgid "{0} stations, {1} programmes, language {2}, {3:N0} bytes on the radio (\"{4}\", \"{5}\", kept on this PC)"
+msgstr "Станций: {0}, передач: {1}, язык {2}, {3:N0} байт в рации (\"{4}\", \"{5}\", сохранено на ПК)"
+
+#: FmStations
+msgid "New station"
+msgstr "Новая станция"
+
+#: FmStations
+msgid "Clear all FM stations?"
+msgstr "Очистить все FM-станции?"
+
+#: FmStations
+msgid "No stations or programmes found. Lines: mhz,name,info / mhz,days,start,end,title,host,genre (docs/FM_IMPORT_FORMAT.md)"
+msgstr "Станции или передачи не найдены. Строки: mhz,name,info / mhz,days,start,end,title,host,genre (docs/FM_IMPORT_FORMAT.md)"
+
+#. {0} = l.Count, {1} = pl.Count, {2} = from
+#: FmStations
+msgid "{0} stations and {1} programmes from {2}. Replace the current list and guide with them? (Cancel adds them: same frequencies are updated.)"
+msgstr "Станций: {0}, передач: {1} из {2}. Заменить ими текущий список и программу передач? («Отмена» добавит их, совпадающие частоты обновятся.)"
+
+#. {0} = l.Count, {1} = pl.Count
+#: FmStations
+msgid "{0} stations and {1} programmes applied. Upload to the radio to use them."
+msgstr "Применено станций: {0}, передач: {1}. Загрузите их в рацию для использования."
+
+#: FmStations
+msgid "Import an FM file (.csv / .db / .zip)"
+msgstr "Импорт файла FM (.csv / .db / .zip)"
+
+#: FmStations
+msgid "the file"
+msgstr "файл"
+
+#: FmStations
+msgid "Not ready to share: "
+msgstr "Не готово к публикации: "
+
+#: FmStations
+msgid "Pick a preset country first."
+msgstr "Сначала выберите страну набора."
+
+#: FmStations
+msgid "No built-in stations for that country."
+msgstr "Для этой страны нет встроенных станций."
+
+#. {0} = got.Count, {1} = PresetCountry.Name
+#: FmStations
+msgid "{0} stations in the {1} preset. Replace the current list with them? (Cancel adds them to it.)"
+msgstr "Станций: {0} в наборе {1}. Заменить ими текущий список? («Отмена» добавит их.)"
+
+#. {0} = got.Count, {1} = PresetCountry.Name
+#: FmStations
+msgid "{0} FM stations loaded from the {1} preset."
+msgstr "Загружено FM-станций: {0} из набора {1}."
+
+#: FmStations
+msgid "Pick a country first."
+msgstr "Сначала выберите страну."
+
+#. {0} = where
+#: FmStations
+msgid "Downloading FM stations ({0})"
+msgstr "Загрузка FM-станций ({0})"
+
+#: FmStations
+msgid "No FM stations found on Wikidata for that selection (coverage varies by country)."
+msgstr "Для этого выбора FM-станции в Wikidata не найдены (охват зависит от страны)."
+
+#: FmStations
+msgid "Wikidata import"
+msgstr "Импорт Wikidata"
+
+#. {0} = got.Count
+#: FmStations
+msgid "{0} stations from Wikidata. Replace the current list with them? (Cancel adds them to it.)"
+msgstr "Станций из Wikidata: {0}. Заменить ими текущий список? («Отмена» добавит их.)"
+
+#. {0} = got.Count
+#: FmStations
+msgid "{0} FM stations imported from Wikidata."
+msgstr "Импортировано FM-станций из Wikidata: {0}."
+
+#: FmStations
+msgid "Export the FM stations and programme guide"
+msgstr "Экспорт FM-станций и программы передач"
+
+#: FmStations
+msgid "Reading the FM list"
+msgstr "Чтение списка FM"
+
+#: FmStations
+msgid "no FM list on the radio"
+msgstr "в рации нет списка FM"
+
+#: FmStations SharedData
+msgid "the radio"
+msgstr "рация"
+
+#. {0} = Stations.Count
+#: FmStations
+msgid "{0} FM stations"
+msgstr "FM-станций: {0}"
+
+#. {0} = _programs.Count
+#: FmStations
+msgid " and {0} programmes"
+msgstr " и передач: {0}"
+
+#. {0} = what
+#: FmStations
+msgid "Write {0} to disk0? The radio restarts."
+msgstr "Записать {0} в disk0? Рация перезапустится."
+
+#: FmStations
+msgid "Uploading the FM list"
+msgstr "Загрузка списка FM"
+
+#: FmStations
+msgid " uploaded"
+msgstr " загружено"
+
+#: FreqDb
+msgid "Band plan, digital modes, time signals, weather fax - shown on the radio"
+msgstr "Частотный план, цифровые режимы, сигналы точного времени, метеофакс — отображаются в рации"
+
+#. {0} = Entries.Count, {1} = cats, {2} = size, {3} = FreqDb.FileName
+#: FreqDb
+msgid "{0} entries, {1} categories, {2:N0} bytes on the radio (\"{3}\", kept on this PC)"
+msgstr "Записей: {0}, категорий: {1}, {2:N0} байт в рации (\"{3}\", хранится на ПК)"
+
+#: FreqDb
+msgid "Replace the list with the built-in one (band plan, digital modes, time signals, weather fax)?"
+msgstr "Заменить список встроенным (частотный план, цифровые режимы, сигналы времени, метеофакс)?"
+
+#: FreqDb
+msgid "Import a frequency list (.csv / .fdb)"
+msgstr "Импорт списка частот (.csv / .fdb)"
+
+#: FreqDb
+msgid "No entries in that file. CSV lines: start_mhz,end_mhz,category,mode"
+msgstr "В файле нет записей. Строки CSV: start_mhz,end_mhz,category,mode"
+
+#: FreqDb
+msgid "Import"
+msgstr "Импорт"
+
+#. {0} = l.Count
+#: FreqDb
+msgid "{0} entries. Replace the current list with them? (Cancel adds them to it.)"
+msgstr "Записей: {0}. Заменить ими текущий список? («Отмена» добавит их.)"
+
+#. {0} = l.Count
+#: FreqDb
+msgid "{0} entries imported."
+msgstr "Импортировано записей: {0}."
+
+#: FreqDb
+msgid "Export the frequency list"
+msgstr "Экспорт списка частот"
+
+#: FreqDb
+msgid "Reading the frequency DB"
+msgstr "Чтение базы частот"
+
+#: FreqDb
+msgid "no frequency DB on the radio"
+msgstr "в рации нет базы частот"
+
+#. {0} = got.Count, {1} = f.Name
+#: FreqDb
+msgid "{0} entries read ({1})"
+msgstr "Считано записей: {0} ({1})"
+
+#. {0} = Entries.Count, {1} = data.Length, {2} = FreqDb.FileName
+#: FreqDb
+msgid "Write {0} entries ({1:N0} bytes) to disk0 as {2}? The radio restarts."
+msgstr "Записать {0} записей ({1:N0} байт) в disk0 как {2}? Рация перезапустится."
+
+#: FreqDb
+msgid "Uploading the frequency DB"
+msgstr "Загрузка базы частот"
+
+#. {0} = Entries.Count, {1} = FreqDb.FileName
+#: FreqDb
+msgid "{0} entries uploaded ({1})"
+msgstr "Загружено записей: {0} ({1})"
+
+#: HamClock
+msgid "Internet data for the HamClock app on the radio"
+msgstr "Данные из интернета для HamClock в рации"
+
+#: HamClock
+msgid "Stopped. Start the relay with the radio on the programming cable."
+msgstr "Остановлено. Запустите канал данных с подключённой по кабелю рацией."
+
+#: HamClock
+msgid "not loaded yet (with the first DX request)"
+msgstr "ещё не загружено (при первом запросе DX)"
+
+#: HamClock
+msgid "The protocol (text lines with a checksum, the same for the cable and Bluetooth) is in CECDockerApp/apps_all/ham/hamclock/PROTOCOL.md. An ESP32 on the radio's Bluetooth port can be the relay later: HamClock's SETUP > LINK > Relay link = Bluetooth."
+msgstr "Протокол (текстовые строки с контрольной суммой, одинаковые для кабеля и Bluetooth) описан в CECDockerApp/apps_all/ham/hamclock/PROTOCOL.md. ESP32 на Bluetooth-порту рации в будущем сможет служить ретранслятором данных: HamClock SETUP > LINK > Relay link = Bluetooth."
+
+#. {0} = n.Sfi, {1} = n.Ssn, {2} = n.A ?? "-", {3} = n.Kp, {4} = n.Xray, {5} = n.Wind, {6} = n.Bz, {7} = n.Geomag, {8} = n.Noise
+#: HamClock
+msgid "SFI {0}   SSN {1}   A {2}   Kp {3:0.0}   X-ray {4}   wind {5} km/s   Bz {6:0.0} nT   {7}   noise {8}"
+msgstr "SFI {0}   SSN {1}   A {2}   Kp {3:0.0}   рентген {4}   ветер {5} км/с   Bz {6:0.0} нТл   {7}   шум {8}"
+
+#: HamClock
+msgid "   (day / night)"
+msgstr "   (день / ночь)"
+
+#. {0} = n.Dx?.ToString() ?? "-", {1} = n.Pota?.ToString() ?? "-", {2} = n.Contests?.ToString() ?? "-", {3} = n.News?.ToString() ?? "-"
+#: HamClock
+msgid "DX spots {0}   POTA {1}   contests {2}   news {3}"
+msgstr "DX-споты {0}   POTA {1}   соревнования {2}   новости {3}"
+
+#. {0} = (_relay.Live ? L.T("live") : L.T("waiting")), {1} = _relay.RadioCall, {2} = _relay.RadioGrid, {3} = _relay.Requests, {4} = _relay.LinesIn, {5} = _relay.LinesOut
+#: HamClock
+msgid "{0}   radio {1} {2}   requests {3}   lines in {4} / out {5}"
+msgstr "{0}   рация {1} {2}   запросов {3}   строк вх. {4} / исх. {5}"
+
+#: HamClock
+msgid "live"
+msgstr "активно"
+
+#: HamClock
+msgid "waiting"
+msgstr "ожидание"
+
+#: HamClock
+msgid "Good"
+msgstr "Хорошо"
+
+#: HamClock
+msgid "Fair"
+msgstr "Средне"
+
+#: HamClock
+msgid "Poor"
+msgstr "Плохо"
+
+#: HamClock
+msgid "Starting HamClock on the radio…"
+msgstr "Запуск HamClock в рации…"
+
+#: HamClock
+msgid "The app HamClock is not installed on the radio (page Apps: hamclock.cpk)."
+msgstr "Приложение HamClock не установлено в рации (страница «Приложения»: hamclock.cpk)."
+
+#: HamClock
+msgid "The radio did not start HamClock."
+msgstr "Рация не запустила HamClock."
+
+#: HamClock
+msgid "Opening the port: HamClock must be running with its link open (V/M on the radio)…"
+msgstr "Открытие порта: HamClock должен быть запущен с открытым каналом связи (V/M на рации)…"
+
+#: HamClock
+msgid "Connect to the radio first (page Radio), or choose its port there."
+msgstr "Сначала подключите рацию (страница «Рация») или выберите там порт."
+
+#: HamClock
+msgid "Stopped: HamClock keeps running on the radio with the data it got; the cable is CAT again."
+msgstr "Остановлено: HamClock продолжит работу в рации с полученными данными; кабель снова работает в режиме CAT."
+
+#: HamClock
+msgid "Stopped."
+msgstr "Остановлено."
+
+#: HamClock Monitor PcAudio Remote
+msgid "Stopped: "
+msgstr "Остановлено: "
+
+#: HamClock
+msgid "Relaying: HamClock asks, the Manager fetches and answers."
+msgstr "Ретрансляция: HamClock запрашивает, Manager получает данные и отвечает."
+
+#: HamClock
+msgid "Waiting for HamClock (HELLO)…"
+msgstr "Ожидание HamClock (HELLO)…"
+
+#: Main
+msgid "Reading the radio"
+msgstr "Чтение рации"
+
+#. {0} = r.DisplayIdent, {1} = i + 1, {2} = reads.Count
+#: Main
+msgid "{0}  ·  step {1} of {2}"
+msgstr "{0}  ·  шаг {1} из {2}"
+
+#: Maps
+msgid "Maps"
+msgstr "Карты"
+
+#: Maps
+msgid "Make your own detailed maps for the apps: pick an area, the detail and the layers"
+msgstr "Создавайте свои подробные карты для приложений: выберите область, детализацию и слои"
+
+#: Maps
+msgid "Coastline 1:50m (smaller)"
+msgstr "Береговая линия 1:50m (меньше)"
+
+#: Maps
+msgid "Coastline 1:10m (finest)"
+msgstr "Береговая линия 1:10m (максимальная детализация)"
+
+#: Maps
+msgid "Drag with the left mouse button on the map to select an area (wheel: zoom, right drag: move)."
+msgstr "Выделите область на карте левой кнопкой мыши (колесо — масштаб, правая кнопка — перемещение)."
+
+#: Maps
+msgid "Select an area."
+msgstr "Выберите область."
+
+#: Maps
+msgid "Connect and read disk0 to see the maps on the radio."
+msgstr "Подключите рацию и считайте disk0 для просмотра карт."
+
+#: Maps
+msgid "Natural Earth"
+msgstr "Natural Earth"
+
+#. {0} = UserMap.OsmLimit(c.Layer)
+#: Maps
+msgid "OpenStreetMap, areas up to {0:0.#} sq. degrees"
+msgstr "OpenStreetMap, области до {0:0.#} кв. градусов"
+
+#: Maps
+msgid "OpenStreetMap"
+msgstr "OpenStreetMap"
+
+#: Maps
+msgid "Natural Earth (area too large for OpenStreetMap)"
+msgstr "Natural Earth (область слишком велика для OpenStreetMap)"
+
+#: Maps
+msgid "Area {0:0.0000}..{1:0.0000}° N, {2:0.0000}..{3:0.0000}° E   ({4:0.#} x {5:0.#} km)"
+msgstr "Область {0:0.0000}..{1:0.0000}° N, {2:0.0000}..{3:0.0000}° E   ({4:0.#} x {5:0.#} км)"
+
+#: Maps
+msgid "Press Preview to get "
+msgstr "Нажмите «Предпросмотр», чтобы получить "
+
+#: Maps
+msgid " and see the size."
+msgstr " и увидеть размер."
+
+#: Maps
+msgid "Working out the size ..."
+msgstr "Расчёт размера ..."
+
+#: Maps
+msgid "Could not build: "
+msgstr "Не удалось построить: "
+
+#: Maps
+msgid "Natural Earth "
+msgstr "Natural Earth "
+
+#: Maps
+msgid "no OpenStreetMap data"
+msgstr "нет данных OpenStreetMap"
+
+#: Maps
+msgid "Reading the map data ..."
+msgstr "Чтение данных карты ..."
+
+#. {0} = x.Items
+#: Maps
+msgid "{0:N0} names"
+msgstr "Названий: {0:N0}"
+
+#. {0} = x.Items, {1} = x.Points
+#: Maps
+msgid "{0:N0} lines, {1:N0} pts"
+msgstr "Линий: {0:N0}, точек: {1:N0}"
+
+#. {0} = Kb(r.Stored), {1} = Kb(r.Image.Length)
+#: Maps
+msgid "{0} on disk0 (compressed), {1} as read by the apps"
+msgstr "{0} на disk0 (сжато), {1} при чтении приложениями"
+
+#: Maps
+msgid "Connect to the radio to check the space on disk0 (400 KB, 548 KB with Dock 9+; shared with recordings)."
+msgstr "Подключите рацию для проверки места на disk0 (400 КБ, 548 КБ с Dock 9+; общее с записями)."
+
+#. {0} = free / 1024, {1} = file
+#: Maps
+msgid "Too big: disk0 has {0} KB for it ({1}). Pick a smaller area, a lower precision or fewer layers."
+msgstr "Слишком большая карта: на disk0 есть {0} КБ ({1}). Выберите меньшую область, меньшую детализацию или меньше слоёв."
+
+#. {0} = free / 1024, {1} = (free - need) / 1024, {2} = file
+#: Maps
+msgid "Fits: disk0 has {0} KB for it, {1} KB stay free.  File: {2}"
+msgstr "Помещается: disk0 имеет {0} КБ, останется свободно {1} КБ.  Файл: {2}"
+
+#: Maps
+msgid " (replaces the one on the radio)"
+msgstr " (заменяет имеющийся в рации)"
+
+#: Maps
+msgid "Select an area on the map first."
+msgstr "Сначала выделите область карты."
+
+#: Maps
+msgid "Tick at least one layer."
+msgstr "Отметьте хотя бы один слой."
+
+#: Maps
+msgid "Making the map"
+msgstr "Создание карты"
+
+#: Maps
+msgid "Building the map ..."
+msgstr "Построение карты ..."
+
+#: Maps
+msgid "Make a preview first."
+msgstr "Сначала создайте предпросмотр."
+
+#: Maps
+msgid "Save the map"
+msgstr "Сохранить карту"
+
+#: Maps
+msgid "Reading the maps on disk0"
+msgstr "Чтение карт из disk0"
+
+#: Maps
+msgid "   (header not read)"
+msgstr "   (заголовок не считан)"
+
+#. {0} = l!.FreeBytes / 1024, {1} = l.TotalBytes / 1024, {2} = rows.Count
+#: Maps
+msgid "disk0: {0} KB free of {1} KB   ·   {2} map(s) on the radio"
+msgstr "disk0: свободно {0} из {1} КБ   ·   карт в рации: {2}"
+
+#: Maps
+msgid "Write the map"
+msgstr "Записать карту"
+
+#. {0} = file, {1} = Kb(nf.Payload.Length), {2} = (old.Count > 0 ? L.T("\nThe map with this name on the rad...
+#: Maps
+msgid "Write {0} ({1}) to disk0?{2}\nThe radio restarts afterwards."
+msgstr "Записать {0} ({1}) в disk0?{2}\nЗатем рация перезапустится."
+
+#: Maps
+msgid "\nThe map with this name on the radio is replaced."
+msgstr "\nКарта с этим именем в рации будет заменена."
+
+#: Maps
+msgid "Writing the map to disk0"
+msgstr "Запись карты в disk0"
+
+#. {0} = file
+#: Maps
+msgid "Map written: {0}"
+msgstr "Карта записана: {0}"
+
+#: Maps
+msgid "Delete the map"
+msgstr "Удалить карту"
+
+#. {0} = m.File.Name
+#. {0} = f.Name
+#: Maps Tle
+msgid "Delete {0} from disk0?\nThe radio restarts afterwards."
+msgstr "Удалить {0} из disk0?\nЗатем рация перезапустится."
+
+#: Maps
+msgid "Deleting the map"
+msgstr "Удаление карты"
+
+#: Monitor
+msgid "PC Monitor"
+msgstr "PC Monitor"
+
+#: Monitor
+msgid "The radio as a small extra screen of the PC (a virtual monitor)"
+msgstr "Рация как небольшой дополнительный экран ПК (виртуальный монитор)"
+
+#: Monitor PcAudio
+msgid "Not connected."
+msgstr "Не подключено."
+
+#: Monitor
+msgid "1  Install the Virtual Display Driver (github.com/VirtualDrivers/Virtual-Display-Driver, the most used virtual monitor of Windows).\n2  Make sure it offers 640 x 480 (Virtual Driver Control, or C:\\VirtualDisplayDriver\\vdd_settings.xml, then restart the driver).\n3  Windows Settings > Display: pick the new display, 640 x 480, orientation Portrait, \"Extend these displays\" - a monitor of its own.\n4  Install the app PC Monitor (pcmon.cpk) on the radio, connect the programming cable, then Connect here.\nAny other monitor works too: it always fills the radio's 240 x 320 screen with its proportions kept - what does not fit the radio's 3:4 portrait shape is cut at the edges (a 16:9 monitor shows its centre). Windows dragged onto the virtual monitor show on the radio."
+msgstr "1  Установите Virtual Display Driver (github.com/VirtualDrivers/Virtual-Display-Driver, популярный виртуальный монитор Windows).\n2  Убедитесь, что доступно разрешение 640 x 480 (Virtual Driver Control или C:\\VirtualDisplayDriver\\vdd_settings.xml, затем перезапустите драйвер).\n3  Windows: Параметры > Дисплей: выберите новый дисплей, 640 x 480, книжную ориентацию, «Расширить эти экраны» — отдельный монитор.\n4  Установите приложение PC Monitor (pcmon.cpk) в рацию, подключите кабель программирования и нажмите «Подключить» здесь.\nПодойдёт любой монитор: он всегда заполняет экран рации 240 x 320 с сохранением пропорций — всё, что не помещается в портретный формат 3:4, обрезается по краям (у монитора 16:9 отображается центр). Окна, перемещённые на виртуальный монитор, отображаются в рации."
+
+#: Monitor
+msgid "No virtual monitor found: see the setup steps (any monitor can be used meanwhile)."
+msgstr "Виртуальный монитор не найден: см. шаги настройки (пока можно использовать любой монитор)."
+
+#: Monitor
+msgid "Stopping transfer…"
+msgstr "Остановка передачи…"
+
+#: Monitor PcAudio Remote
+msgid "Connect to the radio (Dock firmware) on the programming cable first."
+msgstr "Сначала подключите рацию с прошивкой Dock по кабелю программирования."
+
+#: Monitor
+msgid "Pick a monitor."
+msgstr "Выберите монитор."
+
+#: Monitor
+msgid "Starting PC Monitor on the radio…"
+msgstr "Запуск PC Monitor в рации…"
+
+#: Monitor PcAudio
+msgid "Disconnected: the radio is a radio again (CAT on the cable)."
+msgstr "Отключено: рация снова в обычном режиме (CAT по кабелю)."
+
+#: Monitor
+msgid "The app PC Monitor is not installed on the radio (page Apps: pcmon.cpk)."
+msgstr "Приложение PC Monitor не установлено в рации (страница «Приложения»: pcmon.cpk)."
+
+#: Monitor
+msgid "The radio did not start PC Monitor."
+msgstr "Рация не запустила PC Monitor."
+
+#: Monitor
+msgid "PC Monitor did not answer on the cable."
+msgstr "PC Monitor не ответил по кабелю."
+
+#. {0} = ms.Version, {1} = MonitorStream.MinVersion
+#: Monitor
+msgid "The PC Monitor app on the radio is too old (protocol {0}, needs {1}): install pcmon.cpk 1.4 from the Apps page."
+msgstr "Приложение PC Monitor в рации устарело (протокол {0}, требуется {1}): установите pcmon.cpk 1.4 на странице «Приложения»."
+
+#: Monitor PcAudio Remote
+msgid "The link was lost while changing the speed."
+msgstr "Связь потеряна при изменении скорости."
+
+#. {0} = mon, {1} = baud, {2} = (Fast && baud != 921600 ? L.T(" (921600 failed)") : "")
+#: Monitor
+msgid "Live: {0}  ->  RT-950 at {1} baud{2}"
+msgstr "Активно: {0}  ->  RT-950 на {1} бод{2}"
+
+#: Monitor
+msgid " (921600 failed)"
+msgstr " (921600 не удалось)"
+
+#. {0} = ms.Naks, {1} = ms.Timeouts
+#: Monitor
+msgid "   resent {0} + {1} (lost bytes)"
+msgstr "   повторно отправлено {0} + {1} (потерянные байты)"
+
+#. {0} = f / s, {1} = b / s / 1024, {2} = ms.Baud, {3} = ms.Frames, {4} = ms.BytesSent / 1024, {5} = lost
+#: Monitor
+msgid "{0:0.0} fps   {1:0.0} KB/s   {2} Bd   {3} frames   {4} KB in all{5}"
+msgstr "{0:0.0} кадр/с   {1:0.0} КБ/с   {2} бод   кадров {3}   всего {4} КБ{5}"
+
+#: Monitor
+msgid "Stopped: the radio left PC Monitor (EXIT). Baud restored."
+msgstr "Остановлено: рация вышла из PC Monitor (EXIT). Скорость восстановлена."
+
+#: Monitor
+msgid "PC Monitor stopped answering (link overflow or the app exited). Baud restored — try Connect again."
+msgstr "PC Monitor перестал отвечать (переполнение канала или выход из приложения). Скорость восстановлена — попробуйте подключиться снова."
+
+#. {0} = Name, {1} = Rate / 1000.0, {2} = (Codec == PcAudioStream.CodecIma ? "IMA ADPCM" : L.T("PCM..., {3} = BytesPerSecond / 1024.0
+#: PcAudio
+msgid "{0}  —  {1:0.#} kHz {2}, {3:0.0} KB/s"
+msgstr "{0}  —  {1:0.#} кГц {2}, {3:0.0} КБ/с"
+
+#: PcAudio
+msgid "PCM 8 bit"
+msgstr "PCM 8 бит"
+
+#: PcAudio
+msgid "PC Audio"
+msgstr "PC Audio"
+
+#: PcAudio
+msgid "The radio as a sound card of the PC: PC sound to the radio, the radio's audio to the PC"
+msgstr "Рация как звуковая карта ПК: звук ПК в рацию, звук рации на ПК"
+
+#: PcAudio
+msgid "1  Install the app PC Audio (pcaudio.cpk) on the radio and connect the programming cable.\n2  Source: a playback device (\"what it plays\" - whatever Windows plays there goes to the radio) or an input (a microphone, line in).\n   Tip: a virtual cable (VB-Audio Cable) as the source lets one program send to the radio while you keep hearing the PC.\n3  Radio audio to: a playback device where the radio's receiver audio is played (a virtual cable's input for a digital mode program).\n4  Quality: Standard (16 kHz) runs on 115200 Bd; High and Hi-Fi need the fast link (230400 Bd and up).\nON AIR from the PC works only after the radio allows it: App Settings > PC Audio > PC may key ON AIR (V/M on the radio always works).\nCAT while live (Dock 1.7, PC Audio 1.1): the COM port belongs to the Manager now, so programs reach the radio on TCP 127.0.0.1:4532 -\n   WSJT-X / JTDX / fldigi / logging programs: rig \"Hamlib NET rigctl\", network server 127.0.0.1:4532, PTT method CAT (PTT = ON AIR with the PC's audio).\n   Programs with FT-817 over TCP send raw FT-817 frames to the same port (told apart by the first byte)."
+msgstr "1  Установите приложение PC Audio (pcaudio.cpk) в рацию и подключите кабель программирования.\n2  Источник: устройство воспроизведения («воспроизведение» — всё, что Windows проигрывает на нём, поступает в рацию) или вход (микрофон, линейный вход).\n   Совет: виртуальный кабель (VB-Audio Cable) в качестве источника позволяет одной программе отправлять звук в рацию, пока вы слышите звук ПК.\n3  Звук рации на: устройство воспроизведения звука приёмника (вход виртуального кабеля для цифровых режимов).\n4  Качество: Standard (16 кГц) работает на 115200 бод; High и Hi-Fi требуют быстрого соединения (230400 бод и выше).\nПередача ON AIR с ПК работает только после разрешения в рации: App Settings > PC Audio > PC may key ON AIR (V/M на рации работает всегда).\nCAT при активном соединении (Dock 1.7, PC Audio 1.1): COM-порт теперь занят Manager, поэтому программы обращаются к рации по TCP 127.0.0.1:4532 -\n   WSJT-X / JTDX / fldigi / аппаратные журналы: трансивер «Hamlib NET rigctl», сетевой сервер 127.0.0.1:4532, PTT через CAT (PTT = ON AIR со звуком ПК).\n   Программы с FT-817 по TCP отправляют исходные кадры FT-817 на этот же порт (различаются по первому байту)."
+
+#: PcAudio
+msgid "No sound device found."
+msgstr "Звуковое устройство не найдено."
+
+#: PcAudio Remote
+msgid "Stopping…"
+msgstr "Остановка…"
+
+#: PcAudio
+msgid "The radio does not allow ON AIR from the PC: on the radio App Settings > PC Audio > PC may key ON AIR (or press V/M on the radio)."
+msgstr "Рация не разрешает ON AIR с ПК: в рации App Settings > PC Audio > PC may key ON AIR (или нажмите V/M на рации)."
+
+#: PcAudio
+msgid "Pick a sound source."
+msgstr "Выберите источник звука."
+
+#: PcAudio
+msgid "Starting PC Audio on the radio…"
+msgstr "Запуск PC Audio в рации…"
+
+#: PcAudio
+msgid "The app PC Audio is not installed on the radio (page Apps: pcaudio.cpk)."
+msgstr "Приложение PC Audio не установлено в рации (страница «Приложения»: pcaudio.cpk)."
+
+#: PcAudio
+msgid "The radio did not start PC Audio."
+msgstr "Рация не запустила PC Audio."
+
+#: PcAudio
+msgid "PC Audio did not answer on the cable."
+msgstr "PC Audio не ответил по кабелю."
+
+#: PcAudio
+msgid "PC Audio did not take the stream format."
+msgstr "PC Audio не принял формат потока."
+
+#: PcAudio
+msgid "The sound source could not be opened: "
+msgstr "Не удалось открыть источник звука: "
+
+#: PcAudio
+msgid "Radio audio output: "
+msgstr "Выход звука рации: "
+
+#: PcAudio
+msgid "The radio refused ON AIR from the PC (App Settings > PC Audio > PC may key ON AIR)."
+msgstr "Рация отклонила ON AIR с ПК (App Settings > PC Audio > PC may key ON AIR)."
+
+#: PcAudio
+msgid "The radio could not go ON AIR (TX band limits or busy)."
+msgstr "Рация не смогла выйти в эфир (ограничения диапазонов TX или занятость)."
+
+#. {0} = cat.Port
+#: PcAudio
+msgid ";  CAT on 127.0.0.1:{0}"
+msgstr ";  CAT на 127.0.0.1:{0}"
+
+#. {0} = CatPort, {1} = ex.Message
+#: PcAudio
+msgid "CAT port {0}: {1}"
+msgstr "Порт CAT {0}: {1}"
+
+#: PcAudio
+msgid ";  no CAT (PC Audio 1.1 and Dock 1.7 needed)"
+msgstr ";  нет CAT (требуются PC Audio 1.1 и Dock 1.7)"
+
+#. {0} = src.Name, {1} = qq.Rate / 1000.0, {2} = baud
+#: PcAudio
+msgid "Live: {0}  ->  RT-950, {1:0.#} kHz at {2} Bd"
+msgstr "Активно: {0}  ->  RT-950, {1:0.#} кГц на {2} бод"
+
+#. {0} = q.Name
+#: PcAudio
+msgid " ({0} needs a faster link)"
+msgstr " (для {0} требуется более быстрое соединение)"
+
+#. {0} = outDev.Name
+#: PcAudio
+msgid ";  radio audio -> {0}"
+msgstr ";  звук рации -> {0}"
+
+#. {0} = b / s / 1024, {1} = ps.Baud, {2} = ps.FramesSent, {3} = st.Fill * 1000 / Math.Max(1, ps.Rate), {4} = st.Underruns, {5} = st.Damaged, {6} = ps.UplinkFrames
+#: PcAudio
+msgid "{0:0.0} KB/s   {1} Bd   {2} frames   radio buffer {3} ms   underruns {4}   damaged {5}   radio audio {6} frames"
+msgstr "{0:0.0} КБ/с   {1} бод   кадров {2}   буфер рации {3} мс   опустошений {4}   повреждено {5}   кадров звука рации {6}"
+
+#. {0} = cat.Commands, {1} = cat.Clients
+#: PcAudio
+msgid "   CAT {0} commands, {1} client(s)"
+msgstr "   CAT: команд {0}, клиентов {1}"
+
+#: PcAudio
+msgid "Stopped: the radio left PC Audio (EXIT). Baud restored."
+msgstr "Остановлено: рация вышла из PC Audio (EXIT). Скорость восстановлена."
+
+#: Prefs
+msgid "Settings"
+msgstr "Настройки"
+
+#: Prefs
+msgid "AI assistant, emulator and apps folder"
+msgstr "ИИ-помощник, эмулятор и папка приложений"
+
+#: Prefs
+msgid "Automatic (the language of this PC)"
+msgstr "Автоматически (язык этого ПК)"
+
+#: Prefs
+msgid "The Manager's texts are in English. A translation is one text file (.po) in the language folder: no programming, see docs/TRANSLATING.md."
+msgstr "Тексты Manager на английском. Перевод — один текстовый файл (.po) в языковой папке, программирование не требуется, см. docs/TRANSLATING.md."
+
+#. {0} = c.Name, {1} = c.Texts.Count
+#: Prefs
+msgid "{0}: {1} texts translated; the others show in English."
+msgstr "{0}: переведено строк {1}; остальные отображаются по-английски."
+
+#. {0} = c.Translator
+#: Prefs
+msgid "Translation: {0}."
+msgstr "Перевод: {0}."
+
+#. {0} = c.Problems.Count, {1} = string.Join(" | ", c.Problems.Take(3))
+#: Prefs
+msgid "{0} texts are not used because their {{0}} places differ from the English text: {1}"
+msgstr "Не используется строк: {0}, поскольку их параметры {{0}} отличаются от английского текста: {1}"
+
+#: Prefs
+msgid "Choose a provider, paste its API key, load the models, pick one."
+msgstr "Выберите провайдера, вставьте ключ API, загрузите модели и выберите нужную."
+
+#: Prefs
+msgid "Not configured — set provider, key and model below."
+msgstr "Не настроено — задайте провайдера, ключ и модель ниже."
+
+#: Prefs
+msgid "Paste the API key first."
+msgstr "Сначала вставьте ключ API."
+
+#: Prefs
+msgid "No tool-capable chat model on this key."
+msgstr "Для этого ключа нет модели чата с поддержкой инструментов."
+
+#. {0} = l.Count, {1} = Model
+#: Prefs
+msgid "{0} models. Using {1}."
+msgstr "Моделей: {0}. Используется {1}."
+
+#: Prefs
+msgid "no tool-capable chat model on this API key"
+msgstr "для этого ключа API нет модели чата с поддержкой инструментов"
+
+#: Prefs
+msgid "Key removed from this PC."
+msgstr "Ключ удалён с ПК."
+
+#: Prefs
+msgid "Emulator firmware: "
+msgstr "Прошивка эмулятора: "
+
+#: Prefs
+msgid "Emulator firmware (newest Dock): "
+msgstr "Прошивка эмулятора (последний Dock): "
+
+#: Prefs
+msgid "Emulator firmware: none found"
+msgstr "Прошивка эмулятора: не найдена"
+
+#: Prefs
+msgid "missing"
+msgstr "отсутствует"
+
+#: Prefs
+msgid "Apps folder: none"
+msgstr "Папка приложений: нет"
+
+#: Prefs
+msgid "Apps folder: "
+msgstr "Папка приложений: "
+
+#: Prefs
+msgid "Apps folder (next to Manager): "
+msgstr "Папка приложений (рядом с Manager): "
+
+#. {0} = kind
+#: Prefs
+msgid "{0}: not found (set path or build EmulatorCS)"
+msgstr "{0}: не найдено (укажите путь или соберите EmulatorCS)"
+
+#. {0} = kind, {1} = path
+#: Prefs
+msgid "{0}: missing — {1}"
+msgstr "{0}: отсутствует — {1}"
+
+#: Prefs
+msgid "Firmware for the emulator (.BTF)"
+msgstr "Прошивка эмулятора (.BTF)"
+
+#: Prefs
+msgid "Emulator CLI (Rt950Cli.exe)"
+msgstr "CLI эмулятора (Rt950Cli.exe)"
+
+#: Prefs
+msgid "Emulator GUI (Rt950Emu.exe)"
+msgstr "GUI эмулятора (Rt950Emu.exe)"
+
+#: Prefs
+msgid "Apps catalogue folder (.cpk / .cap)"
+msgstr "Папка каталога приложений (.cpk / .cap)"
+
+#: Qso
+msgid "The contacts logged in the radio (FT8 / FT4, CW, the QSO Log key)"
+msgstr "Связи, записанные в журнал рации (FT8 / FT4, CW, кнопка QSO Log)"
+
+#: Qso
+msgid "Read the log from the radio."
+msgstr "Считайте журнал из рации."
+
+#: Qso
+msgid "Reading the QSO log"
+msgstr "Чтение журнала QSO"
+
+#: Qso
+msgid "The log is empty."
+msgstr "Журнал пуст."
+
+#. {0} = list.Count
+#: Qso
+msgid "{0} contacts"
+msgstr "Связей: {0}"
+
+#: Qso
+msgid "Export ADIF"
+msgstr "Экспорт ADIF"
+
+#: Qso
+msgid "The radio's log is empty."
+msgstr "Журнал рации пуст."
+
+#: Qso
+msgid "Save the QSO log (ADIF)"
+msgstr "Сохранить журнал QSO (ADIF)"
+
+#: Qso
+msgid "Clear the radio's log?"
+msgstr "Очистить журнал рации?"
+
+#. {0} = _list.Count, {1} = n
+#: Qso
+msgid "{0} contacts are saved in {1}. Clear them in the radio so it has room for new ones?"
+msgstr "Связей сохранено: {0} в {1}. Удалить их из рации, чтобы освободить место для новых?"
+
+#: Qso
+msgid "Clear the radio's log"
+msgstr "Очистить журнал рации"
+
+#: Qso
+msgid "Keep them"
+msgstr "Оставить"
+
+#: Qso
+msgid "Saved and cleared: the radio's log is empty."
+msgstr "Сохранено и очищено: журнал рации пуст."
+
+#: Qso
+msgid "The radio's log is cleared."
+msgstr "Журнал рации очищен."
+
+#: Qso
+msgid "The radio did not clear its log (firmware before 2026-12-02?)."
+msgstr "Рация не очистила журнал (прошивка до 2026-12-02?)."
+
+#: Qso
+msgid "Export CSV"
+msgstr "Экспорт CSV"
+
+#: Recordings
+msgid "Disk0"
+msgstr "Disk0"
+
+#: Recordings
+msgid "Files in the radio: recordings, ROMs, app data"
+msgstr "Файлы в рации: записи, ROM, данные приложений"
+
+#: Recordings
+msgid "Read disk0 from the radio."
+msgstr "Считайте disk0 из рации."
+
+#: Recordings
+msgid "Writing the folder list"
+msgstr "Запись списка папок"
+
+#: Recordings
+msgid "Read disk0 first."
+msgstr "Сначала считайте disk0."
+
+#: Recordings
+msgid "Folder names: 1-11 characters a-z 0-9 _ -"
+msgstr "Имена папок: 1-11 символов a-z 0-9 _ -"
+
+#. {0} = d
+#: Recordings
+msgid "{0} exists."
+msgstr "{0} уже существует."
+
+#. {0} = MaxFolders
+#: Recordings
+msgid "disk0 holds at most {0} folders."
+msgstr "disk0 вмещает не более {0} папок."
+
+#. {0} = d
+#: Recordings
+msgid "{0} is not empty: delete its files first."
+msgstr "{0} не пуста: сначала удалите её файлы."
+
+#. {0} = d
+#: Recordings
+msgid "Delete the empty folder {0}?"
+msgstr "Удалить пустую папку {0}?"
+
+#. {0} = (l.TotalBytes - l.FreeBytes) / 1024, {1} = l.TotalBytes / 1024, {2} = l.FreeBytes / 1024
+#: Recordings
+msgid "{0} KB used of {1} KB  ·  {2} KB free"
+msgstr "Занято {0} из {1} КБ  ·  свободно {2} КБ"
+
+#. {0} = l.FreeBytes / 1024, {1} = Session.FormatSpan(sec24)
+#: Recordings
+msgid "No files. {0} KB free (about {1} of speech at 24 kbit/s)."
+msgstr "Нет файлов. Свободно {0} КБ (около {1} речи при 24 кбит/с)."
+
+#. {0} = l.Files.Count, {1} = l.FreeBytes / 1024, {2} = Session.FormatSpan(sec24)
+#: Recordings
+msgid "{0} files  ·  {1} KB free  ·  about {2} more speech at 24 kbit/s"
+msgstr "Файлов: {0}  ·  свободно {1} КБ  ·  ещё около {2} речи при 24 кбит/с"
+
+#. {0} = f.Name
+#. {0} = g.Name
+#: Recordings Settings SharedData
+msgid "Reading {0}"
+msgstr "Чтение {0}"
+
+#: Recordings
+msgid "This file is not audio."
+msgstr "Это не звуковой файл."
+
+#: Recordings
+msgid "Save as WAV"
+msgstr "Сохранить как WAV"
+
+#: Recordings
+msgid "Save the recording"
+msgstr "Сохранить запись"
+
+#: Recordings
+msgid "Import WAV / MP3 / recordings"
+msgstr "Импорт WAV / MP3 / записей"
+
+#. {0} = need / 1024, {1} = _list.FreeBytes / 1024
+#: Recordings
+msgid "The files need {0} KB, disk0 has {1} KB free. Delete recordings first or choose a lower bit rate."
+msgstr "Файлам нужно {0} КБ, на disk0 свободно {1} КБ. Сначала удалите записи или выберите меньший битрейт."
+
+#. {0} = what
+#: Recordings
+msgid "Write {0} to the radio?\nThe radio restarts afterwards."
+msgstr "Записать {0} в рацию?\nЗатем рация перезапустится."
+
+#: Recordings SharedData
+msgid "Writing to disk0"
+msgstr "Запись в disk0"
+
+#: Recordings
+msgid "Upload files to disk0"
+msgstr "Загрузить файлы в disk0"
+
+#. {0} = pf.Name
+#: Recordings
+msgid "{0} is empty."
+msgstr "{0} пуст."
+
+#. {0} = pf.Name, {1} = nm
+#: Recordings
+msgid "{0}: another file would get the same name ({1})."
+msgstr "{0}: другой файл получит то же имя ({1})."
+
+#. {0} = pf.Name
+#: Recordings
+msgid "{0} is not a CFNT font (make one with sdk/tools/mkfontpack.py)."
+msgstr "{0} не является шрифтом CFNT (создайте его с помощью sdk/tools/mkfontpack.py)."
+
+#. {0} = pf.Name
+#: Recordings
+msgid "{0} does not compress: stored as it is."
+msgstr "{0} не сжимается: сохранён без сжатия."
+
+#: Recordings
+msgid "PeanutGB cannot use these .gb files"
+msgstr "PeanutGB не поддерживает эти файлы .gb"
+
+#. {0} = need / 1024, {1} = free / 1024
+#: Recordings
+msgid "The files need {0} KB, disk0 has {1} KB free. Delete files first."
+msgstr "Файлам нужно {0} КБ, на disk0 свободно {1} КБ. Сначала удалите файлы."
+
+#. {0} = a.Name, {1} = (a.Payload.Length + 1023) / 1024
+#: Recordings
+msgid "{0} ({1} KB, compressed)"
+msgstr "{0} ({1} КБ, сжато)"
+
+#. {0} = string.Join(", ", replace.Select(f => f.Name))
+#: Recordings
+msgid "\n{0} will be replaced."
+msgstr "\n{0} будет заменён."
+
+#: Recordings
+msgid "Save the SSTV picture"
+msgstr "Сохранить изображение SSTV"
+
+#: Recordings
+msgid "Save the file"
+msgstr "Сохранить файл"
+
+#. {0} = files.Count, {1} = string.Join(", ", files.Take(5).Select(x => x.Name)), {2} = (files.Count > 5 ? ", …" : "")
+#: Recordings
+msgid "{0} files ({1}{2})"
+msgstr "Файлов: {0} ({1}{2})"
+
+#. {0} = what
+#: Recordings
+msgid "Delete {0} from the radio?"
+msgstr "Удалить {0} из рации?"
+
+#: Recordings
+msgid "The radio restarts afterwards."
+msgstr "Затем рация перезапустится."
+
+#: Remote
+msgid "Remote"
+msgstr "Удалённое управление"
+
+#: Remote
+msgid "Web transceiver: the radio from a PC or smartphone browser on the network"
+msgstr "Веб-трансивер: управление рацией из браузера ПК или смартфона в сети"
+
+#: Remote
+msgid "Not running."
+msgstr "Не запущено."
+
+#: Remote
+msgid "1  Install the app CEC Remote (remote.cpk) on the radio, connect the programming cable and this Manager.\n2  Start: the Manager starts CEC Remote on the radio and its web server on this PC.\n3  Open one of the addresses below on a PC or a smartphone in the same network (Wi-Fi). A PC and a phone get their own layouts.\n4  The receiver audio plays in the browser (press Start there). PTT needs the browser's microphone: browsers allow it only on HTTPS or on this PC (localhost) -\n   on a phone open the https:// address and accept the certificate once (it is made by this Manager for your network).\n5  Windows may ask to allow the Manager through its firewall (private networks) the first time.\nTX from the web works when \"Allow TX from the web\" is on here and the radio allows it: App Settings > CEC Remote > Remote may transmit. The radio's TX band limits and time-out apply."
+msgstr "1  Установите приложение CEC Remote (remote.cpk) в рацию, подключите кабель программирования и Manager.\n2  Запуск: Manager запускает CEC Remote в рации и свой веб-сервер на ПК.\n3  Откройте один из адресов ниже в браузере ПК или смартфона в той же сети (Wi-Fi). У ПК и телефона свои интерфейсы.\n4  Звук приёмника воспроизводится в браузере (нажмите Start). PTT использует микрофон браузера: браузеры разрешают его только по HTTPS или на этом ПК (localhost) -\n   на телефоне откройте адрес https:// и однократно примите сертификат (Manager создаёт его для вашей сети).\n5  Windows при первом запуске может попросить разрешить Manager доступ через брандмауэр (частные сети).\nПередача из браузера работает, когда здесь включено «Разрешить TX из браузера», а в рации разрешено App Settings > CEC Remote > Remote may transmit. Действуют ограничения диапазонов TX и таймер передачи рации."
+
+#: Remote
+msgid "Starting CEC Remote on the radio…"
+msgstr "Запуск CEC Remote в рации…"
+
+#: Remote
+msgid "Stopped: the radio is a radio again (CAT on the cable)."
+msgstr "Остановлено: рация снова в обычном режиме (CAT по кабелю)."
+
+#: Remote
+msgid "The app CEC Remote is not installed on the radio (page Apps: remote.cpk)."
+msgstr "Приложение CEC Remote не установлено в рации (страница «Приложения»: remote.cpk)."
+
+#: Remote
+msgid "The radio did not start CEC Remote."
+msgstr "Рация не запустила CEC Remote."
+
+#: Remote
+msgid "CEC Remote did not answer on the cable."
+msgstr "CEC Remote не ответил по кабелю."
+
+#: Remote
+msgid "CEC Remote did not take the TX audio format."
+msgstr "CEC Remote не принял формат звука TX."
+
+#. {0} = ex.Message
+#: Remote
+msgid "CAT port: {0}"
+msgstr "Порт CAT: {0}"
+
+#. {0} = baud, {1} = web.Port
+#: Remote
+msgid "Live: CEC Remote at {0} Bd, web server on port {1}"
+msgstr "Активно: CEC Remote на {0} бод, веб-сервер на порту {1}"
+
+#. {0} = web.TlsPort
+#: Remote
+msgid " and HTTPS {0}"
+msgstr " и HTTPS {0}"
+
+#: Remote
+msgid " (no HTTPS certificate)"
+msgstr " (нет сертификата HTTPS)"
+
+#. {0} = cat.Port
+#: Remote
+msgid ", CAT on 127.0.0.1:{0}"
+msgstr ", CAT на 127.0.0.1:{0}"
+
+#: Remote
+msgid "  -  TX from the web off"
+msgstr "  -  TX из браузера выкл."
+
+#. {0} = baud, {1} = ps.Caps
+#: Remote
+msgid "live at {0} Bd, caps {1:X2}"
+msgstr "активно на {0} бод, возможности {1:X2}"
+
+#. {0} = web.Clients, {1} = b / s / 1024, {2} = br.StateFrames, {3} = br.ScopeRows, {4} = ps.UplinkFrames, {5} = br.Commands, {6} = ps.CatFrames
+#: Remote
+msgid "{0} browser(s)   radio -> PC {1:0.0} KB/s   state {2}   scope rows {3}   audio {4} frames   commands {5}   CAT {6}"
+msgstr "Браузеров {0}   рация -> ПК {1:0.0} КБ/с   состояние {2}   строк спектра {3}   кадров звука {4}   команд {5}   CAT {6}"
+
+#: Remote
+msgid "Stopped: the radio left CEC Remote (EXIT)."
+msgstr "Остановлено: рация вышла из CEC Remote (EXIT)."
+
+#: Repeaters
+msgid "Repeaters & places"
+msgstr "Репитеры и места"
+
+#: Repeaters
+msgid "Repeater list and places for the Dock (repeater mode, alerts, maps)"
+msgstr "Список репитеров и мест для Dock (репитерный режим, оповещения, карты)"
+
+#. {0} = Repeaters.Count, {1} = Places.Count
+#: Repeaters
+msgid "{0} repeaters, {1} places (kept on this PC)."
+msgstr "Репитеров: {0}, мест: {1} (хранятся на ПК)."
+
+#: Repeaters
+msgid "Import repeaters (CSV)"
+msgstr "Импорт репитеров (CSV)"
+
+#: Repeaters
+msgid "No repeaters in that file. Columns: "
+msgstr "В файле нет репитеров. Столбцы: "
+
+#. {0} = l.Count
+#: Repeaters
+msgid "{0} repeaters imported."
+msgstr "Импортировано репитеров: {0}."
+
+#: Repeaters
+msgid "Export repeaters"
+msgstr "Экспорт репитеров"
+
+#: Repeaters
+msgid "Import places (CSV)"
+msgstr "Импорт мест (CSV)"
+
+#: Repeaters
+msgid "No places in that file. Columns: "
+msgstr "В файле нет мест. Столбцы: "
+
+#. {0} = l.Count
+#: Repeaters
+msgid "{0} places imported."
+msgstr "Импортировано мест: {0}."
+
+#: Repeaters
+msgid "Export places"
+msgstr "Экспорт мест"
+
+#: Repeaters
+msgid "Nothing to upload."
+msgstr "Нечего загружать."
+
+#. {0} = Repeaters.Count, {1} = Places.Count
+#: Repeaters
+msgid "Write {0} repeaters and {1} places to disk0? The radio restarts."
+msgstr "Записать {0} репитеров и {1} мест в disk0? Рация перезапустится."
+
+#: Repeaters
+msgid "Uploading repeaters and places"
+msgstr "Загрузка репитеров и мест"
+
+#. {0} = Repeaters.Count, {1} = Places.Count
+#: Repeaters
+msgid "{0} repeaters, {1} places uploaded"
+msgstr "Загружено репитеров: {0}, мест: {1}"
+
+#. {0} = t.MaxLen
+#: Settings
+msgid "up to {0} characters"
+msgstr "до {0} символов"
+
+#: Settings
+msgid "Read the radio's TX bands first."
+msgstr "Сначала считайте диапазоны TX из рации."
+
+#: Settings
+msgid "Nothing painted: Apply gives the radio its factory TX limits back."
+msgstr "Ничего не закрашено: «Применить» вернёт заводские ограничения TX."
+
+#: Settings
+msgid "No TX anywhere."
+msgstr "TX запрещён везде."
+
+#. {0} = Ranges.Count, {1} = TxBands.MaxRanges
+#: Settings
+msgid "{0} of {1} ranges: "
+msgstr "{0} из {1} диапазонов: "
+
+#: Settings
+msgid "Connect to the radio: every setting of its menu is here, grouped as on the radio."
+msgstr "Подключите рацию: здесь доступны все настройки её меню, сгруппированные как в рации."
+
+#: Settings
+msgid "PC link & FT8"
+msgstr "Связь с ПК и FT8"
+
+#: Settings
+msgid "Only here: the CAT link and the FT8 / FT4 station (the radio's menu does not have them)"
+msgstr "Только здесь: связь CAT и данные станции FT8 / FT4 (в меню рации их нет)"
+
+#: Settings
+msgid "Where the radio may transmit: paint the bands on the map"
+msgstr "Где рация может передавать: выделите диапазоны на карте"
+
+#: Settings
+msgid "Radio setup"
+msgstr "Настройки рации"
+
+#: Settings
+msgid "Every radio setting, the TX bands, CAT and FT8"
+msgstr "Все настройки рации, диапазоны TX, CAT и FT8"
+
+#: Settings
+msgid "Reading the radio's settings ..."
+msgstr "Чтение настроек рации ..."
+
+#: Settings
+msgid "The radio's menu"
+msgstr "Меню рации"
+
+#. {0} = names.Count
+#: Settings
+msgid "{0} groups of the radio's menu. A change is made on the radio at once (saved, as chosen on the radio)."
+msgstr "Групп меню рации: {0}. Изменение сразу применяется в рации (сохраняется, как при выборе в самой рации)."
+
+#. {0} = n
+#: Settings
+msgid "{0} settings"
+msgstr "Настроек: {0}"
+
+#. {0} = it.Name
+#: Settings
+msgid "The radio refused {0}."
+msgstr "Рация отклонила {0}."
+
+#. {0} = it.Name
+#: Settings
+msgid "The radio refused '{0}' (check the value; editors need Dock 1.5)."
+msgstr "Рация отклонила «{0}» (проверьте значение; для редакторов требуется Dock 1.5)."
+
+#. {0} = it.Name
+#: Settings
+msgid "Open '{0}' on the radio? Its screen shows on the radio's display; finish it there."
+msgstr "Открыть «{0}» в рации? Экран появится на дисплее рации; завершите действие там."
+
+#. {0} = it.Name
+#: Settings
+msgid "'{0}' is open on the radio."
+msgstr "«{0}» открыто в рации."
+
+#. {0} = it.Name
+#: Settings
+msgid "The radio could not open '{0}' now (an app running, transmitting, or a Dock before 1.5)."
+msgstr "Рация не смогла открыть «{0}» сейчас (запущено приложение, идёт передача или версия Dock до 1.5)."
+
+#: Settings
+msgid "No answer from the radio."
+msgstr "Нет ответа от рации."
+
+#: Settings
+msgid "Writing settings"
+msgstr "Запись настроек"
+
+#. {0} = i
+#: Settings
+msgid "write failed at byte {0}"
+msgstr "ошибка записи на байте {0}"
+
+#: Settings
+msgid "save failed"
+msgstr "ошибка сохранения"
+
+#. {0} = n
+#: Settings
+msgid "{0} values written and saved"
+msgstr "Записано и сохранено значений: {0}"
+
+#: Settings
+msgid "Cable speed changed"
+msgstr "Скорость кабеля изменена"
+
+#. {0} = Xset.CatBauds[x.CableBaud]
+#: Settings
+msgid "The cable now runs at {0} baud. Disconnect and connect again with that speed."
+msgstr "Кабель теперь работает на {0} бод. Отключитесь и подключитесь снова с этой скоростью."
+
+#: Settings
+msgid "Type two frequencies in MHz, the lower first (e.g. 144 and 148)."
+msgstr "Введите две частоты в МГц, меньшую первой (например, 144 и 148)."
+
+#: Settings
+msgid "The radio transmits between 15 and 1400 MHz."
+msgstr "Рация передаёт в пределах 15–1400 МГц."
+
+#. {0} = TxBands.MaxRanges, {1} = l.Count
+#: Settings
+msgid "The radio keeps at most {0} TX ranges ({1} painted): join or erase some."
+msgstr "Рация хранит не более {0} диапазонов TX (выделено {1}): объедините или сотрите некоторые."
+
+#: Settings
+msgid "Let the radio use its factory TX limits again?"
+msgstr "Вернуть заводские ограничения TX рации?"
+
+#: Settings
+msgid "Block TX everywhere?"
+msgstr "Запретить передачу везде?"
+
+#. {0} = TxBands.Format(l)
+#: Settings
+msgid "Transmit in: {0}?"
+msgstr "Разрешить передачу: {0}?"
+
+#: Settings
+msgid "Setting the TX bands"
+msgstr "Установка диапазонов TX"
+
+#: Settings
+msgid "TX bands set"
+msgstr "Диапазоны TX установлены"
+
+#: Settings
+msgid "In the radio: "
+msgstr "В рации: "
+
+#: Settings
+msgid "the factory TX limits."
+msgstr "заводские ограничения TX."
+
+#: SharedData
+msgid "FM lists, satellites, shortwave stations, maps shared on the App Store"
+msgstr "Списки FM, спутники, КВ-станции и карты, опубликованные в App Store"
+
+#: SharedData
+msgid "Press Refresh to load the shared data."
+msgstr "Нажмите «Обновить», чтобы загрузить общие данные."
+
+#. {0} = r.Category, {1} = r.Region, {2} = r.D.Name, {3} = r.Size, {4} = r.D.Target, {5} = (r.D.Compress ? L.T(" (stored LZ4 compressed)"): ""), {6} = r.D.Uploader, {7} = (r.D.By.Length > 0 && r.D.By != r.D.Owner ? L.F($" (entry..., {8} = r.Updated, {9} = r.D.Sha256
+#: SharedData
+msgid "Category {0}  ·  region {1}  ·  file {2} ({3})\nGoes to disk0 {4}{5}\nShared by @{6}{7}  ·  {8}\nSHA-256 {9}"
+msgstr "Категория {0}  ·  регион {1}  ·  файл {2} ({3})\nВ disk0 {4}{5}\nОпубликовано @{6}{7}  ·  {8}\nSHA-256 {9}"
+
+#: SharedData
+msgid " (stored LZ4 compressed)"
+msgstr " (хранится сжатым LZ4)"
+
+#. {0} = r.D.Owner
+#: SharedData
+msgid " (entry of @{0})"
+msgstr " (запись @{0})"
+
+#. {0} = r.D.Version, {1} = r.D.Notes
+#: SharedData
+msgid "\nNew in {0}: {1}"
+msgstr "\nНовое в {0}: {1}"
+
+#: SharedData
+msgid "Loading the shared data …"
+msgstr "Загрузка общих данных …"
+
+#: SharedData
+msgid "Nothing shared yet. Share a file below!"
+msgstr "Пока ничего не опубликовано. Поделитесь файлом ниже!"
+
+#. {0} = _all.Count, {1} = StoreClient.Url
+#: SharedData
+msgid "{0} shared files on the App Store  ·  {1}"
+msgstr "Общих файлов в App Store: {0}  ·  {1}"
+
+#. {0} = ex.Message
+#: SharedData
+msgid "The App Store could not be reached ({0}). Check the internet connection, then press Refresh."
+msgstr "Не удалось связаться с App Store ({0}). Проверьте подключение к интернету и нажмите «Обновить»."
+
+#: SharedData
+msgid "Pick a file in the list."
+msgstr "Выберите файл в списке."
+
+#: SharedData
+msgid "Connect the radio (CEC Dock firmware) to write it into disk0."
+msgstr "Подключите рацию с прошивкой CEC Dock для записи в disk0."
+
+#: SharedData
+msgid "Read disk0 to choose where it goes."
+msgstr "Считайте disk0, чтобы выбрать место записи."
+
+#: SharedData
+msgid "Choose the disk0 file to overwrite."
+msgstr "Выберите файл disk0 для перезаписи."
+
+#: SharedData
+msgid "Nothing on the radio is replaced."
+msgstr "В рации ничего не заменяется."
+
+#: SharedData
+msgid "Replaces "
+msgstr "Заменяет "
+
+#: SharedData
+msgid " - backed up to the PC first."
+msgstr " — сначала сохраняется копия на ПК."
+
+#. {0} = string.Join(" + ", p.All.Select(f => f.Name)), {1} = (r.D.Compress ? " (LZ4)" : ""), {2} = r.Size, {3} = rep
+#: SharedData
+msgid "→ disk0 {0}{1}, {2}.  {3}"
+msgstr "→ disk0 {0}{1}, {2}.  {3}"
+
+#. {0} = _list.FreeBytes / 1024
+#: SharedData
+msgid "\ndisk0: {0} KB free."
+msgstr "\ndisk0: свободно {0} КБ."
+
+#: SharedData
+msgid "Save the shared file"
+msgstr "Сохранить общий файл"
+
+#: SharedData
+msgid "Cannot write"
+msgstr "Не удалось записать"
+
+#: SharedData
+msgid "No backup folder"
+msgstr "Нет папки резервных копий"
+
+#: SharedData
+msgid "This copy of the Manager has no folder for backups, so it does not overwrite files. Add the file as a new one instead."
+msgstr "У этой копии Manager нет папки резервных копий, поэтому она не перезаписывает файлы. Добавьте файл как новый."
+
+#. {0} = string.Join(", ", plan.Replace.Select(f => new DiskItem(f..., {1} = folder
+#: SharedData
+msgid "\n\nReplaced: {0}.\nA backup (.cecrec, the Disk0 page can import it) goes to {1} first."
+msgstr "\n\nЗаменяется: {0}.\nСначала копия (.cecrec, можно импортировать на странице Disk0) сохраняется в {1}."
+
+#. {0} = row.D.Title, {1} = row.D.Version, {2} = string.Join(" + ", plan.All.Select(f => f.Name)), {3} = (plan.All.Sum(f => f.Payload.Length) + 1023) / 1024, {4} = (plan.File.Flags != 0 ? ", LZ4" : ""), {5} = rep
+#: SharedData
+msgid "Write {0} {1} to disk0 as {2} ({3} KB{4})?{5}"
+msgstr "Записать {0} {1} в disk0 как {2} ({3} КБ{4})?{5}"
+
+#: SharedData
+msgid "\n\nThe radio restarts afterwards."
+msgstr "\n\nЗатем рация перезапустится."
+
+#: SharedData
+msgid "Back up and overwrite"
+msgstr "Создать копию и перезаписать"
+
+#. {0} = string.Join(" + ", plan.All.Select(f => f.Name))
+#: SharedData
+msgid "{0} written and checked"
+msgstr "{0} записан и проверен"
+
+#. {0} = string.Join(", ", saved)
+#: SharedData
+msgid "Backup: {0}"
+msgstr "Копия: {0}"
+
+#. {0} = row.D.Title, {1} = res.Detail
+#: SharedData
+msgid "{0} is on the radio: {1}"
+msgstr "{0} в рации: {1}"
+
+#. {0} = res.Detail, {1} = folder
+#: SharedData
+msgid "Check failed: {0}. The backup is in {1}."
+msgstr "Ошибка проверки: {0}. Резервная копия в {1}."
+
+#: SharedData
+msgid "No file chosen."
+msgstr "Файл не выбран."
+
+#. {0} = files.Count
+#: SharedData
+msgid "✕ {0} files: share them one by one."
+msgstr "✕ Файлов: {0}; публикуйте их по одному."
+
+#. {0} = set.Stations.Count, {1} = set.Programs.Count
+#: SharedData
+msgid ", {0} stations with {1} programmes"
+msgstr ", станций: {0}, передач: {1}"
+
+#. {0} = set.Stations.Count
+#: SharedData
+msgid ", {0} stations, no programme guide"
+msgstr ", станций: {0}, без программы передач"
+
+#. {0} = string.Join(" + ", files.Select(f => f.Name)), {1} = from, {2} = what, {3} = target
+#: SharedData
+msgid "{0} from {1}: {2} → disk0 {3}"
+msgstr "{0} из {1}: {2} → disk0 {3}"
+
+#. {0} = set.Stations.Count, {1} = (set.Programs.Count > 0 ? L.F($" and their programme guid..., {2} = FmPrograms.Language(set.Lang).Name
+#: SharedData
+msgid "{0} FM stations{1}, names in {2}. Source: "
+msgstr "FM-станций: {0}{1}, язык названий: {2}. Источник: "
+
+#. {0} = set.Programs.Count
+#: SharedData
+msgid " and their programme guide ({0} programmes)"
+msgstr " и их программа передач (передач: {0})"
+
+#: SharedData
+msgid "Choose a disk0 file."
+msgstr "Выберите файл disk0."
+
+#: SharedData
+msgid "Choose the file to share"
+msgstr "Выберите файл для публикации"
+
+#: SharedData
+msgid "this PC"
+msgstr "этот ПК"
+
+#: SharedData
+msgid "Choose the file first (from the radio's disk0 or from this PC)."
+msgstr "Сначала выберите файл (из disk0 рации или с ПК)."
+
+#: SharedData
+msgid "Give it a title (3-60 characters)."
+msgstr "Укажите название (3-60 символов)."
+
+#: SharedData
+msgid "Describe it: what is in it, where the data comes from, for which area (at least 20 characters)."
+msgstr "Опишите содержимое, источник данных и область (не менее 20 символов)."
+
+#: SharedData
+msgid "Save the zip to attach"
+msgstr "Сохранить ZIP для вложения"
+
+#. {0} = path
+#: SharedData
+msgid "The store's form is open in your browser, filled in. Sign in to GitHub there if asked, drag {0} into the File field, tick the rule and Submit. The store checks the file and answers in the issue in about a minute; then it shows in this list (Refresh). The Manager never sees your GitHub password or a token."
+msgstr "В браузере открыта заполненная форма каталога. При необходимости войдите в GitHub, перетащите {0} в поле File, отметьте согласие с правилом и нажмите Submit. Каталог проверит файл и ответит в обсуждении примерно через минуту; затем файл появится в списке («Обновить»). Manager не получает ваш пароль или токен GitHub."
+
+#: SwList
+msgid "All bands"
+msgstr "Все диапазоны"
+
+#: SwList
+msgid "All languages"
+msgstr "Все языки"
+
+#: SwList
+msgid "Broadcast schedule for the Si4732 radio"
+msgstr "Расписание вещания для приёмника Si4732"
+
+#: SwList
+msgid "No list yet: download the EiBi schedule or open a CSV."
+msgstr "Списка пока нет: скачайте расписание EiBi или откройте CSV."
+
+#. {0} = label, {1} = _all.Count, {2} = Languages.Count - 1, {3} = sites, {4} = known - sites, {5} = _all.Count - known
+#: SwList
+msgid "{0}: {1} broadcasts, {2} languages. Transmitter coordinates: {3}; placed by country: {4}; not on the map: {5}."
+msgstr "{0}: передач {1}, языков {2}. С координатами передатчика: {3}; по стране: {4}; нет на карте: {5}."
+
+#: SwList
+msgid " This list has no coordinates: press \"Download latest (EiBi)\" to get them (your picks stay)."
+msgstr " В списке нет координат: нажмите «Скачать актуальное (EiBi)», чтобы получить их (выбор сохранится)."
+
+#: SwList
+msgid "Pick the stations to upload (tick them, or filter and press 'Select shown')."
+msgstr "Выберите станции для загрузки (отметьте или отфильтруйте и нажмите «Выбрать видимые»)."
+
+#. {0} = sel.Count, {1} = MaxStations
+#: SwList
+msgid "{0} picked: the radio holds {1} - pick fewer."
+msgstr "Выбрано {0}: рация вмещает {1} — выберите меньше."
+
+#. {0} = langs, {1} = MaxLanguages
+#: SwList
+msgid "{0} languages picked: the radio's list holds {1} - filter by language."
+msgstr "Выбрано языков {0}: список рации вмещает {1} — отфильтруйте по языку."
+
+#. {0} = Rows.Count, {1} = sel.Count, {2} = exact, {3} = near, {4} = langs, {5} = raw / 1024.0
+#: SwList
+msgid "{0} shown · {1} picked (on the map: {2} with coordinates, {3} placed by country) · {4} languages · {5:0.#} KB (uploaded LZ4 compressed)"
+msgstr "Показано {0} · выбрано {1} (на карте: {2} с координатами, {3} по стране) · языков {4} · {5:0.#} КБ (загружается сжатым LZ4)"
+
+#: SwList
+msgid "Downloading the EiBi schedule"
+msgstr "Загрузка расписания EiBi"
+
+#: SwList
+msgid "no EiBi schedule could be downloaded (internet?)"
+msgstr "не удалось скачать расписание EiBi (интернет?)"
+
+#: SwList
+msgid "the transmitter sites"
+msgstr "площадки передатчиков"
+
+#. {0} = System.IO.Path.GetFileName(from)
+#. {0} = src.Title
+#: SwList Tle
+msgid "{0} downloaded"
+msgstr "{0} скачано"
+
+#: SwList
+msgid "The download has no stations."
+msgstr "В скачанном файле нет станций."
+
+#. {0} = total
+#: SwList
+msgid "{0} broadcasts downloaded. Filter (language, band, name), pick, then Upload."
+msgstr "Скачано передач: {0}. Отфильтруйте (язык, диапазон, название), выберите и загрузите."
+
+#. {0} = total
+#: SwList
+msgid "{0} broadcasts downloaded, but not the transmitter coordinates: the stations are placed by country."
+msgstr "Скачано передач: {0}, без координат передатчиков: станции размещены по стране."
+
+#: SwList
+msgid "Open station list (CSV)"
+msgstr "Открыть список станций (CSV)"
+
+#: SwList
+msgid "No stations in that file (columns: "
+msgstr "В файле нет станций (столбцы: "
+
+#: SwList
+msgid "Pick stations first."
+msgstr "Сначала выберите станции."
+
+#: SwList
+msgid "Save the picked stations"
+msgstr "Сохранить выбранные станции"
+
+#: SwList
+msgid "Save a template"
+msgstr "Сохранить шаблон"
+
+#: SwList Tle
+msgid "Cannot upload"
+msgstr "Не удалось загрузить"
+
+#: SwList
+msgid "Replace the station list"
+msgstr "Заменить список станций"
+
+#. {0} = sel.Count, {1} = img.Length / 1024, {2} = (dock ? L.T(", compressed") : "")
+#: SwList
+msgid "Upload {0} broadcasts ({1} KB{2})? The radio's shortwave list is replaced. The radio restarts."
+msgstr "Загрузить {0} передач ({1} КБ{2})? Список КВ-станций рации будет заменён. Рация перезапустится."
+
+#: SwList
+msgid ", compressed"
+msgstr ", сжато"
+
+#: SwList
+msgid "Uploading the station list"
+msgstr "Загрузка списка станций"
+
+#. {0} = img.Length / 1024, {1} = nf.Payload.Length / 1024
+#: SwList
+msgid "{0} KB -> {1} KB compressed"
+msgstr "{0} КБ -> {1} КБ после сжатия"
+
+#. {0} = sel.Count
+#: SwList
+msgid "{0} stations uploaded"
+msgstr "Загружено станций: {0}"
+
+#: SwList
+msgid "Remove the custom list"
+msgstr "Удалить пользовательский список"
+
+#: SwList
+msgid "Erase the station list from the radio? The radio goes back to its built-in list."
+msgstr "Стереть список станций из рации? Рация вернётся к встроенному списку."
+
+#: SwList
+msgid "Erasing the station list"
+msgstr "Очистка списка станций"
+
+#: SwList
+msgid "Custom station list erased"
+msgstr "Пользовательский список станций удалён"
+
+#. {0} = SwDb.DiskFile, {1} = f.LogicalSize / 1024, {2} = f.Size / 1024, {3} = (f.Compressed ? ", LZ4" : "")
+#: SwList
+msgid "In the radio: {0} on disk0, {1} KB ({2} KB stored{3})."
+msgstr "В рации: {0} на disk0, {1} КБ (занято {2} КБ{3})."
+
+#: SwList
+msgid "In the radio: no list on disk0 - the built-in list is used."
+msgstr "В рации: на disk0 нет списка — используется встроенный."
+
+#. {0} = n, {1} = nl
+#: SwList
+msgid "In the radio: {0} stations, {1} languages."
+msgstr "В рации: станций {0}, языков {1}."
+
+#: SwList
+msgid "In the radio: no custom list - the built-in list is used."
+msgstr "В рации: нет пользовательского списка — используется встроенный."
+
+#: SwList
+msgid "Shortwave station list"
+msgstr "Список КВ-станций"
+
+#. {0} = _uploadedCount, {1} = _uploadedAt
+#: SwList
+msgid "Last upload from this PC: {0} stations on {1}."
+msgstr "Последняя загрузка с ПК: станций {0}, дата {1}."
+
+#: SwList
+msgid "Last list"
+msgstr "Последний список"
+
+#: Tle
+msgid "FM defaults"
+msgstr "Типовые FM"
+
+#: Tle
+msgid "TLE for Sat Track — fetch, pick, upload to disk0"
+msgstr "TLE для Sat Track — получить, выбрать, загрузить в disk0"
+
+#: Tle
+msgid "Fetch a catalogue or open a .tle / .txt file."
+msgstr "Получите каталог или откройте файл .tle / .txt."
+
+#: Tle
+msgid "Read disk0 to see TLE files on the radio."
+msgstr "Считайте disk0 для просмотра TLE-файлов в рации."
+
+#: Tle
+msgid "Downloading satellite frequencies (SatNOGS)"
+msgstr "Загрузка частот спутников (SatNOGS)"
+
+#: Tle
+msgid "SatNOGS data: "
+msgstr "Данные SatNOGS: "
+
+#. {0} = sel.Count, {1} = bytes, {2} = Tle.MaxSatsDock
+#: Tle
+msgid "{0} selected  ·  {1} bytes (stored uncompressed)  ·  Dock catalogue: up to {2} satellites"
+msgstr "Выбрано {0}  ·  {1} байт (без сжатия)  ·  каталог Dock: до {2} спутников"
+
+#. {0} = sel.Count, {1} = bytes, {2} = Tle.MaxSats, {3} = Tle.MaxFileBytes
+#: Tle
+msgid "{0} selected  ·  {1} bytes  ·  Sat Track limit {2} sats / {3} B"
+msgstr "Выбрано {0}  ·  {1} байт  ·  предел Sat Track: {2} спутников / {3} Б"
+
+#. {0} = where, {1} = sets.Count
+#: Tle
+msgid "{0}: {1} satellites"
+msgstr "{0}: спутников {1}"
+
+#. {0} = Rows.Count(r => r.Selected)
+#: Tle
+msgid "  ·  {0} popular pre-selected"
+msgstr "  ·  предварительно выбрано популярных: {0}"
+
+#: Tle
+msgid "Empty response from the catalogue."
+msgstr "Пустой ответ каталога."
+
+#: Tle
+msgid "No TLE sets found in the download."
+msgstr "В скачанных данных не найдено наборов TLE."
+
+#: Tle
+msgid "Open TLE file"
+msgstr "Открыть TLE-файл"
+
+#: Tle
+msgid "No TLE sets in that file."
+msgstr "В файле нет наборов TLE."
+
+#. {0} = need / 1024, {1} = free / 1024
+#: Tle
+msgid "Need {0} KB, disk0 has {1} KB free."
+msgstr "Требуется {0} КБ, на disk0 свободно {1} КБ."
+
+#. {0} = nm
+#: Tle
+msgid "\n{0} on the radio will be replaced."
+msgstr "\n{0} в рации будет заменён."
+
+#: Tle
+msgid "Upload TLE"
+msgstr "Загрузить TLE"
+
+#. {0} = sel.Count, {1} = nm, {2} = bytes, {3} = rep
+#: Tle
+msgid "Write {0} satellites to disk0 as {1} ({2} B)?{3}\nSat Track reads *.tle / *.txt from disk0.\nThe radio restarts afterwards."
+msgstr "Записать {0} спутников в disk0 как {1} ({2} Б)?{3}\nSat Track читает *.tle / *.txt из disk0.\nЗатем рация перезапустится."
+
+#: Tle
+msgid "Writing TLE to disk0"
+msgstr "Запись TLE в disk0"
+
+#. {0} = nm, {1} = sel.Count, {2} = (chan != null ? L.F($", {nchan} radio channels") : "")
+#: Tle
+msgid "{0} uploaded ({1} sats{2})"
+msgstr "{0} загружено (спутников {1}{2})"
+
+#. {0} = nchan
+#: Tle
+msgid ", {0} radio channels"
+msgstr ", радиоканалов: {0}"
+
+#. {0} = l.FreeBytes / 1024
+#: Tle
+msgid "No .tle / .txt on disk0. {0} KB free."
+msgstr "Нет .tle / .txt на disk0. Свободно {0} КБ."
+
+#. {0} = DiskRows.Count, {1} = l.FreeBytes / 1024
+#: Tle
+msgid "{0} TLE file(s) on disk0  ·  {1} KB free"
+msgstr "TLE-файлов на disk0: {0}  ·  свободно {1} КБ"
+
+#: Tle
+msgid "Select satellites first."
+msgstr "Сначала выберите спутники."
+
+#: Tle
+msgid "Save TLE"
+msgstr "Сохранить TLE"
+
+#: UserInfo
+msgid "Callsign, locator and more - stored in the radio"
+msgstr "Позывной, локатор и другие данные — хранятся в рации"
+
+#: UserInfo
+msgid "Read the information stored in the radio, or type it in."
+msgstr "Считайте данные из рации или введите их."
+
+#. {0} = p.lat, {1} = (p.lat >= 0 ? "N" : "S"), {2} = Math.Abs(p.lon), {3} = (p.lon >= 0 ? "E" : "W")
+#: UserInfo
+msgid "centre {0:0.000}° {1}, {2:0.000}° {3}"
+msgstr "Центр QTH-локатора {0:0.000}° {1}, {2:0.000}° {3}"
+
+#: UserInfo
+msgid "Your information (call sign, locator)"
+msgstr "Ваши данные (позывной, локатор)"
+
+#: UserInfo
+msgid "Reading failed: "
+msgstr "Ошибка чтения: "
+
+#. {0} = u.Seq
+#: UserInfo
+msgid "Read from the radio (record {0})."
+msgstr "Считано из рации (запись {0})."
+
+#: UserInfo
+msgid "No record yet - callsign and locator taken from the FT8 settings."
+msgstr "Записи пока нет — позывной и локатор взяты из настроек FT8."
+
+#: UserInfo
+msgid "Nothing is stored in the radio yet."
+msgstr "В рации пока ничего не сохранено."
+
+#: UserInfo
+msgid "Saving my information"
+msgstr "Сохранение моих данных"
+
+#: UserInfo
+msgid "Saved in the radio."
+msgstr "Сохранено в рации."
+
+#. {0} = c.Utc, {1} = c.SourceText, {2} = c.AgeSeconds
+#: UserInfo
+msgid "Clock {0:yyyy-MM-dd HH:mm:ss}Z (set by {1}, {2} s ago)"
+msgstr "Часы {0:yyyy-MM-dd HH:mm:ss}Z (источник {1}, {2} с назад)"
+
+#: UserInfo
+msgid "Clock not set"
+msgstr "Часы не установлены"
+
+#. {0} = p.Latitude, {1} = p.Longitude, {2} = p.SourceText, {3} = (p.Saved ? L.T(", stored") : "")
+#: UserInfo
+msgid "position {0:0.00000}, {1:0.00000} ({2}{3})"
+msgstr "местоположение {0:0.00000}, {1:0.00000} ({2}{3})"
+
+#: UserInfo
+msgid ", stored"
+msgstr ", сохранено"
+
+#: UserInfo
+msgid "no position"
+msgstr "нет местоположения"
+
+#: UserInfo
+msgid "Could not read the radio's clock: "
+msgstr "Не удалось считать часы рации: "
+
+#: UserInfo
+msgid "This needs a Dock firmware with the clock / position service (1.2 or newer)."
+msgstr "Требуется прошивка Dock со службой часов и местоположения (1.2 или новее)."
+
+#: UserInfo
+msgid "Enter a latitude / longitude or a locator first."
+msgstr "Сначала введите широту / долготу или локатор."
+
+#. {0} = la, {1} = lo
+#: UserInfo
+msgid "The radio's position is now {0:0.00000}, {1:0.00000}."
+msgstr "Местоположение рации: {0:0.00000}, {1:0.00000}."
+
+#: UserInfo
+msgid "Setting the position failed: "
+msgstr "Ошибка установки местоположения: "
+
+#: UserInfo
+msgid "Enter the latitude and longitude in degrees, e.g. 37.55 and 126.98 (south and west are negative)."
+msgstr "Введите широту и долготу в градусах, например 37.55 и 126.98 (юг и запад — отрицательные)."
+
+#: Voice
+msgid "The radio's two spoken languages: install a voice pack, back up, restore"
+msgstr "Два языка озвучивания рации: установка голосового пакета, резервирование, восстановление"
+
+#. {0} = B.Langs[0].Name, {1} = (B.Langs[0].Stock ? L.T(" (factory)") : ""), {2} = B.Langs[1].Name, {3} = (B.Langs[1].Stock ? L.T(" (factory)") : "")
+#: Voice
+msgid "Language 1: {0}{1}   ·   Language 2: {2}{3}"
+msgstr "Язык 1: {0}{1}   ·   Язык 2: {2}{3}"
+
+#: Voice
+msgid " (factory)"
+msgstr " (заводской)"
+
+#: Voice
+msgid "Connect to the radio and press Read."
+msgstr "Подключите рацию и нажмите «Считать»."
+
+#: Voice
+msgid "No voice pack chosen"
+msgstr "Голосовой пакет не выбран"
+
+#: Voice
+msgid "Language 1 (factory English)"
+msgstr "Язык 1 (заводской английский)"
+
+#: Voice
+msgid "Language 2 (factory Chinese)"
+msgstr "Язык 2 (заводской китайский)"
+
+#: Voice
+msgid "Pick a speech engine and a language: its 60 prompts are filled in (edit them as you like), then a voice."
+msgstr "Выберите синтезатор речи и язык: 60 фраз заполняются автоматически (можно изменить), затем выберите голос."
+
+#: Voice
+msgid "  (Google speaks at one speed: Speed is not used)"
+msgstr "  (Google говорит с одной скоростью: настройка скорости не используется)"
+
+#. {0} = lang.Name, {1} = lang.Culture
+#: Voice
+msgid "No {0} voice in Windows: Settings > Time & language > Speech > Add voices ({1}), then Refresh voices - or use Google TTS."
+msgstr "В Windows нет голоса {0}: Параметры > Время и язык > Речь > Добавить голоса ({1}), затем обновите список голосов — или используйте Google TTS."
+
+#. {0} = lang.Name
+#: Voice
+msgid "No {0} voice in this engine: all voices are listed (a voice reads the text in its own language)."
+msgstr "В этом синтезаторе нет голоса {0}: показаны все голоса (голос читает текст на своём языке)."
+
+#: Voice
+msgid "The Windows voices exist only on Windows: pick Google TTS."
+msgstr "Голоса Windows доступны только в Windows: выберите Google TTS."
+
+#. {0} = Target + 1
+#: Voice
+msgid "the radio as read: room for language {0}"
+msgstr "по данным рации: место для языка {0}"
+
+#: Voice
+msgid "a factory radio (press Read above for this radio's exact room)"
+msgstr "заводская рация (нажмите «Считать» выше для точных данных о месте)"
+
+#: Voice
+msgid "Pick a language first."
+msgstr "Сначала выберите язык."
+
+#: Voice
+msgid "Pick a voice first (Refresh voices)."
+msgstr "Сначала выберите голос («Обновить голоса»)."
+
+#. {0} = lang.Name
+#: Voice
+msgid "Making the {0} voice pack"
+msgstr "Создание голосового пакета {0}"
+
+#. {0} = x.d, {1} = x.n / 2
+#: Voice
+msgid "speaking {0} / {1}"
+msgstr "озвучивание {0} / {1}"
+
+#. {0} = x.d - x.n / 2, {1} = x.n / 2
+#: Voice
+msgid "converting {0} / {1}"
+msgstr "преобразование {0} / {1}"
+
+#: Voice
+msgid "Too large - no voice pack was made. "
+msgstr "Слишком большой объём — голосовой пакет не создан. "
+
+#: Voice
+msgid "Voice pack too large"
+msgstr "Голосовой пакет слишком большой"
+
+#. {0} = why
+#: Voice
+msgid "\n\n(Room checked against {0}.)"
+msgstr "\n\n(Объём проверен по {0}.)"
+
+#: Voice
+msgid "Save the voice pack"
+msgstr "Сохранить голосовой пакет"
+
+#: Voice
+msgid "Voice pack"
+msgstr "Голосовой пакет"
+
+#. {0} = Pack.Name, {1} = Pack.Code, {2} = Pack.Native, {3} = VoicePack.Prompts, {4} = Pack.Bytes / 1024, {5} = room / 1024, {6} = Pack.Seconds
+#: Voice
+msgid "made: {0} ({1}, {2})  ·  {3} prompts  ·  {4} KB of {5} KB room  ·  {6:0.0} s - ready to install"
+msgstr "Создан: {0} ({1}, {2})  ·  фраз {3}  ·  {4} КБ из {5} КБ  ·  {6:0.0} с — готов к установке"
+
+#. {0} = voice.Name, {1} = Pack.Bytes / 1024, {2} = room / 1024, {3} = why
+#: Voice
+msgid "Made with {0}: {1} KB, fits ({2} KB room, {3})."
+msgstr "Создан с {0}: {1} КБ, помещается (место {2} КБ, {3})."
+
+#. {0} = n
+#: Voice
+msgid "Voice pack saved: {0} - Install puts it into the radio."
+msgstr "Голосовой пакет сохранён: {0} — «Установить» запишет его в рацию."
+
+#: Voice
+msgid "Voice pack made (not saved) - Install puts it into the radio."
+msgstr "Голосовой пакет создан (не сохранён) — «Установить» запишет его в рацию."
+
+#. {0} = i + 1
+#: Voice
+msgid "Language {0}"
+msgstr "Язык {0}"
+
+#: Voice
+msgid "factory voice"
+msgstr "заводской голос"
+
+#. {0} = l.Code, {1} = l.Native
+#: Voice
+msgid "voice pack  ·  {0}  ·  {1}"
+msgstr "голосовой пакет  ·  {0}  ·  {1}"
+
+#. {0} = (st.HeaderPresent ? L.T("Voice pack header present") : L...., {1} = st.CapacityBytes / 1024, {2} = st.CapacityBytes * 2 / 7937
+#: Voice
+msgid "{0}  ·  room for both languages: {1} KB (≈ {2} s of speech)"
+msgstr "{0}  ·  место для обоих языков: {1} КБ (≈ {2} с речи)"
+
+#: Voice
+msgid "Voice pack header present"
+msgstr "Заголовок голосового пакета присутствует"
+
+#: Voice
+msgid "Factory voices (no voice pack installed yet)"
+msgstr "Заводские голоса (голосовой пакет ещё не установлен)"
+
+#: Voice
+msgid "Connect to a radio with the CEC Dock firmware first."
+msgstr "Сначала подключите рацию с прошивкой CEC Dock."
+
+#: Voice
+msgid "Reading the voice languages"
+msgstr "Чтение языков озвучивания"
+
+#. {0} = Pack.Name, {1} = Pack.Code, {2} = Pack.Native, {3} = VoicePack.Prompts, {4} = Pack.Bytes / 1024, {5} = Pack.Seconds
+#: Voice
+msgid "included: {0} ({1}, {2})  ·  {3} prompts  ·  {4} KB  ·  {5:0.0} s - ready to install"
+msgstr "Встроенный: {0} ({1}, {2})  ·  фраз {3}  ·  {4} КБ  ·  {5:0.0} с — готов к установке"
+
+#: Voice
+msgid "Choose a voice pack"
+msgstr "Выберите голосовой пакет"
+
+#. {0} = f.Name, {1} = Pack.Name, {2} = Pack.Code, {3} = Pack.Native, {4} = VoicePack.Prompts, {5} = Pack.Bytes / 1024, {6} = Pack.Seconds
+#: Voice
+msgid "{0}: {1} ({2}, {3})  ·  {4} prompts  ·  {5} KB  ·  {6:0.0} s"
+msgstr "{0}: {1} ({2}, {3})  ·  фраз {4}  ·  {5} КБ  ·  {6:0.0} с"
+
+#: Voice
+msgid "Backing up the voice area"
+msgstr "Резервирование голосовой области"
+
+#. {0} = System.IO.Path.GetFileName(path)
+#: Voice
+msgid "Voice backup saved: {0}"
+msgstr "Копия голосовых данных сохранена: {0}"
+
+#: Voice
+msgid "Choose a voice pack first."
+msgstr "Сначала выберите голосовой пакет."
+
+#. {0} = pk.Name, {1} = pk.Bytes / 1024, {2} = 2 - t, {3} = st.Langs[1 - t].Name, {4} = st.LangBytes[1 - t] / 1024, {5} = st.RoomFor(t) / 1024, {6} = t + 1, {7} = st.CapacityBytes / 1024
+#: Voice
+msgid "'{0}' is {1} KB, but next to language {2} ({3}, {4} KB) the radio has room for {5} KB as language {6} (both languages share {7} KB).\n\nMake the pack again with shorter texts or a faster speed (Make a voice pack below checks the size), or replace the other language with a smaller pack first.\n\nNothing was written."
+msgstr "«{0}» занимает {1} КБ, но рядом с языком {2} ({3}, {4} КБ) в рации доступно {5} КБ для языка {6} (оба языка делят {7} КБ).\n\nСоздайте пакет заново с более короткими фразами или большей скоростью (создание голосового пакета ниже проверяет размер) либо сначала замените другой язык меньшим пакетом.\n\nНичего не записано."
+
+#: Voice
+msgid "Install voice pack"
+msgstr "Установить голосовой пакет"
+
+#. {0} = t + 1, {1} = pk.Name, {2} = pk.Name
+#: Voice
+msgid "Replace language {0} with '{1}'?\n\nThe whole voice area is backed up first (always - a new backup every time), then the pack is written and the radio restarts.\nThe radio's Language menu then shows '{2}'."
+msgstr "Заменить язык {0} на «{1}»?\n\nСначала создаётся резервная копия всей голосовой области (всегда новая копия), затем записывается пакет и рация перезапускается.\nВ меню Language рации появится «{2}»."
+
+#: Voice
+msgid "Installing the voice pack"
+msgstr "Установка голосового пакета"
+
+#. {0} = pk.Name, {1} = t + 1, {2} = System.IO.Path.GetFileName(bak)
+#: Voice
+msgid "'{0}' installed as language {1} - backup: {2}"
+msgstr "«{0}» установлен как язык {1} — копия: {2}"
+
+#: Voice
+msgid "Pick a backup in the list first."
+msgstr "Сначала выберите копию в списке."
+
+#: Voice
+msgid "Restore voice backup"
+msgstr "Восстановить голосовые данные"
+
+#. {0} = b.Title, {1} = b.Detail
+#: Voice
+msgid "Put the voice area of {0} back?\n{1}\n\nThe current voices are backed up first. The radio restarts."
+msgstr "Восстановить голосовую область из {0}?\n{1}\n\nСначала сохраняется копия текущих голосов. Рация перезапустится."
+
+#: Voice
+msgid "Restoring the voice backup"
+msgstr "Восстановление голосовой копии"
+
+#. {0} = System.IO.Path.GetFileName(bak)
+#: Voice
+msgid "Voice backup restored - the voices before it were saved as {0}"
+msgstr "Голосовая копия восстановлена — предыдущие голоса сохранены как {0}"
+
+#: Voice
+msgid "Choose a voice backup"
+msgstr "Выберите голосовую копию"
+
+#: Voice
+msgid "Voice backup"
+msgstr "Копия голосов"
+
+#: FmStationsView
+msgid "Copied"
+msgstr "Скопировано"
+
+#: MainView
+msgid "Connected"
+msgstr "Подключено"
+
+#: MainView
+msgid "This needs the CECRT950ProNew firmware"
+msgstr "Требуется прошивка CECRT950ProNew"
+
+#: MainView
+msgid "Connect your radio first"
+msgstr "Сначала подключите рацию"
+
+#: MainView
+msgid "The radio answered, but not with the CEC extension - it runs the original firmware. Only the memory channels can be read and written."
+msgstr "Рация ответила, но без расширения CEC — используется заводская прошивка. Доступны только чтение и запись каналов памяти."
+
+#: MainView
+msgid "Plug in the programming cable (or pair Bluetooth), choose the serial port on the Radio page and press Connect."
+msgstr "Подключите кабель программирования (или выполните сопряжение Bluetooth), выберите последовательный порт на странице «Рация» и нажмите «Подключить»."
+
