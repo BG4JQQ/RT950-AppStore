@@ -23,6 +23,7 @@ jobs:
         env:
           REPO_OWNER: ${{ github.repository_owner }}
       - name: Commit
+        id: commit
         if: steps.pub.outputs.ok == 'true'
         run: |
           python3 tools/build_catalog.py "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
@@ -37,8 +38,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           [ -f result.md ] || echo "The upload could not be processed (see the Actions log)." > result.md
+          if [ "${{ steps.pub.outputs.ok }}" = "true" ] && [ "${{ steps.commit.outcome }}" != "success" ]; then
+            echo "### ⚠️ Not published yet: the file is fine, but the store could not save it. This is a fault of the store, not of your upload. The issue stays open." > result.md
+          fi
           gh issue comment ${{ github.event.issue.number }} --body-file result.md
-          if [ "${{ steps.pub.outputs.ok }}" = "true" ]; then gh issue close ${{ github.event.issue.number }} --reason completed; fi
+          if [ "${{ steps.commit.outcome }}" = "success" ]; then gh issue close ${{ github.event.issue.number }} --reason completed; fi
   site:
     needs: publish
     if: needs.publish.outputs.ok == 'true'
