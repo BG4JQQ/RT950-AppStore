@@ -1,0 +1,26 @@
+{
+ "slug": "zoneflash",
+ "owner": "sandrexx",
+ "created": "2026-12-19T05:16:20Z",
+ "versions": [
+  {
+   "version": "1.3",
+   "published": "2026-12-19T05:16:20Z",
+   "issue": 75,
+   "by": "sandrexx",
+   "size": 13124,
+   "crc": "21578224",
+   "sha256": "1087acac5a951b6c02059867f6eb792dda494866cfb3fecc5acfa80eec3f6034",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png"
+   ],
+   "notes": "First release",
+   "date": "2026-12-18"
+  }
+ ],
+ "updated": "2026-12-19T05:16:20Z",
+ "source": "https://github.com/sandrexx/ZoneFlash"
+}

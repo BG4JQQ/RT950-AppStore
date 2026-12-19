@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-19T05:14:07Z</updated>
+<updated>2026-12-19T05:16:20Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>ZoneFlash 1.3</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/zoneflash"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/zoneflash/1.3</id>
+<updated>2026-12-19T05:16:20Z</updated>
+<author><name>sandrexx</name></author>
+<summary>Pick a zone, see its channels, jump to one - First release</summary>
+</entry>
 <entry>
 <title>EBook 1.1</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/ebook"/>
@@ -243,13 +251,5 @@
 <updated>2026-12-15T17:40:45Z</updated>
 <author><name>phdlee</name></author>
 <summary>Broadcast &amp; HF receiver: meters, spectrum, waterfall, FT8 / WSP - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>CEC FM ZH 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-zh"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-zh/1.3</id>
-<updated>2026-12-15T17:39:53Z</updated>
-<author><name>phdlee</name></author>
-<summary>Chinese FM radio: RDS, on-air guide, presets, auto store - Store screenshots (2026-12-16). Version bump for shot-only update.</summary>
 </entry>
 </feed>
