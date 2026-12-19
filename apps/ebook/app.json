@@ -1,0 +1,22 @@
+{
+ "slug": "ebook",
+ "owner": "BG4QL",
+ "created": "2026-12-19T05:14:07Z",
+ "versions": [
+  {
+   "version": "1.1",
+   "published": "2026-12-19T05:14:07Z",
+   "issue": 69,
+   "by": "BG4QL",
+   "size": 20704,
+   "crc": "2F6E8ABC",
+   "sha256": "55836a3eed81c730bd8a35e59d3ac838c1a247a27d5765d29f36de77fb6bb9ac",
+   "shots": [
+    "shot1.png"
+   ],
+   "notes": "First release. A Chinese e-book reader for the RT-950 Pro: convert a TXT\n  book on your computer with txt2ebk.py into a .ebk file (each book carries\n  its own subset Chinese font, so no missing glyphs), upload it with the\n  Manager into the disk0 \"books\" folder, and read on the radio. Bookshelf\n  with reading progress, paging by keys or encoder, bookmark, paper/night\n  theme, and four font sizes (13/15/17/19 px, A/B key). The converter tool\n  and a sample book are attached below; source (GPL-3.0) is attached too.\n\n[ebook-extras-1.1.zip](https://github.com/user-attachments/files/36554873/ebook-extras-1.1.zip)",
+   "date": "2026-12-18"
+  }
+ ],
+ "updated": "2026-12-19T05:14:07Z"
+}
